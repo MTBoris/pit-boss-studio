@@ -33,7 +33,7 @@ def check_channel(tok):
         items = json.load(r).get("items", [])
     ids = [i["id"] for i in items]
     if CHANNEL_ID not in ids:
-        sys.exit(f"token belongs to channel(s) {ids}, not {CHANNEL_ID}: refusing to upload")
+        sys.exit(f"token belongs to channel(s) {[(i['id'], i['snippet']['title']) for i in items]}, not {CHANNEL_ID}: refusing to upload")
     print("channel ok:", CHANNEL_ID, items[0]["snippet"]["title"])
 
 

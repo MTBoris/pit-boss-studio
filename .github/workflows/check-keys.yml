@@ -25,15 +25,18 @@ jobs:
           names = [m["name"] for m in json.load(urllib.request.urlopen(req))["models"]]
           print("GEMINI OK,", len(names), "models")
           for n in names:
-              if "image" in n or "banana" in n or "lyria" in n: print("  ", n)
+              if any(k in n for k in ("image", "banana", "lyria", "omni", "tts", "veo")): print("  ", n)
           PY
       - name: Azure Speech (voice list, free)
         continue-on-error: true
         run: |
           python - <<'PY'
-          import json, os, urllib.request
+          import json, os, urllib.error, urllib.request
           req = urllib.request.Request(f"https://{os.environ['AZURE_SPEECH_REGION']}.tts.speech.microsoft.com/cognitiveservices/voices/list", headers={"Ocp-Apim-Subscription-Key": os.environ["AZURE_SPEECH_KEY"]})
-          v = json.load(urllib.request.urlopen(req))
+          try:
+              v = json.load(urllib.request.urlopen(req))
+          except urllib.error.HTTPError as e:
+              raise SystemExit(f"AZURE FAILED: HTTP {e.code} (401 = wrong key for region {os.environ['AZURE_SPEECH_REGION']!r}, or the endpoint was pasted instead of Key 1)")
           print("AZURE OK,", len(v), "voices; deep en-US male:", [x["ShortName"] for x in v if x["Locale"] == "en-US" and x["Gender"] == "Male"][:40])
           PY
       - name: Azure TTS retail price (public API)
