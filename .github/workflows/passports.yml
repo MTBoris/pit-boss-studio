@@ -1,0 +1,28 @@
+name: Character passports (paid, Gemini)
+on:
+  workflow_dispatch:
+    inputs:
+      which: {description: "Character ids (space-separated) or empty for all", default: ""}
+      places: {description: "Also draw place references: yes/no", default: "no"}
+permissions: {contents: write}
+concurrency: {group: paid-gemini, cancel-in-progress: false}
+jobs:
+  passports:
+    runs-on: ubuntu-latest
+    env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install --quiet pillow
+      - run: python scripts/budget.py status
+      - run: python scripts/passports.py ${{ inputs.which }}
+      - if: inputs.places == 'yes'
+        run: python scripts/passports.py places
+      - name: Save (images + spend ledger), even after a budget stop
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add characters data/spend.json && git commit -m "Passports: ${{ inputs.which || 'all' }}" && git pull --rebase -q && git push || echo "nothing to commit"
+      - run: python scripts/budget.py status
+        if: always()

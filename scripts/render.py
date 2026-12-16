@@ -19,12 +19,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def font(size, bold=True):
-    for p in (os.path.join(ROOT, "design", "fonts", "Oswald-SemiBold.ttf" if bold else "CourierPrime-Regular.ttf"),
-              "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"):
-        if os.path.exists(p):
-            return ImageFont.truetype(p, size)
-    return ImageFont.load_default()
-
+    """Oswald SemiBold (titles) / Courier Prime (printouts), both SIL OFL, in design/fonts."""
+    p = os.path.join(ROOT, "design", "fonts", "Oswald-Variable.ttf" if bold else "CourierPrime-Regular.ttf")
+    if os.path.exists(p):
+        f = ImageFont.truetype(p, size)
+        if bold:
+            try:
+                f.set_variation_by_name("SemiBold")
+            except Exception:  # noqa: BLE001
+                pass
+        return f
+    return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", size)
 
 def title_image(text):
     """Neon title on a night-blue wall."""
@@ -107,7 +112,7 @@ class Still:
             if m.mean() > 0.002:
                 self.Sdim = self.S * (1 - 0.65 * m)
                 self.flick = True
-        self.depth = cv2.resize(depth, (self.sw, self.sh)).astype(np.float32) if depth is not None else None
+        self.depth = cv2.resize(depth.astype(np.float32), (self.sw, self.sh)) if depth is not None else None
         self.move, self.crop = shot.get("move", "in"), shot.get("crop", 1.0)
         rng = np.random.default_rng(seed)
         # tighter crops look at the upper-middle (faces) with a little randomness

@@ -1,0 +1,28 @@
+name: Voice samples for Walt (Azure, ~1 cent)
+on:
+  workflow_dispatch:
+    inputs:
+      voices: {description: "Voices to try", default: "en-US-DavisNeural en-US-GuyNeural en-US-BrianNeural en-US-ChristopherNeural"}
+permissions: {contents: write}
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          mkdir -p samples
+          T="My name is Walt Kessler. For thirty-one years I was a pit boss at the Silver Anchor, the biggest casino in Harbor Point. Cards don't lie. People do. And everybody, sooner or later, shows you how."
+          for v in ${{ inputs.voices }}; do
+            VOICE_NAME=$v python scripts/narrate.py --sample samples/$v.wav "$T"
+            ffmpeg -v error -y -i samples/$v.wav -b:a 128k samples/$v.mp3 && rm samples/$v.wav
+          done
+      - if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add samples data/spend.json && git commit -m "Voice samples" && git pull --rebase -q && git push || echo "nothing to commit"

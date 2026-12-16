@@ -1,0 +1,109 @@
+name: Produce episode
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode folder", default: "episodes/001-the-will"}
+      draw: {description: "Draw missing frames with Gemini (paid): yes/no", default: "no"}
+      render: {description: "Render the video: yes/no", default: "yes"}
+      upload: {description: "Upload to YouTube as UNLISTED: yes/no", default: "no"}
+      only_until: {description: "Render only the first N seconds (preview), empty = whole episode", default: ""}
+permissions: {contents: write}
+concurrency: {group: paid-gemini, cancel-in-progress: false}
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      EP: ${{ inputs.episode }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --quiet numpy pillow "opencv-python-headless<5"
+      - name: Release storage for this episode (frames, narration; too big for git)
+        run: |
+          TAG="store-$(basename $EP)"; echo "TAG=$TAG" >> $GITHUB_ENV
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Build files $(basename $EP)" --notes "Generated frames and narration (not a video release)." --prerelease
+          mkdir -p work/frames work/stock work/depth
+          gh release download "$TAG" -p frames.tar -D work 2>/dev/null && tar -xf work/frames.tar -C work/frames && rm work/frames.tar || echo "no frames yet"
+          gh release download "$TAG" -p narration.flac -D work 2>/dev/null || echo "no narration yet"
+      - run: python scripts/budget.py status
+      - name: Narration (reused if the text did not change)
+        run: |
+          mkdir -p $EP/build
+          H=$(python -c "import json,hashlib,sys; sb=json.load(open(sys.argv[1])); c=json.load(open('config/style.json'))['voice']; print(hashlib.sha1(json.dumps([[b.get('text'),b.get('silent'),b.get('pause_after')] for b in sb['beats']]+[c]).encode()).hexdigest())" $EP/storyboard.json)
+          if [ -f work/narration.flac ] && [ -f $EP/build/timeline.json ] && [ "$(cat $EP/build/narration.sha1 2>/dev/null)" = "$H" ]; then
+            ffmpeg -v error -y -i work/narration.flac work/narration.wav; cp $EP/build/timeline.json work/timeline.json; echo "narration reused"
+          else
+            python scripts/narrate.py $EP work
+            cp work/timeline.json $EP/build/timeline.json; echo $H > $EP/build/narration.sha1
+            ffmpeg -v error -y -i work/narration.wav work/narration.flac
+            gh release upload "$TAG" work/narration.flac --clobber
+          fi
+      - run: python scripts/plan.py $EP work/timeline.json work/shots.json && cp work/shots.json $EP/build/shots.json
+      - name: Frames (Gemini)
+        run: |
+          if [ "${{ inputs.draw }}" = "yes" ]; then python scripts/images.py $EP work/shots.json work/frames
+          else python scripts/images.py $EP work/shots.json work/frames --estimate; fi
+      - name: Keep frames in release storage
+        if: always()
+        run: |
+          if ls work/frames/*.png >/dev/null 2>&1; then tar -cf work/frames.tar -C work/frames . && gh release upload "$TAG" work/frames.tar --clobber; fi
+      - name: Stock clips (+ license of each)
+        if: inputs.render == 'yes'
+        run: python scripts/stock.py work/shots.json work/stock $EP/build/sources.json
+      - name: Depth maps for parallax
+        if: inputs.render == 'yes'
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet "transformers>=4.45"
+          python scripts/depth.py work/frames work/depth
+      - name: Mix narration + music
+        if: inputs.render == 'yes'
+        run: python scripts/mix.py work/narration.wav work/mix.wav $(python -c "import json; print(' '.join('music/'+t['file'] for t in json.load(open('music/sources.json'))['tracks']))" 2>/dev/null)
+      - name: Render
+        if: inputs.render == 'yes'
+        run: |
+          EXTRA=""; [ -n "${{ inputs.only_until }}" ] && EXTRA="--to ${{ inputs.only_until }}"
+          python scripts/render.py work/shots.json work/frames work/stock work/mix.wav work/video.mp4 --depth work/depth $EXTRA
+          ffprobe -v error -show_entries format=duration -of csv=p=0 work/video.mp4 | tee $EP/build/duration.txt
+      - name: QA sheets
+        if: inputs.render == 'yes'
+        run: python scripts/qa_sheet.py work/video.mp4 $EP/build/qa
+      - name: Thumbnail
+        if: inputs.render == 'yes'
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          ep = os.environ["EP"]; m = json.load(open(f"{ep}/meta.json"))
+          subprocess.run(["python", "scripts/thumbnail.py", f"work/frames/{m['thumbnail']['frame']}.png", m["thumbnail"]["text"], f"{ep}/build/thumbnail.jpg"], check=True)
+          PY
+      - name: Upload to YouTube (UNLISTED)
+        if: inputs.upload == 'yes' && inputs.render == 'yes' && inputs.only_until == ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set -o pipefail
+          python scripts/yt_upload.py work/video.mp4 $EP/meta.json $EP/build/thumbnail.jpg | tee work/upload.log
+          grep VIDEO_URL work/upload.log | cut -d' ' -f2 > $EP/build/youtube_url.txt
+      - uses: actions/upload-artifact@v4
+        if: inputs.render == 'yes'
+        with: {name: video, path: work/video.mp4, retention-days: 14}
+      - name: Save build info (timeline, shots, sources, QA, spend)
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add $EP/build data/spend.json && git commit -m "Build $EP" && git pull --rebase -q && git push || echo "nothing to commit"
+      - run: python scripts/budget.py status
+        if: always()

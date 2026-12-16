@@ -1,0 +1,64 @@
+name: Check keys and prices (free, no generation)
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Gemini (list models, free)
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+          names = [m["name"] for m in json.load(urllib.request.urlopen(req))["models"]]
+          print("GEMINI OK,", len(names), "models")
+          for n in names:
+              if "image" in n or "banana" in n or "lyria" in n: print("  ", n)
+          PY
+      - name: Azure Speech (voice list, free)
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          req = urllib.request.Request(f"https://{os.environ['AZURE_SPEECH_REGION']}.tts.speech.microsoft.com/cognitiveservices/voices/list", headers={"Ocp-Apim-Subscription-Key": os.environ["AZURE_SPEECH_KEY"]})
+          v = json.load(urllib.request.urlopen(req))
+          print("AZURE OK,", len(v), "voices; deep en-US male:", [x["ShortName"] for x in v if x["Locale"] == "en-US" and x["Gender"] == "Male"][:40])
+          PY
+      - name: Azure TTS retail price (public API)
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json, urllib.parse, urllib.request
+          f = "serviceName eq 'Cognitive Services' and armRegionName eq 'eastus' and contains(meterName, 'Neural')"
+          d = json.load(urllib.request.urlopen("https://prices.azure.com/api/retail/prices?" + urllib.parse.urlencode({"$filter": f})))
+          for i in d["Items"]:
+              if "Speech" in i["productName"]:
+                  print(i["productName"], "|", i["meterName"], "|", i["retailPrice"], i["unitOfMeasure"], "|", i["skuName"])
+          PY
+      - name: YouTube token -> channel
+        continue-on-error: true
+        run: python scripts/yt_upload.py --check
+      - name: Pexels and Pixabay
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          r = urllib.request.Request("https://api.pexels.com/videos/search?query=rain&per_page=1", headers={"Authorization": os.environ["PEXELS_API_KEY"], "User-Agent": "pit-boss-studio"})
+          print("PEXELS OK", json.load(urllib.request.urlopen(r)).get("total_results"))
+          if os.environ.get("PIXABAY_API_KEY"):
+              r = urllib.request.Request("https://pixabay.com/api/videos/?q=rain&per_page=3&key=" + os.environ["PIXABAY_API_KEY"], headers={"User-Agent": "pit-boss-studio"})
+              print("PIXABAY OK", json.load(urllib.request.urlopen(r)).get("totalHits"))
+          PY
+      - run: python scripts/budget.py status
