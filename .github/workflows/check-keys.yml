@@ -41,11 +41,17 @@ jobs:
         run: |
           python - <<'PY'
           import json, urllib.parse, urllib.request
-          f = "serviceName eq 'Cognitive Services' and armRegionName eq 'eastus' and contains(meterName, 'Neural')"
-          d = json.load(urllib.request.urlopen("https://prices.azure.com/api/retail/prices?" + urllib.parse.urlencode({"$filter": f})))
-          for i in d["Items"]:
-              if "Speech" in i["productName"]:
-                  print(i["productName"], "|", i["meterName"], "|", i["retailPrice"], i["unitOfMeasure"], "|", i["skuName"])
+          f = "serviceName eq 'Cognitive Services' and armRegionName eq 'eastus' and priceType eq 'Consumption'"
+          url = "https://prices.azure.com/api/retail/prices?" + urllib.parse.urlencode({"$filter": f})
+          n = 0
+          while url:
+              d = json.load(urllib.request.urlopen(url))
+              for i in d["Items"]:
+                  t = (i["productName"] + " " + i["meterName"]).lower()
+                  if "speech" in t and ("neural" in t or "tts" in t or "text to speech" in t):
+                      print(i["productName"], "|", i["meterName"], "|", i["retailPrice"], i["unitOfMeasure"], "|", i["skuName"]); n += 1
+              url = d.get("NextPageLink")
+          print("matched", n)
           PY
       - name: YouTube token -> channel
         continue-on-error: true
