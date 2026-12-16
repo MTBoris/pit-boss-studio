@@ -1,0 +1,12 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-16T19:25:20+00:00",
+    "usd": 0.0137,
+    "what": "tts batch walt-style-test (3 lines, ~47s)",
+    "chars": 657
+   }
+  ]
+ }
+}
