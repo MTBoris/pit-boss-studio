@@ -1,6 +1,6 @@
 # 001-the-will — script (generated from storyboard.json)
 
-2284 words ≈ 16.9 min at 135 wpm. Plain text = Walt (narrator); NAME: "…" = that character's own voice.
+2294 words ≈ 17.0 min at 135 wpm. Plain text = Walt (narrator); NAME: "…" = that character's own voice.
 
 ## Hook
 
@@ -151,7 +151,7 @@ I asked him straight. He answered straight. No hands to the face. No collar. Eye
 Josh wasn't the problem. Josh was just a man who loved his wife and didn't know what to do about it.
 
 *[Kevin alone in his living room at night, admiring his new gold watch, smug]*
-Which brought me back to Kevin. But before I tell you how it ended, do an old man a favor. If you've ever had a Kevin in your family, hit like. And tell me in the comments: did you see it coming?
+Which brought me back to Kevin. But before I tell you how it ended, do an old man a favor. If you've ever had a Kevin in your family, hit like, and subscribe with the bell on if you haven't yet. And tell me in the comments: did you see it coming?
 
 ## The reveal
 

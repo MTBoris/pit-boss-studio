@@ -176,7 +176,7 @@ beat("false", "{josh|I went to beg him,} Josh said. {josh|I told Kevin he could 
      D("Memory: Kevin laughing in Josh's face in the rainy parking lot", ["kevin", "josh"], "parking_lot", fx=["rain"]))
 beat("false", "Josh wasn't the problem. Josh was just a man who loved his wife and didn't know what to do about it.",
      D("Josh and Emily embracing on their small porch at night under a porch light", ["josh", "emily"], fx=["rain"]))
-beat("false", "Which brought me back to Kevin. But before I tell you how it ended, do an old man a favor. If you've ever had a Kevin in your family, hit like. And tell me in the comments: did you see it coming?",
+beat("false", "Which brought me back to Kevin. But before I tell you how it ended, do an old man a favor. If you've ever had a Kevin in your family, hit like, and subscribe with the bell on if you haven't yet. And tell me in the comments: did you see it coming?",
      D("Kevin alone in his living room at night, admiring his new gold watch, smug", ["kevin"]), pause=0.8)
 
 # ---------------- REVEAL ----------------
