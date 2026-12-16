@@ -7,8 +7,8 @@ import base64, datetime, json, os, sys, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import budget  # noqa: E402
 
-MODEL = os.environ.get("LYRIA_MODEL", "lyria-3-pro-preview")
-PRICE = 0.10  # conservative per track; check the pricing page before raising use
+MODEL = os.environ.get("LYRIA_MODEL", "lyria-3.5")
+PRICE = 0.10  # pricing page (ai.google.dev, copy 2026-11-03): lyria-3.5 full song $0.08; reserve a bit more
 PROMPTS = [
     "A slow, quiet film-noir jazz bed, about 2 minutes 30 seconds: brushed drums, upright bass walking softly, muted trumpet phrases far in the background, sparse late-night piano. Moody, rainy city at 2 AM. Instrumental only, no vocals. Low dynamics, suitable under a spoken narration.",
     "A quiet, tense detective-jazz underscore, about 2 minutes 30 seconds: soft upright bass ostinato, brushed snare, low tenor saxophone with long notes, vibraphone touches. Suspense without drama. Instrumental only, no vocals, stays soft under narration.",

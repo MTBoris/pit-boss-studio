@@ -33,7 +33,7 @@ def find_video(obj):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("frame"); ap.add_argument("out"); ap.add_argument("who"); ap.add_argument("line"); ap.add_argument("action")
-    ap.add_argument("--seconds", type=int, default=6); ap.add_argument("--resolution", default="720p")
+    ap.add_argument("--seconds", type=int, default=6)  # API default is 10s unless duration is sent (3s..15s); ap.add_argument("--resolution", default="720p")
     a = ap.parse_args()
     voices = json.load(open(os.path.join(budget.ROOT, "config", "voices.json")))["voices"]
     cast = json.load(open(os.path.join(budget.ROOT, "characters", "cast.json")))["characters"]
@@ -49,7 +49,7 @@ def main():
     budget.reserve(rate * a.seconds, f"omni talk {a.who} {os.path.basename(a.out)}", seconds=a.seconds)
     img = base64.b64encode(open(a.frame, "rb").read()).decode()
     body = {"model": MODEL, "input": [{"type": "image", "mime_type": "image/png", "data": img}, {"type": "text", "text": prompt}],
-            "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": a.resolution}}
+            "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": a.resolution, "duration": f"{a.seconds}s"}}
     req = urllib.request.Request(f"{API}/interactions", data=json.dumps(body).encode(), method="POST",
                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
     try:

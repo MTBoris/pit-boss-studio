@@ -24,7 +24,7 @@
     },
     "gemini-omni-1.2-flash": {
       "720p_per_second": 0.07,
-      "_source": "Gemini API: $12 per 1M video output tokens, 5,792 tokens/s at 720p (third-party summary; same price recorded in Film of Dream)"
+      "_source": "Google blog, Nov 5 2026 (introducing-gemini-omni-1-2-flash): $0.07/s at 720p; API default length 10s, set response_format.duration 3s..15s"
     }
   }
 }
