@@ -59,8 +59,17 @@ beat("client", "Ray died in March. Two weeks after the funeral, Emily's older br
      D("Close-up of a will on a dark wood table with a notary stamp and signatures, text unreadable", place="lawyer_office"),
      D("A modest family house on a quiet street at dusk", fx=["rain"]),
      D("An old faded pickup truck parked in a driveway at night under a street lamp", fx=["rain"]))
+beat("client", "She told me about the reading. The lawyer's office, the rain, the folding chairs. Kevin sat by the window in a new suit and never once looked at her. When the lawyer finished, Emily asked him one thing. {emily|Kevin. When did Dad sign this?} He didn't even turn around. {kevin|Dad made his choice, Em. Don't make this ugly.}",
+     D("A small lawyer's office during a will reading in the rain: Emily on a folding chair looking at her brother, Kevin by the window in a new dark suit, turned away", ["emily", "kevin"], "lawyer_office", fx=["rain"]),
+     D("Kevin by the rainy window, back half turned, cold, speaking over his shoulder", ["kevin"], "lawyer_office", fx=["rain"]) | {"talk": "kevin"},
+     S("rain on office window grey day"))
 beat("client", "The will before that one, written in 2019, split it all down the middle.",
      D("Two documents side by side on a table, one older and yellowed, a hand drawing a line down the middle of a sheet with a pencil", place="lawyer_office"))
+beat("client", "Then she told me about the last three years. Every Wednesday she drove her father to the heart doctor in Bayview. Forty minutes each way. He made her stop for a lemon donut on the way home, every single time, and every single time he told her not to tell the doctor. Kevin came by when he needed something. Thanksgiving, if there was pie. Otherwise, when he needed to borrow the truck.",
+     D("Memory: Emily driving an old car on a coastal road on a grey morning, her father Ray in the passenger seat laughing, holding a paper bag from a donut shop", ["emily", "ray"]),
+     D("Memory: Ray and Emily in a small hospital waiting room, Ray making a face at a magazine, Emily smiling despite herself", ["emily", "ray"]),
+     S("coastal road driving cloudy morning"),
+     D("Memory: a family Thanksgiving table, Kevin arriving late at the door with his car keys in hand, Ray at the head of the table", ["kevin", "ray"]))
 beat("client", "{emily|Kevin says Dad changed his mind,} Emily told me. {emily|He says I didn't visit enough.} She looked at her hands. {emily|I drove him to every doctor's appointment for three years.}",
      D("Emily in the diner booth looking down at her hands on the table, hurt and tired", ["emily"], "diner"),
      D("Memory: Emily helping her elderly father Ray out of a car in a hospital parking lot", ["emily", "ray"]),
@@ -135,7 +144,7 @@ beat("clues", "Kevin Carver.",
 beat("clues", "Back at the Lucky Seven, Dot topped off my coffee without asking. She's been pouring for me for eleven years. She knew Ray too. Everybody on this side of Harbor Point knew Ray.",
      D("Dot pouring coffee into Walt's cup at the diner counter at night", ["dot", "walt"], "diner", fx=["neon"]),
      S("coffee pouring into cup slow motion"))
-beat("clues", "{dot|He sat right there in February, Walt. Ordered the rhubarb pie and didn't eat it.} I asked if he'd said anything. {dot|Said Kevin came by again. Wanting money for some boat. Said, Dot, I gave that boy a down payment, a truck and a second chance. I'm all out of chances.}",
+beat("clues", "{dot|He sat right there in February, Walt. Ordered the rhubarb pie and didn't eat it.} I asked if he'd said anything. {dot|Said Kevin came by again. Wanting money for some boat. Said, Dot, I gave that boy a down payment, a used car and a second chance. I'm all out of chances.}",
      D("Dot leaning on the counter, talking to Walt in a low voice, a coffee pot in her hand", ["dot"], "diner") | {"talk": "dot"},
      D("Memory: Ray alone at the diner counter in winter, an untouched slice of pie in front of him, tired", ["ray"], "diner"),
      D("A shiny new speedboat on a trailer in a driveway at night, a price tag hanging from it, no readable text", fx=["rain"]))
@@ -151,6 +160,10 @@ beat("false", "Emily's husband, Josh, had been pushing her hard to fight the wil
      S("car headlights rain night"))
 beat("false", "Emily went white when I showed her. If her own husband was in on something with Kevin...",
      D("Emily in the diner booth staring at a phone screen held by Walt, her face pale with shock", ["emily", "walt"], "diner"))
+beat("false", "That night she went home and asked him. I wasn't there, but she told me later. Their kitchen, the dishwasher running, the kids asleep upstairs. {emily|Were you with Kevin the other night?} Josh didn't answer right away. And that, she said, was the longest second of her marriage.",
+     D("A small family kitchen at night, Emily standing by the counter with her arms folded, Josh at the table looking up, a single warm lamp", ["emily", "josh"]),
+     D("Close-up of Emily, hurt and afraid, waiting for an answer", ["emily"]) | {"talk": "emily"},
+     S("kitchen night dishwasher light"))
 beat("false", "So I sat Josh down at the Lucky Seven. Dot brought pie. Josh didn't touch it.",
      D("Dot setting a slice of cherry pie in front of Josh in the diner booth, Walt opposite", ["dot", "josh", "walt"], "diner"),
      D("Close-up of an untouched slice of pie and a fork on a diner table", place="diner"))
@@ -235,15 +248,23 @@ beat("justice", "He used to flip it and tell me, {ray|This one goes to whichever
      D("Memory: Ray flipping a red chip into the air at the blackjack table, winking", ["ray"], "blackjack_pit"))
 beat("justice", "It was in the pocket of the jacket he left to Emily.",
      D("Emily holding an old brown corduroy jacket, finding the chip in the pocket", ["emily"]))
+beat("justice", "She'd taken it from the house on Bay Street the day after the funeral. Quiet rooms. Ray's reading glasses still on the windowsill. His jacket on the hook by the door, where it had hung for thirty years. It was the only thing she took.",
+     D("A quiet, modest family living room in soft afternoon light, an empty armchair, a pair of reading glasses on the windowsill", ),
+     D("An old brown corduroy jacket hanging on a hook by a front door, sunlight on it", ),
+     D("Emily standing in the empty hallway, reaching for her father's jacket", ["emily"]))
 beat("justice", "Ray knew. Ray always knew.",
      D("Walt looking at the chip in Emily's palm, a quiet warm smile, amber light", ["walt", "emily"], "diner"),
      S("sunrise ocean calm"), pause=1.2)
 
+beat("justice", "That night I did something I don't do often enough. I called Annie. My daughter. Thirty years old, two states away, and still the best thing I ever did. She calls me every Sunday. I never call first. She picked up on the second ring and asked what was wrong. Nothing, I told her. Just your dad. She was quiet a second. Then she laughed and said it was the strangest thing I'd ever said to her. We talked for an hour.",
+     D("Walt alone in his small apartment above a laundromat at night, sitting on the edge of the bed, an old phone to his ear, the neon of the street through the blinds", ["walt"], fx=["neon"]),
+     D("Close-up of an old cell phone on a nightstand next to a green casino chip, screen glowing: calling", fx=["neon"]),
+     S("night window blinds city light"))
 beat("justice", "People ask me why I still do this. Retired men are supposed to fish. But thirty-one years on a casino floor teach you that most people aren't crooks. They're just scared. And somewhere along the way, somebody decided the scared ones should lose to the liars. I never liked those odds.",
      D("Walt alone in his diner booth at dawn, the first daylight on the wet street outside, chip resting on the table", ["walt"], "diner"),
      S("empty street dawn after rain"))
 # ---------------- TEASER ----------------
-beat("teaser", "The bell over the door rang again before Emily's coffee got cold.",
+beat("teaser", "A few nights later, the bell over the door rang before my coffee got cold.",
      D("Close-up of a small brass bell above a diner door, swinging", place="diner", fx=["neon"]))
 beat("teaser", "A man in a good coat. Wedding ring he kept twisting.",
      D("Silhouette of a man in an expensive long coat standing in the diner doorway at night, rain behind him, face in shadow", place="diner", fx=["rain", "neon"]),

@@ -1,6 +1,6 @@
 # 001-the-will — script (generated from storyboard.json)
 
-1872 words ≈ 13.9 min at 135 wpm. Plain text = Walt (narrator); NAME: "…" = that character's own voice.
+2181 words ≈ 16.2 min at 135 wpm. Plain text = Walt (narrator); NAME: "…" = that character's own voice.
 
 ## Hook
 
@@ -32,8 +32,14 @@ I did. Ray Carver. Retired machinist. Bad knees, good jokes. Played five-dollar 
 *[rain cemetery umbrella; Kevin walking confidently into a lawyer's office holding a document, gold watch on his wrist; Close-up of a will on a dark wood table with a notary stamp and signatures, text unreadable; A modest family house on a quiet street at dusk; An old faded pickup truck parked in a driveway at night under a street lamp]*
 Ray died in March. Two weeks after the funeral, Emily's older brother Kevin walked into the family lawyer's office with a will nobody had ever seen. Dated last spring. Signed, stamped, witnessed. It left everything to Kevin. The house on Bay Street. The savings. Even Ray's old truck.
 
+*[A small lawyer's office during a will reading in the rain: Emily on a folding chair looking at her brother, Kevin by the window in a new dark suit, turned away; Kevin by the rainy window, back half turned, cold, speaking over his shoulder; rain on office window grey day]*
+She told me about the reading. The lawyer's office, the rain, the folding chairs. Kevin sat by the window in a new suit and never once looked at her. When the lawyer finished, Emily asked him one thing. **EMILY:** "Kevin. When did Dad sign this?" He didn't even turn around. **KEVIN:** "Dad made his choice, Em. Don't make this ugly."
+
 *[Two documents side by side on a table, one older and yellowed, a hand drawing a line down the middle of a sheet with a pencil]*
 The will before that one, written in 2019, split it all down the middle.
+
+*[Memory: Emily driving an old car on a coastal road on a grey morning, her father Ray in the passenger seat laughing, holding a paper bag from a donut shop; Memory: Ray and Emily in a small hospital waiting room, Ray making a face at a magazine, Emily smiling despite herself; coastal road driving cloudy morning; Memory: a family Thanksgiving table, Kevin arriving late at the door with his car keys in hand, Ray at the head of the table]*
+Then she told me about the last three years. Every Wednesday she drove her father to the heart doctor in Bayview. Forty minutes each way. He made her stop for a lemon donut on the way home, every single time, and every single time he told her not to tell the doctor. Kevin came by when he needed something. Thanksgiving, if there was pie. Otherwise, when he needed to borrow the truck.
 
 *[Emily in the diner booth looking down at her hands on the table, hurt and tired; Memory: Emily helping her elderly father Ray out of a car in a hospital parking lot; car driving rain windshield wipers]*
 **EMILY:** "Kevin says Dad changed his mind," Emily told me. **EMILY:** "He says I didn't visit enough." She looked at her hands. **EMILY:** "I drove him to every doctor's appointment for three years."
@@ -113,7 +119,7 @@ Kevin Carver.
 Back at the Lucky Seven, Dot topped off my coffee without asking. She's been pouring for me for eleven years. She knew Ray too. Everybody on this side of Harbor Point knew Ray.
 
 *[Dot leaning on the counter, talking to Walt in a low voice, a coffee pot in her hand; Memory: Ray alone at the diner counter in winter, an untouched slice of pie in front of him, tired; A shiny new speedboat on a trailer in a driveway at night, a price tag hanging from it, no readable text]*
-**DOT:** "He sat right there in February, Walt. Ordered the rhubarb pie and didn't eat it." I asked if he'd said anything. **DOT:** "Said Kevin came by again. Wanting money for some boat. Said, Dot, I gave that boy a down payment, a truck and a second chance. I'm all out of chances."
+**DOT:** "He sat right there in February, Walt. Ordered the rhubarb pie and didn't eat it." I asked if he'd said anything. **DOT:** "Said Kevin came by again. Wanting money for some boat. Said, Dot, I gave that boy a down payment, a used car and a second chance. I'm all out of chances."
 
 *[Dot wiping the diner counter, looking at Walt over her cat-eye glasses]*
 She wiped a counter that didn't need wiping. **DOT:** "A man who talks like that doesn't leave the boy everything, honey." Dot was right. But Dot isn't evidence either.
@@ -128,6 +134,9 @@ Emily's husband, Josh, had been pushing her hard to fight the will. Too hard, sh
 
 *[Emily in the diner booth staring at a phone screen held by Walt, her face pale with shock]*
 Emily went white when I showed her. If her own husband was in on something with Kevin...
+
+*[A small family kitchen at night, Emily standing by the counter with her arms folded, Josh at the table looking up, a single warm lamp; Close-up of Emily, hurt and afraid, waiting for an answer; kitchen night dishwasher light]*
+That night she went home and asked him. I wasn't there, but she told me later. Their kitchen, the dishwasher running, the kids asleep upstairs. **EMILY:** "Were you with Kevin the other night?" Josh didn't answer right away. And that, she said, was the longest second of her marriage.
 
 *[Dot setting a slice of cherry pie in front of Josh in the diner booth, Walt opposite; Close-up of an untouched slice of pie and a fork on a diner table]*
 So I sat Josh down at the Lucky Seven. Dot brought pie. Josh didn't touch it.
@@ -217,8 +226,14 @@ He used to flip it and tell me, **RAY:** "This one goes to whichever of my kids 
 *[Emily holding an old brown corduroy jacket, finding the chip in the pocket]*
 It was in the pocket of the jacket he left to Emily.
 
+*[A quiet, modest family living room in soft afternoon light, an empty armchair, a pair of reading glasses on the windowsill; An old brown corduroy jacket hanging on a hook by a front door, sunlight on it; Emily standing in the empty hallway, reaching for her father's jacket]*
+She'd taken it from the house on Bay Street the day after the funeral. Quiet rooms. Ray's reading glasses still on the windowsill. His jacket on the hook by the door, where it had hung for thirty years. It was the only thing she took.
+
 *[Walt looking at the chip in Emily's palm, a quiet warm smile, amber light; sunrise ocean calm]*
 Ray knew. Ray always knew.
+
+*[Walt alone in his small apartment above a laundromat at night, sitting on the edge of the bed, an old phone to his ear, the neon of the street through the blinds; Close-up of an old cell phone on a nightstand next to a green casino chip, screen glowing: calling; night window blinds city light]*
+That night I did something I don't do often enough. I called Annie. My daughter. Thirty years old, two states away, and still the best thing I ever did. She calls me every Sunday. I never call first. She picked up on the second ring and asked what was wrong. Nothing, I told her. Just your dad. She was quiet a second. Then she laughed and said it was the strangest thing I'd ever said to her. We talked for an hour.
 
 *[Walt alone in his diner booth at dawn, the first daylight on the wet street outside, chip resting on the table; empty street dawn after rain]*
 People ask me why I still do this. Retired men are supposed to fish. But thirty-one years on a casino floor teach you that most people aren't crooks. They're just scared. And somewhere along the way, somebody decided the scared ones should lose to the liars. I never liked those odds.
@@ -226,7 +241,7 @@ People ask me why I still do this. Retired men are supposed to fish. But thirty-
 ## Teaser
 
 *[Close-up of a small brass bell above a diner door, swinging]*
-The bell over the door rang again before Emily's coffee got cold.
+A few nights later, the bell over the door rang before my coffee got cold.
 
 *[Silhouette of a man in an expensive long coat standing in the diner doorway at night, rain behind him, face in shadow; Close-up of a man's hands twisting a gold wedding ring]*
 A man in a good coat. Wedding ring he kept twisting.
