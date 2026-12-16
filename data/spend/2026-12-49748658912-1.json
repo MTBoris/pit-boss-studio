@@ -1,0 +1,38 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-16T07:58:42+00:00",
+    "usd": 0.0504,
+    "what": "image passport walt/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T07:59:10+00:00",
+    "usd": 0.0504,
+    "what": "image passport walt/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T07:59:35+00:00",
+    "usd": 0.0504,
+    "what": "image passport walt/profile",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T08:00:09+00:00",
+    "usd": 0.0504,
+    "what": "image passport walt/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   }
+  ]
+ }
+}
