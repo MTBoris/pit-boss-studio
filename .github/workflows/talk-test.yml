@@ -23,9 +23,18 @@ jobs:
           python scripts/omni_talk.py characters/${{ inputs.who }}/front.png tests_media/talk-${{ inputs.who }}-2.mp4 ${{ inputs.who }} "Please. Tell me the truth." "Close-up in a night diner booth, teal neon light from the window"
       - if: inputs.music != '0'
         run: python scripts/music.py ${{ inputs.music }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: talk-test
+          if-no-files-found: ignore
+          retention-days: 30
+          path: |
+            tests_media
+            music
+            data/spend
       - if: always()
         run: |
-          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git add tests_media music data/spend.json && git commit -m "Talking-scene test" && git pull --rebase -q && git push || echo "nothing to commit"
+          bash scripts/git_save.sh "Talking-scene test" tests_media music data/spend
       - run: python scripts/budget.py status
         if: always()
