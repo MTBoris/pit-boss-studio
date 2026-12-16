@@ -64,8 +64,11 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, urllib.request
-          r = urllib.request.Request("https://api.pexels.com/videos/search?query=rain&per_page=1", headers={"Authorization": os.environ["PEXELS_API_KEY"], "User-Agent": "pit-boss-studio"})
-          print("PEXELS OK", json.load(urllib.request.urlopen(r)).get("total_results"))
+          if os.environ.get("PEXELS_API_KEY"):
+              r = urllib.request.Request("https://api.pexels.com/videos/search?query=rain&per_page=1", headers={"Authorization": os.environ["PEXELS_API_KEY"], "User-Agent": "pit-boss-studio"})
+              print("PEXELS OK", json.load(urllib.request.urlopen(r)).get("total_results"))
+          else:
+              print("PEXELS: no key (optional)")
           if os.environ.get("PIXABAY_API_KEY"):
               r = urllib.request.Request("https://pixabay.com/api/videos/?q=rain&per_page=3&key=" + os.environ["PIXABAY_API_KEY"], headers={"User-Agent": "pit-boss-studio"})
               print("PIXABAY OK", json.load(urllib.request.urlopen(r)).get("totalHits"))
