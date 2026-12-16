@@ -111,7 +111,7 @@ beat("clues", "{kevin|Home, mostly,} Kevin said. {kevin|He liked his shows.}",
      D("Kevin answering with a too-easy smile, glancing slightly away, speaking", ["kevin"], "kevin_house") | {"talk": "kevin"})
 beat("clues", "And his right hand went up and tugged at his collar.",
      D("Close-up of Kevin's right hand tugging at the collar of his light-blue shirt", ["kevin"]))
-beat("clues", "I'd seen that move before. A thousand times. On his father. Until Martha passed, six years back, Ray's phone rang every Tuesday at half past two. Every Tuesday, he told her he was at the hardware store. And every Tuesday, his right hand went up and tugged at his collar. Twenty years at my table, and he never once knew he was doing it.",
+beat("clues", "I'd seen that move before. A thousand times. On his father. Until Martha passed, eight years back, Ray's phone rang every Tuesday at half past two. Every Tuesday, he told her he was at the hardware store. And every Tuesday, his right hand went up and tugged at his collar. Twenty years at my table, and he never once knew he was doing it.",
      D("Memory: Ray at the blackjack table holding a flip phone to his ear, tugging his shirt collar with his right hand, sheepish grin", ["ray"], "blackjack_pit"),
      D("Split composition: Kevin on the left and Ray on the right making the same collar-tugging gesture", ["kevin", "ray"]),
      S("casino chips stack dark"))
@@ -144,7 +144,7 @@ beat("clues", "She wiped a counter that didn't need wiping. {dot|A man who talks
 # ---------------- FALSE LEAD ----------------
 beat("false", "Now, here's where it got messy.",
      S("storm clouds night"))
-beat("false", "Emily's husband, Josh, had been pushing her hard to fight the will. Too hard, she said. And two nights after I took the case, Rico, he ran security at the Anchor for twenty years, now he helps me out, sent me a photo. Josh and Kevin. In a parking lot. Talking like old friends.",
+beat("false", "Emily's husband, Josh, had been pushing her hard to fight the will. Too hard, she said. And two nights after I took the case, Rico, who was keeping an eye on things for me, sent me a photo. Josh and Kevin. In a parking lot. Talking like old friends.",
      D("Josh arguing passionately with Emily in a small kitchen at night", ["josh", "emily"]),
      D("Rico sitting in a parked car at night, rain on the windshield, holding up a phone", ["rico"], fx=["rain"]),
      D("Night, a supermarket parking lot in light rain: Josh and Kevin standing by a car talking, seen from far away like a surveillance photo", ["josh", "kevin"], "parking_lot", fx=["rain"]),

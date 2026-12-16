@@ -1,6 +1,6 @@
 # 001-the-will — script (generated from storyboard.json)
 
-1877 words ≈ 13.9 min at 135 wpm. Plain text = Walt (narrator); NAME: "…" = that character's own voice.
+1872 words ≈ 13.9 min at 135 wpm. Plain text = Walt (narrator); NAME: "…" = that character's own voice.
 
 ## Hook
 
@@ -89,7 +89,7 @@ Then I asked him something simple. "Where did your dad spend his Tuesday afterno
 And his right hand went up and tugged at his collar.
 
 *[Memory: Ray at the blackjack table holding a flip phone to his ear, tugging his shirt collar with his right hand, sheepish grin; Split composition: Kevin on the left and Ray on the right making the same collar-tugging gesture; casino chips stack dark]*
-I'd seen that move before. A thousand times. On his father. Until Martha passed, six years back, Ray's phone rang every Tuesday at half past two. Every Tuesday, he told her he was at the hardware store. And every Tuesday, his right hand went up and tugged at his collar. Twenty years at my table, and he never once knew he was doing it.
+I'd seen that move before. A thousand times. On his father. Until Martha passed, eight years back, Ray's phone rang every Tuesday at half past two. Every Tuesday, he told her he was at the hardware store. And every Tuesday, his right hand went up and tugged at his collar. Twenty years at my table, and he never once knew he was doing it.
 
 *[Walt in the diner booth with a dry little smile, rolling the chip across his knuckles]*
 Tells run in families, the same as noses.
@@ -124,7 +124,7 @@ She wiped a counter that didn't need wiping. **DOT:** "A man who talks like that
 Now, here's where it got messy.
 
 *[Josh arguing passionately with Emily in a small kitchen at night; Rico sitting in a parked car at night, rain on the windshield, holding up a phone; Night, a supermarket parking lot in light rain: Josh and Kevin standing by a car talking, seen from far away like a surveillance photo; car headlights rain night]*
-Emily's husband, Josh, had been pushing her hard to fight the will. Too hard, she said. And two nights after I took the case, Rico, he ran security at the Anchor for twenty years, now he helps me out, sent me a photo. Josh and Kevin. In a parking lot. Talking like old friends.
+Emily's husband, Josh, had been pushing her hard to fight the will. Too hard, she said. And two nights after I took the case, Rico, who was keeping an eye on things for me, sent me a photo. Josh and Kevin. In a parking lot. Talking like old friends.
 
 *[Emily in the diner booth staring at a phone screen held by Walt, her face pale with shock]*
 Emily went white when I showed her. If her own husband was in on something with Kevin...
