@@ -16,6 +16,15 @@
       }
     },
     "azure_tts_neural_per_1m_chars": 15.0,
-    "_azure_note": "Verified 2026-12-16 via Azure Retail Prices API (eastus): 'S1 Neural Text To Speech Characters' = $15 per 1M (workflow Check keys and prices)"
+    "_azure_note": "Verified 2026-12-16 via Azure Retail Prices API (eastus): 'S1 Neural Text To Speech Characters' = $15 per 1M (workflow Check keys and prices)",
+    "gemini_tts_per_second": {
+      "until_2026-12-31": 0.000225,
+      "from_2027-01-01": 0.00045,
+      "_source": "ai.google.dev pricing: gemini-3.8-flash-tts $9 per 1M audio tokens = $0.00225 per 10 s through 2026-12-31, $18 from 2027-01-01"
+    },
+    "gemini-omni-1.2-flash": {
+      "720p_per_second": 0.07,
+      "_source": "Gemini API: $12 per 1M video output tokens, 5,792 tokens/s at 720p (third-party summary; same price recorded in Film of Dream)"
+    }
   }
 }

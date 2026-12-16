@@ -45,6 +45,12 @@ def tts_price(chars):
     return chars / 1e6 * cfg()["prices_usd"]["azure_tts_neural_per_1m_chars"]
 
 
+def gemini_tts_price(seconds):
+    p = cfg()["prices_usd"]["gemini_tts_per_second"]
+    rate = p["until_2026-12-31"] if month() <= "2026-12" else p["from_2027-01-01"]
+    return seconds * rate
+
+
 def check(usd, what=""):
     cap = cfg()["monthly_cap_usd"]
     now = spent()
@@ -59,6 +65,11 @@ def record(usd, what, **extra):
         {"t": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "usd": round(usd, 4), "what": what, **extra})
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
     json.dump(d, open(LEDGER, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+
+
+def refund(usd, what):
+    """The request was refused before any work (HTTP 4xx): it is not billed, take it off the ledger."""
+    record(-usd, "refund " + what)
 
 
 def reserve(usd, what, **extra):

@@ -98,6 +98,10 @@ def generate(out, prompt, refs=(), aspect=None, size=None, tag=""):
             return out
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code} {e.read()[:400].decode('utf-8', 'replace')}"
+            if 400 <= e.code < 500 and e.code != 429:
+                budget.refund(price, f"image {tag or os.path.basename(out)} (HTTP {e.code}, not billed)")
+                if e.code in (401, 402, 403):
+                    raise SystemExit(f"image refused: {last}")
         except Exception as e:  # noqa: BLE001
             last = str(e)[:500]
         print(f"attempt {attempt + 1} failed: {last}", flush=True)
