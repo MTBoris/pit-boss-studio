@@ -1,0 +1,31 @@
+name: Talking-scene test + music (paid, ~$2)
+on:
+  workflow_dispatch:
+    inputs:
+      who: {description: "Character", default: "emily"}
+      line: {description: "Line", default: "I want to know if my father really did this to me."}
+      music: {description: "Also make music tracks: number (0 = none)", default: "0"}
+permissions: {contents: write}
+concurrency: {group: paid-gemini, cancel-in-progress: false}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install --quiet pillow
+      - name: Two takes of the same character, to hear if the voice stays the same
+        run: |
+          mkdir -p tests_media
+          python scripts/omni_talk.py characters/${{ inputs.who }}/three_quarter.png tests_media/talk-${{ inputs.who }}-1.mp4 ${{ inputs.who }} "${{ inputs.line }}" "Close-up in a night diner booth, rain on the window behind"
+          python scripts/omni_talk.py characters/${{ inputs.who }}/front.png tests_media/talk-${{ inputs.who }}-2.mp4 ${{ inputs.who }} "Please. Tell me the truth." "Close-up in a night diner booth, teal neon light from the window"
+      - if: inputs.music != '0'
+        run: python scripts/music.py ${{ inputs.music }}
+      - if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add tests_media music data/spend.json && git commit -m "Talking-scene test" && git pull --rebase -q && git push || echo "nothing to commit"
+      - run: python scripts/budget.py status
+        if: always()
