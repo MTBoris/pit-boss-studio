@@ -1,1 +1,26 @@
-{"_note": "Every music track with its source and license. Only tracks with no third-party claims.", "tracks": []}
+{
+ "_note": "Every music track with its source and license. Only tracks with no third-party claims.",
+ "tracks": [
+  {
+   "file": "noir-01.mp3",
+   "source": "Generated with Google lyria-3.5 via Gemini API on 2026-12-16 for this series",
+   "author": "none (AI-generated, SynthID-watermarked)",
+   "license": "Output owned by the channel per Gemini API terms; no third-party rights",
+   "prompt": "A slow, quiet film-noir jazz bed, about 2 minutes 30 seconds: brushed drums, upright bass walking softly, muted trumpet phrases far in the background, sparse late-night piano. Moody, rainy city at 2 AM. Instrumental only, no vocals. Low dynamics, suitable under a spoken narration."
+  },
+  {
+   "file": "noir-02.mp3",
+   "source": "Generated with Google lyria-3.5 via Gemini API on 2026-12-16 for this series",
+   "author": "none (AI-generated, SynthID-watermarked)",
+   "license": "Output owned by the channel per Gemini API terms; no third-party rights",
+   "prompt": "A quiet, tense detective-jazz underscore, about 2 minutes 30 seconds: soft upright bass ostinato, brushed snare, low tenor saxophone with long notes, vibraphone touches. Suspense without drama. Instrumental only, no vocals, stays soft under narration."
+  },
+  {
+   "file": "noir-03.mp3",
+   "source": "Generated with Google lyria-3.5 via Gemini API on 2026-12-16 for this series",
+   "author": "none (AI-generated, SynthID-watermarked)",
+   "license": "Output owned by the channel per Gemini API terms; no third-party rights",
+   "prompt": "A warm, gentle noir-jazz ballad, about 2 minutes 30 seconds: soft piano chords, brushed drums, upright bass, a mellow clarinet melody. Hopeful dawn after the rain. Instrumental only, no vocals, soft enough to sit under a voice."
+  }
+ ]
+}

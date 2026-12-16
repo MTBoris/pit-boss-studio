@@ -1,0 +1,43 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-16T16:44:20+00:00",
+    "usd": 0.42,
+    "what": "omni talk emily talk-emily-1.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-16T16:44:43+00:00",
+    "usd": 0.0026,
+    "what": "omni talk emily length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-16T16:44:43+00:00",
+    "usd": 0.42,
+    "what": "omni talk emily talk-emily-2.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-16T16:45:08+00:00",
+    "usd": 0.0026,
+    "what": "omni talk emily length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-16T16:45:08+00:00",
+    "usd": 0.1,
+    "what": "music noir-01.mp3"
+   },
+   {
+    "t": "2026-12-16T16:45:40+00:00",
+    "usd": 0.1,
+    "what": "music noir-02.mp3"
+   },
+   {
+    "t": "2026-12-16T16:46:06+00:00",
+    "usd": 0.1,
+    "what": "music noir-03.mp3"
+   }
+  ]
+ }
+}
