@@ -8,7 +8,7 @@ Never prints tokens.
 """
 import json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
-CHANNEL_ID = "UCrfe6VfkH1ycFgxoTNXvSQ"
+CHANNEL_ID = "UCrfe6VfkH1ycFfgxoTNXvSQ"  # GiftMorrow (confirmed by the token, 2026-12-16)
 
 
 def token():
