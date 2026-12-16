@@ -65,11 +65,11 @@
     "diner": "Interior of the Lucky Seven, a small 24-hour roadside diner at night: red vinyl booths, chrome counter with stools, pie case, rain-streaked windows with teal neon glow from outside, warm amber pendant lamps. Third booth from the door.",
     "diner_ext": "Exterior of the Lucky Seven diner at night in the rain: a small chrome-and-glass diner with a glowing teal neon sign shaped like the number seven (no readable words), wet parking lot reflecting neon.",
     "anchor_ext": "Exterior of the Silver Anchor, a fictional mid-size seaside casino hotel on a boardwalk at night: art-deco facade, a large neon anchor emblem (no readable words), wet pavement reflecting teal and amber light, ocean in the background.",
-    "poker_room": "Inside a casino poker room, late afternoon: rows of oval green-felt poker tables under low amber lights, padded rails, chip racks, ceiling camera domes, no readable signs.",
     "kevin_house": "A small suburban two-story house at dusk in the rain, porch light on, a new pickup truck in the driveway.",
     "notary_office": "A cramped strip-mall notary office: metal desk, stamp and ink pad, a thick logbook, filing cabinets, framed high-school football team photo on the wood-panel wall, fluorescent light mixed with teal neon from the window.",
     "parking_lot": "An empty supermarket parking lot at night, light rain, sodium street lamps, two parked cars.",
     "lawyer_office": "A small-town lawyer's office: dark wood conference table, green banker's lamp, law books, rain on the window, amber light.",
-    "courthouse": "Steps and columns of a small-town county courthouse, grey morning sky breaking into sunlight."
+    "courthouse": "Steps and columns of a small-town county courthouse, grey morning sky breaking into sunlight.",
+    "blackjack_pit": "A casino table-games pit, late afternoon: semicircular green-felt blackjack tables with dealer chip trays and card shoes, the pit podium with a computer terminal in the middle, black ceiling camera domes, warm amber light, no readable signs."
   }
 }

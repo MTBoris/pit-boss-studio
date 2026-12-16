@@ -101,15 +101,15 @@
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Memory scene: Ray Carver sits at a green-felt poker table in a casino poker room, cards in hand, grinning, a wall clock behind him showing 2:30, warm amber haze",
+     "prompt": "Memory scene: Ray Carver sits at a green-felt blackjack table in the casino pit, two cards face up in front of him, grinning, warm amber haze",
      "cast": [
       "ray"
      ],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     },
     {
      "kind": "stock",
-     "query": "playing cards shuffle dark table"
+     "query": "playing cards dealing blackjack table"
     }
    ],
    "pause_after": 0.8
@@ -203,7 +203,7 @@
   },
   {
    "part": "client",
-   "text": "Emily Carver came in on a Thursday. She didn't order. She just put the folder on the table and said, \"You knew my father.\"",
+   "text": "Emily Carver came in on a Thursday. She didn't order. She just put the folder on the table and said, {emily|You knew my father.}",
    "shots": [
     {
      "kind": "draw",
@@ -230,27 +230,27 @@
   },
   {
    "part": "client",
-   "text": "I did. Ray Carver. Retired machinist. Bad knees, good jokes. Played seven-card stud every Tuesday from one to six, and tipped the dealers like a gentleman even when he lost.",
+   "text": "I did. Ray Carver. Retired machinist. Bad knees, good jokes. Played five-dollar blackjack at my table every Tuesday from one to six, and tipped the dealers like a gentleman even when he lost.",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Memory scene: Ray Carver laughing at a poker table, telling a joke to other players seen from behind",
+     "prompt": "Memory scene: Ray Carver laughing at a blackjack table, telling a joke to other players seen from behind",
      "cast": [
       "ray"
      ],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     },
     {
      "kind": "draw",
-     "prompt": "Memory scene: Ray Carver sliding a tip chip toward a dealer whose face is out of frame, gentlemanly smile",
+     "prompt": "Memory scene: Ray Carver placing a tip chip for the dealer next to his bet, dealer's face out of frame, gentlemanly smile",
      "cast": [
       "ray"
      ],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     },
     {
      "kind": "stock",
-     "query": "poker cards table close up"
+     "query": "blackjack cards table close up"
     }
    ],
    "pause_after": 0.5
@@ -311,7 +311,7 @@
   },
   {
    "part": "client",
-   "text": "\"Kevin says Dad changed his mind,\" Emily told me. \"He says I didn't visit enough.\" She looked at her hands. \"I drove him to every doctor's appointment for three years.\"",
+   "text": "{emily|Kevin says Dad changed his mind,} Emily told me. {emily|He says I didn't visit enough.} She looked at her hands. {emily|I drove him to every doctor's appointment for three years.}",
    "shots": [
     {
      "kind": "draw",
@@ -372,15 +372,16 @@
   },
   {
    "part": "client",
-   "text": "\"I want to know if my father really did this to me.\"",
+   "text": "{emily|I want to know if my father really did this to me.}",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Close-up of Emily looking straight at Walt, eyes wet but determined",
+     "prompt": "Close-up of Emily looking straight at Walt, eyes wet but determined, speaking",
      "cast": [
       "emily"
      ],
-     "place": "diner"
+     "place": "diner",
+     "talk": "emily"
     }
    ],
    "pause_after": 0.5
@@ -399,6 +400,34 @@
     }
    ],
    "pause_after": 0.8
+  },
+  {
+   "part": "client",
+   "text": "People think reading a liar is some kind of magic. It isn't. It's paying attention for a living. A man with a good hand sits still. A man with a bad hand gets busy. He straightens his chips, checks his watch, touches his face. The body knows the truth before the mouth decides what to say. Thirty-one years, I watched hands. Hands are honest, even when people aren't.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Memory: a row of players' hands on a blackjack table seen from the dealer's side: one hand still, one fidgeting with chips, one touching a watch",
+     "cast": [],
+     "place": "blackjack_pit"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Walt's eyes in the shadow of the diner booth, watching, teal neon reflection",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner",
+     "fx": [
+      "neon"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "hands stacking casino chips close up"
+    }
+   ],
+   "pause_after": 0.5
   },
   {
    "part": "clues",
@@ -455,6 +484,87 @@
     {
      "kind": "stock",
      "query": "security camera ceiling"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "So that night I walked the boardwalk to the back of the Silver Anchor. Rico was waiting under the loading-dock light, the way he used to wait for me at the end of a double shift. Twenty years he ran security at the Anchor. Now he runs a small security company and drinks my coffee.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt walking alone along a wet boardwalk at night toward the back of a big casino, neon glow, light rain",
+     "cast": [
+      "walt"
+     ],
+     "place": "anchor_ext",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Rico leaning against a wall under a single loading-dock lamp behind the casino, arms folded, rain falling through the light",
+     "cast": [
+      "rico"
+     ],
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "boardwalk night lights rain"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "{rico|You know I can't pull tapes for you anymore, Walt.} I know, I told him. I'm not asking for tapes. I'm asking what they keep. {rico|Video, a few months. Player ratings, years. Every card, every table, every minute.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Rico talking to Walt under the loading-dock light, calm, rain behind them",
+     "cast": [
+      "rico",
+      "walt"
+     ],
+     "fx": [
+      "rain"
+     ],
+     "talk": "rico"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Walt listening with a faint smile, hands in his coat pockets",
+     "cast": [
+      "walt"
+     ],
+     "fx": [
+      "rain"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "That was all I needed to hear. A man can lie to a lawyer, a notary and his own sister. He can't lie to a rating slip.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Walt rolling the green chip across his knuckles in the rain, the casino neon behind him",
+     "cast": [
+      "walt"
+     ],
+     "place": "anchor_ext",
+     "fx": [
+      "rain",
+      "neon"
+     ]
     }
    ],
    "pause_after": 0.5
@@ -528,14 +638,16 @@
   },
   {
    "part": "clues",
-   "text": "\"Home, mostly,\" Kevin said. \"He liked his shows.\"",
+   "text": "{kevin|Home, mostly,} Kevin said. {kevin|He liked his shows.}",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Kevin answering with a too-easy smile, glancing slightly away",
+     "prompt": "Kevin answering with a too-easy smile, glancing slightly away, speaking",
      "cast": [
       "kevin"
-     ]
+     ],
+     "place": "kevin_house",
+     "talk": "kevin"
     }
    ],
    "pause_after": 0.5
@@ -556,15 +668,15 @@
   },
   {
    "part": "clues",
-   "text": "I'd seen that move before. Five thousand times. On his father. Ray Carver tugged his collar every time he bluffed. Thirty years at my table, and he never once knew he was doing it.",
+   "text": "I'd seen that move before. A thousand times. On his father. Until Martha passed, six years back, Ray's phone rang every Tuesday at half past two. Every Tuesday, he told her he was at the hardware store. And every Tuesday, his right hand went up and tugged at his collar. Twenty years at my table, and he never once knew he was doing it.",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Memory: Ray at the poker table tugging his shirt collar while pushing chips forward in a bluff",
+     "prompt": "Memory: Ray at the blackjack table holding a flip phone to his ear, tugging his shirt collar with his right hand, sheepish grin",
      "cast": [
       "ray"
      ],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     },
     {
      "kind": "draw",
@@ -576,7 +688,7 @@
     },
     {
      "kind": "stock",
-     "query": "poker chips stack dark"
+     "query": "casino chips stack dark"
     }
    ],
    "pause_after": 0.5
@@ -617,16 +729,17 @@
   },
   {
    "part": "clues",
-   "text": "Dale Pruitt had a strip-mall office between a vape shop and a tax preparer. He showed me his logbook. There it was: March 4th, 2:30, Raymond Carver, signature, driver's license number.",
+   "text": "Dale Pruitt had a strip-mall office between a vape shop and a tax preparer. He showed me his logbook before I even asked. {dale|Everything's in order, Mr. Kessler. Everything's always in order here.} He said it twice. Honest men say things once. There it was: March 4th, 2:30, Raymond Carver, signature, driver's license number.",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Dale behind his metal desk, nervously opening a thick logbook for Walt",
+     "prompt": "Dale behind his metal desk, nervously opening a thick logbook for Walt, talking too fast",
      "cast": [
       "dale",
       "walt"
      ],
-     "place": "notary_office"
+     "place": "notary_office",
+     "talk": "dale"
     },
     {
      "kind": "draw",
@@ -696,6 +809,76 @@
     }
    ],
    "pause_after": 0.9
+  },
+  {
+   "part": "clues",
+   "text": "Back at the Lucky Seven, Dot topped off my coffee without asking. She's been pouring for me for eleven years. She knew Ray too. Everybody on this side of Harbor Point knew Ray.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dot pouring coffee into Walt's cup at the diner counter at night",
+     "cast": [
+      "dot",
+      "walt"
+     ],
+     "place": "diner",
+     "fx": [
+      "neon"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "coffee pouring into cup slow motion"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "{dot|He sat right there in February, Walt. Ordered the rhubarb pie and didn't eat it.} I asked if he'd said anything. {dot|Said Kevin came by again. Wanting money for some boat. Said, Dot, I gave that boy a down payment, a truck and a second chance. I'm all out of chances.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dot leaning on the counter, talking to Walt in a low voice, a coffee pot in her hand",
+     "cast": [
+      "dot"
+     ],
+     "place": "diner",
+     "talk": "dot"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Memory: Ray alone at the diner counter in winter, an untouched slice of pie in front of him, tired",
+     "cast": [
+      "ray"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "A shiny new speedboat on a trailer in a driveway at night, a price tag hanging from it, no readable text",
+     "cast": [],
+     "fx": [
+      "rain"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "She wiped a counter that didn't need wiping. {dot|A man who talks like that doesn't leave the boy everything, honey.} Dot was right. But Dot isn't evidence either.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dot wiping the diner counter, looking at Walt over her cat-eye glasses",
+     "cast": [
+      "dot"
+     ],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
   },
   {
    "part": "false",
@@ -821,15 +1004,16 @@
   },
   {
    "part": "false",
-   "text": "\"I went to beg him,\" Josh said. \"I told Kevin he could have the house, just give Emily something so she'd stop crying at night. He laughed at me.\"",
+   "text": "{josh|I went to beg him,} Josh said. {josh|I told Kevin he could have the house, just give Emily something so she'd stop crying at night. He laughed at me.}",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Close-up of Josh with wet eyes, jaw clenched",
+     "prompt": "Close-up of Josh with wet eyes, jaw clenched, speaking",
      "cast": [
       "josh"
      ],
-     "place": "diner"
+     "place": "diner",
+     "talk": "josh"
     },
     {
      "kind": "draw",
@@ -880,7 +1064,7 @@
   },
   {
    "part": "reveal",
-   "text": "Here's something most people don't know about casinos. When you play at a table with your player's club card, the pit boss enters your session into the system. Card number. Table. Time in. Time out. Average bet.",
+   "text": "Here's something most people don't know about casinos. When you sit down at a blackjack table and hand over your player's club card, the supervisor in the pit enters your session into the system. Card number. Table. Time in. Time out. Average bet.",
    "shots": [
     {
      "kind": "draw",
@@ -894,9 +1078,9 @@
     },
     {
      "kind": "draw",
-     "prompt": "Close-up of a plain player's club card with no logo resting on green felt next to stacks of chips",
+     "prompt": "Close-up of a plain player's club card with no logo resting on green blackjack felt next to stacks of chips",
      "cast": [],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     },
     {
      "kind": "draw",
@@ -933,16 +1117,16 @@
   },
   {
    "part": "reveal",
-   "text": "For twenty years, I was the one entering Ray Carver's Tuesdays.",
+   "text": "For twenty years, my pit entered Ray Carver's Tuesdays. Half the time, I typed them in myself.",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Memory: Walt in his pit boss suit nodding to Ray Carver who is taking a seat at a poker table",
+     "prompt": "Memory: Walt in his pit boss suit nodding to Ray Carver who is taking a seat at a blackjack table",
      "cast": [
       "walt",
       "ray"
      ],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     }
    ],
    "pause_after": 0.5
@@ -978,13 +1162,13 @@
   },
   {
    "part": "reveal",
-   "text": "Tuesday, March 4th. Raymond Carver. Poker room, table six. In at 1:04 PM. Out at 5:41.",
+   "text": "Tuesday, March 4th. Raymond Carver. Blackjack, pit two, table six. In at 1:04 PM. Out at 5:41.",
    "shots": [
     {
      "kind": "card",
      "lines": [
       "CARVER, RAYMOND",
-      "POKER ROOM  TABLE 6",
+      "BLACKJACK  PIT 2  TABLE 6",
       "IN 1:04 PM  OUT 5:41 PM",
       "TUESDAY, MARCH 4"
      ]
@@ -1000,27 +1184,27 @@
   },
   {
    "part": "reveal",
-   "text": "At 2:30 that afternoon, when Ray was supposedly signing his life away in Millbrook, he was forty minutes away, holding a pair of jacks and complaining about the air conditioning. The cameras in the poker room had him too.",
+   "text": "At 2:30 that afternoon, when Ray was supposedly signing his life away in Millbrook, he was forty minutes away, sitting on a hard sixteen against a dealer's ten and complaining about the air conditioning. And the eye in the sky, the cameras over every table, had him too.",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Memory: Ray at the poker table looking at two jacks in his hand, fanning himself with his flat cap, grumbling",
+     "prompt": "Memory: Ray at the blackjack table frowning at his cards, a ten and a six, fanning himself with his flat cap, grumbling",
      "cast": [
       "ray"
      ],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     },
     {
      "kind": "draw",
-     "prompt": "Close-up of two jack playing cards in an old man's hand on green felt",
+     "prompt": "Close-up of blackjack cards on green felt: a ten and a six in front of the player, the dealer showing a ten",
      "cast": [],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     },
     {
      "kind": "draw",
-     "prompt": "A black ceiling camera dome above poker tables, a faint teal glow",
+     "prompt": "A black ceiling camera dome above blackjack tables, a faint teal glow",
      "cast": [],
-     "place": "poker_room",
+     "place": "blackjack_pit",
      "fx": [
       "neon"
      ]
@@ -1108,7 +1292,7 @@
   },
   {
    "part": "reveal",
-   "text": "I leaned across the table. \"Kevin,\" I said, \"I watched your father bluff for twenty years. He was a lot better at it than you.\"",
+   "text": "I leaned across the table. \"Kevin,\" I said, \"I watched your father lie to your mother about the hardware store for twenty years. He was a lot better at it than you.\"",
    "shots": [
     {
      "kind": "draw",
@@ -1212,7 +1396,7 @@
   },
   {
    "part": "justice",
-   "text": "\"Dad wanted us to split it,\" she said. \"So we split it.\"",
+   "text": "{emily|Dad wanted us to split it,} she said. {emily|So we split it.}",
    "shots": [
     {
      "kind": "draw",
@@ -1254,7 +1438,67 @@
   },
   {
    "part": "justice",
-   "text": "A week later, Emily came back to the Lucky Seven. She'd found something in her father's old jacket. A five-dollar Silver Anchor chip from 1989. The first chip Ray ever won at my table.",
+   "text": "Outside, on the courthouse steps, Kevin stopped next to his sister. For a second I thought he'd apologize. Instead he looked at the sky. {kevin|He'd have laughed at all this, you know.} {emily|No,} Emily said. {emily|He'd have been ashamed. Of both of us, for letting it get this far.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin and Emily standing a step apart on the courthouse steps, not looking at each other",
+     "cast": [
+      "kevin",
+      "emily"
+     ],
+     "place": "courthouse"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Emily turning to her brother, quiet and firm, speaking",
+     "cast": [
+      "emily"
+     ],
+     "place": "courthouse",
+     "talk": "emily"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "Then she did something I didn't expect. She took a set of keys out of her purse and put them in her brother's hand. {emily|Dad's truck. You always wanted it. Take my half too. I've got his jacket.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Emily placing an old truck key on a worn leather keychain into Kevin's open palm",
+     "cast": [
+      "emily",
+      "kevin"
+     ],
+     "place": "courthouse"
+    },
+    {
+     "kind": "stock",
+     "query": "old pickup truck parked sunset"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "Kevin stood there holding those keys a long time after she walked away. I've seen men hold a losing hand like that. Trying to work out how they ever thought it was a winner.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin alone on the courthouse steps holding the keys, the sun coming out behind him, his shadow long",
+     "cast": [
+      "kevin"
+     ],
+     "place": "courthouse"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "A week later, Emily came back to the Lucky Seven. She'd found something in her father's old jacket. A five-dollar Silver Anchor chip from 1996. The first chip Ray ever won at my table.",
    "shots": [
     {
      "kind": "draw",
@@ -1276,15 +1520,15 @@
   },
   {
    "part": "justice",
-   "text": "He used to flip it and tell me, \"This one goes to whichever of my kids never asked me for a dime.\"",
+   "text": "He used to flip it and tell me, {ray|This one goes to whichever of my kids never asked me for a dime.}",
    "shots": [
     {
      "kind": "draw",
-     "prompt": "Memory: Ray flipping a red chip into the air at the poker table, winking",
+     "prompt": "Memory: Ray flipping a red chip into the air at the blackjack table, winking",
      "cast": [
       "ray"
      ],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     }
    ],
    "pause_after": 0.5
@@ -1322,6 +1566,25 @@
     }
    ],
    "pause_after": 1.2
+  },
+  {
+   "part": "justice",
+   "text": "People ask me why I still do this. Retired men are supposed to fish. But thirty-one years on a casino floor teach you that most people aren't crooks. They're just scared. And somewhere along the way, somebody decided the scared ones should lose to the liars. I never liked those odds.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt alone in his diner booth at dawn, the first daylight on the wet street outside, chip resting on the table",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "stock",
+     "query": "empty street dawn after rain"
+    }
+   ],
+   "pause_after": 0.5
   },
   {
    "part": "teaser",
@@ -1363,8 +1626,15 @@
   },
   {
    "part": "teaser",
-   "text": "\"Mr. Kessler,\" he said. \"Every Friday, my wife goes to the Silver Anchor. And every Friday she loses exactly five hundred dollars.\"",
+   "text": "{stranger|Mr. Kessler,} he said. {stranger|Every Friday, my wife goes to the Silver Anchor. And every Friday she loses exactly five hundred dollars.}",
    "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Silhouette of the stranger standing by Walt's booth, his face in shadow under the brim of the light, only his mouth lit, speaking",
+     "cast": [],
+     "place": "diner",
+     "talk": "stranger"
+    },
     {
      "kind": "draw",
      "prompt": "Walt looking up from his coffee toward the door, intrigued",
@@ -1394,7 +1664,7 @@
      "kind": "draw",
      "prompt": "Five neat stacks of casino chips on green felt, perfectly even, amber light",
      "cast": [],
-     "place": "poker_room"
+     "place": "blackjack_pit"
     }
    ],
    "pause_after": 0.5

@@ -34,7 +34,7 @@ def plan(sb, tl):
                  "kind": spec["kind"], "src": shot_id(t["i"], si), "fx": spec.get("fx", []),
                  "move": spec.get("move") or MOVES[k % len(MOVES)], "crop": 1.0 if variant == 0 else 1.0 + 0.3 * min(variant, 2),
                  "variant": variant}
-            for key in ("text", "lines", "query"):
+            for key in ("text", "lines", "query", "talk"):
                 if key in spec:
                     s[key] = spec[key]
             shots.append(s)
