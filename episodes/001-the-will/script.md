@@ -1,6 +1,6 @@
 # 001-the-will — script (generated from storyboard.json)
 
-2181 words ≈ 16.2 min at 135 wpm. Plain text = Walt (narrator); NAME: "…" = that character's own voice.
+2284 words ≈ 16.9 min at 135 wpm. Plain text = Walt (narrator); NAME: "…" = that character's own voice.
 
 ## Hook
 
@@ -21,7 +21,7 @@ Because for twenty years, every Tuesday at 2:30, Ray Carver was sitting at my ta
 My name is Walt Kessler. For thirty-one years I was a pit boss at the Silver Anchor, the biggest casino in Harbor Point. You stand on a casino floor that long, you learn one thing. Cards don't lie. People do. And everybody, sooner or later, shows you how.
 
 *[The Lucky Seven diner exterior at night in the rain; Walt sitting in the third booth from the door of the diner, coffee in front of him, looking toward the door; coffee pour cup diner]*
-I retired two years ago. Now people find me here, at the Lucky Seven, third booth from the door. They bring me the kind of trouble the police call "a family matter."
+I retired two years ago. Now people find me here, at the Lucky Seven, third booth from the door. They bring me the kind of trouble the police call "a family matter." If that sounds like your kind of story, pull up a stool. Hit subscribe and ring the bell, so you know when the next one walks through that door.
 
 *[Emily, rain drops on her trench coat, standing in the diner doorway holding a manila folder against her chest; Emily sitting across from Walt in the diner booth, putting a manila folder on the table, serious face]*
 Emily Carver came in on a Thursday. She didn't order. She just put the folder on the table and said, **EMILY:** "You knew my father."
@@ -151,7 +151,7 @@ I asked him straight. He answered straight. No hands to the face. No collar. Eye
 Josh wasn't the problem. Josh was just a man who loved his wife and didn't know what to do about it.
 
 *[Kevin alone in his living room at night, admiring his new gold watch, smug]*
-Which brought me back to Kevin.
+Which brought me back to Kevin. But before I tell you how it ended, do an old man a favor. If you've ever had a Kevin in your family, hit like. And tell me in the comments: did you see it coming?
 
 ## The reveal
 
@@ -236,7 +236,7 @@ Ray knew. Ray always knew.
 That night I did something I don't do often enough. I called Annie. My daughter. Thirty years old, two states away, and still the best thing I ever did. She calls me every Sunday. I never call first. She picked up on the second ring and asked what was wrong. Nothing, I told her. Just your dad. She was quiet a second. Then she laughed and said it was the strangest thing I'd ever said to her. We talked for an hour.
 
 *[Walt alone in his diner booth at dawn, the first daylight on the wet street outside, chip resting on the table; empty street dawn after rain]*
-People ask me why I still do this. Retired men are supposed to fish. But thirty-one years on a casino floor teach you that most people aren't crooks. They're just scared. And somewhere along the way, somebody decided the scared ones should lose to the liars. I never liked those odds.
+People ask me why I still do this. Retired men are supposed to fish. But thirty-one years on a casino floor teach you that most people aren't crooks. They're just scared. And somewhere along the way, somebody decided the scared ones should lose to the liars. I never liked those odds. If you want to be here when the next one sits down in my booth, subscribe and ring the bell. And if this story stayed with you, leave a like. It tells me to keep the coffee on.
 
 ## Teaser
 

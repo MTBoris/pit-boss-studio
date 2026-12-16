@@ -42,7 +42,7 @@ beat("client", "My name is Walt Kessler. For thirty-one years I was a pit boss a
      S("ocean waves night"),
      D("Close-up of Walt's calm grey eyes in the diner booth, half of his face lit by teal neon", ["walt"], "diner", fx=["neon"]),
      S("neon lights reflection wet street night"))
-beat("client", "I retired two years ago. Now people find me here, at the Lucky Seven, third booth from the door. They bring me the kind of trouble the police call \"a family matter.\"",
+beat("client", "I retired two years ago. Now people find me here, at the Lucky Seven, third booth from the door. They bring me the kind of trouble the police call \"a family matter.\" If that sounds like your kind of story, pull up a stool. Hit subscribe and ring the bell, so you know when the next one walks through that door.",
      D("The Lucky Seven diner exterior at night in the rain", place="diner_ext", fx=["rain", "neon"]),
      D("Walt sitting in the third booth from the door of the diner, coffee in front of him, looking toward the door", ["walt"], "diner", fx=["rain"]),
      S("coffee pour cup diner"))
@@ -176,7 +176,7 @@ beat("false", "{josh|I went to beg him,} Josh said. {josh|I told Kevin he could 
      D("Memory: Kevin laughing in Josh's face in the rainy parking lot", ["kevin", "josh"], "parking_lot", fx=["rain"]))
 beat("false", "Josh wasn't the problem. Josh was just a man who loved his wife and didn't know what to do about it.",
      D("Josh and Emily embracing on their small porch at night under a porch light", ["josh", "emily"], fx=["rain"]))
-beat("false", "Which brought me back to Kevin.",
+beat("false", "Which brought me back to Kevin. But before I tell you how it ended, do an old man a favor. If you've ever had a Kevin in your family, hit like. And tell me in the comments: did you see it coming?",
      D("Kevin alone in his living room at night, admiring his new gold watch, smug", ["kevin"]), pause=0.8)
 
 # ---------------- REVEAL ----------------
@@ -260,7 +260,7 @@ beat("justice", "That night I did something I don't do often enough. I called An
      D("Walt alone in his small apartment above a laundromat at night, sitting on the edge of the bed, an old phone to his ear, the neon of the street through the blinds", ["walt"], fx=["neon"]),
      D("Close-up of an old cell phone on a nightstand next to a green casino chip, screen glowing: calling", fx=["neon"]),
      S("night window blinds city light"))
-beat("justice", "People ask me why I still do this. Retired men are supposed to fish. But thirty-one years on a casino floor teach you that most people aren't crooks. They're just scared. And somewhere along the way, somebody decided the scared ones should lose to the liars. I never liked those odds.",
+beat("justice", "People ask me why I still do this. Retired men are supposed to fish. But thirty-one years on a casino floor teach you that most people aren't crooks. They're just scared. And somewhere along the way, somebody decided the scared ones should lose to the liars. I never liked those odds. If you want to be here when the next one sits down in my booth, subscribe and ring the bell. And if this story stayed with you, leave a like. It tells me to keep the coffee on.",
      D("Walt alone in his diner booth at dawn, the first daylight on the wet street outside, chip resting on the table", ["walt"], "diner"),
      S("empty street dawn after rain"))
 # ---------------- TEASER ----------------
