@@ -1,4 +1,4 @@
-"""Free stock video for the episode: Pexels first, Pixabay as fallback. Records source + license of every clip.
+"""Free stock video for the episode: Pixabay first, Pexels optional (only if PEXELS_API_KEY is set). Records source + license of every clip.
 
 python scripts/stock.py SHOTS.json OUT_DIR SOURCES.json
 
@@ -61,6 +61,8 @@ def pixabay(q, need):
 
 
 def main(shots_path, out_dir, sources_path):
+    if not os.environ.get("PIXABAY_API_KEY") and not os.environ.get("PEXELS_API_KEY"):
+        raise SystemExit("no stock key: set the PIXABAY_API_KEY secret (Pexels is optional)")
     plan = json.load(open(shots_path))
     block = set(json.load(open(os.path.join(ROOT, "config", "stock_blocklist.json"))).get("ids", [])) \
         if os.path.exists(os.path.join(ROOT, "config", "stock_blocklist.json")) else set()
@@ -80,7 +82,7 @@ def main(shots_path, out_dir, sources_path):
         if src in sources:  # known pick, just download again
             cand = [sources[src]]
         else:
-            cand = [c for c in pexels(n["query"], n["dur"]) + pixabay(n["query"], n["dur"]) if c["id"] not in used and c["id"] not in block]
+            cand = [c for c in pixabay(n["query"], n["dur"]) + pexels(n["query"], n["dur"]) if c["id"] not in used and c["id"] not in block]
         if not cand:
             missing.append(src); print("NO CLIP for", src, repr(n["query"]), flush=True); continue
         c = cand[0]
