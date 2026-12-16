@@ -15,7 +15,7 @@
         "4K": 0.0567
       }
     },
-    "azure_tts_neural_per_1m_chars": 16.0,
-    "_azure_note": "NOT YET VERIFIED (azure.microsoft.com masks prices for bots); workflow 'Check prices' reads the Azure Retail Prices API"
+    "azure_tts_neural_per_1m_chars": 15.0,
+    "_azure_note": "Verified 2026-12-16 via Azure Retail Prices API (eastus): 'S1 Neural Text To Speech Characters' = $15 per 1M (workflow Check keys and prices)"
   }
 }
