@@ -43,10 +43,11 @@ jobs:
         run: |
           mkdir -p $EP/build
           H=$(python -c "import json,hashlib,sys; sb=json.load(open(sys.argv[1])); c=[json.load(open('config/style.json')).get('voice'),json.load(open('config/voices.json'))]; print(hashlib.sha1(json.dumps([[b.get('text'),b.get('silent'),b.get('pause_after')] for b in sb['beats']]+[c]).encode()).hexdigest())" $EP/storyboard.json)
+          MAXS=""; [ -n "${{ inputs.only_until }}" ] && MAXS=$(( ${{ inputs.only_until }} + 20 )) && H="$H-preview$MAXS"
           if [ -f work/narration.flac ] && [ -f $EP/build/timeline.json ] && [ "$(cat $EP/build/narration.sha1 2>/dev/null)" = "$H" ]; then
             ffmpeg -v error -y -i work/narration.flac work/narration.wav; cp $EP/build/timeline.json work/timeline.json; echo "narration reused"
           else
-            TTS_CACHE=work/tts_cache python scripts/narrate.py $EP work
+            TTS_CACHE=work/tts_cache python scripts/narrate.py $EP work $MAXS
             cp work/timeline.json $EP/build/timeline.json; echo $H > $EP/build/narration.sha1
             ffmpeg -v error -y -i work/narration.wav work/narration.flac
             gh release upload "$TAG" work/narration.flac --clobber

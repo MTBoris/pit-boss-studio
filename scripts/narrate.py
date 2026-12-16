@@ -1,6 +1,7 @@
 """Voices for an episode: Walt narrates, characters speak their own lines, each with one fixed voice (config/voices.json).
 
-python scripts/narrate.py EPISODE_DIR OUT_DIR       -> OUT_DIR/narration.wav (48 kHz mono) + OUT_DIR/timeline.json
+python scripts/narrate.py EPISODE_DIR OUT_DIR [MAX_S] -> OUT_DIR/narration.wav (48 kHz mono) + OUT_DIR/timeline.json
+(MAX_S: preview, stop once this many seconds are voiced)
 python scripts/narrate.py --sample OUT.wav WHO "text" [--engine azure --voice en-US-DavisNeural]
 
 Beat text markup: plain text is Walt; {emily|Kevin says Dad changed his mind,} is a line spoken by Emily.
@@ -173,7 +174,7 @@ def silence(s):
     return b"\0\0" * int(s * SR)
 
 
-def main(ep, out):
+def main(ep, out, max_s=0.0):
     sb = json.load(open(os.path.join(ep, "storyboard.json"), encoding="utf-8"))
     os.makedirs(out, exist_ok=True)
     cfg = voices()
@@ -193,6 +194,9 @@ def main(ep, out):
         chunks.append(raw + silence(pause))
         t += dur + pause
         print(f"beat {i:02d} {dur:5.1f}s  {plain(b.get('text', ''))[:60]}", flush=True)
+        if max_s and t >= max_s:
+            print(f"preview: stopped after {t:.0f}s of narration", flush=True)
+            break
     chunks.append(silence(1.5)); t += 1.5
     with wave.open(os.path.join(out, "narration.wav"), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(b"".join(chunks))
@@ -219,7 +223,7 @@ if __name__ == "__main__":
         print("sample", a.out, v)
     else:
         try:
-            main(sys.argv[1], sys.argv[2])
+            main(sys.argv[1], sys.argv[2], float(sys.argv[3]) if len(sys.argv) > 3 else 0.0)
         except DailyLimit as e:
             print(f"::warning::Gemini TTS daily request limit reached ({e}). Finished lines are kept in the cache; "
                   "run again after the daily reset (midnight Pacific time).", flush=True)
