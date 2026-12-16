@@ -1,0 +1,1434 @@
+{
+ "episode": "001-the-will",
+ "ambient": {
+  "hook": [
+   "neon sign rain night bokeh",
+   "rain drops glass night city lights"
+  ],
+  "client": [
+   "boardwalk night ocean lights",
+   "diner counter coffee night",
+   "rain street lamp night",
+   "waves pier night",
+   "city lights blur car window rain",
+   "old photographs on table"
+  ],
+  "clues": [
+   "suburban street rain night",
+   "windshield wipers rain night driving",
+   "strip mall night parking",
+   "desk lamp papers night",
+   "rain gutter puddle night",
+   "office fluorescent light flicker"
+  ],
+  "false": [
+   "parking lot night rain",
+   "phone screen dark room",
+   "cherry pie slice",
+   "rain window reflection",
+   "night traffic lights rain"
+  ],
+  "reveal": [
+   "roulette wheel spinning closeup",
+   "casino chips falling slow motion",
+   "paper documents stack",
+   "rain on window night",
+   "ocean night moon"
+  ],
+  "justice": [
+   "sunlight through clouds",
+   "morning city street sun",
+   "coffee cup morning light window",
+   "seagulls ocean sunrise"
+  ],
+  "teaser": [
+   "neon light flicker night",
+   "rain night street lamp"
+  ]
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "text": "The will said Ray Carver signed it on a Tuesday afternoon, at 2:30, in a notary's office forty minutes from here.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Extreme close-up of a typed last will and testament lying on a diner table, a coffee ring stain over the signature line, teal neon light flickering across the paper, the words on the page are blurred and unreadable",
+     "cast": [],
+     "place": "diner",
+     "fx": [
+      "neon",
+      "rain"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "rain on window night neon"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "hook",
+   "text": "I knew that was a lie the second I read it. Not because of the ink. Not because of the lawyer.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt sits alone in the diner booth at night, reading a document, his eyes narrowed, amber lamp light on his face, rain on the window behind him",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of an old man's weathered hand rolling a green casino chip across his knuckles above a diner table",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "hook",
+   "text": "Because for twenty years, every Tuesday at 2:30, Ray Carver was sitting at my table.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Memory scene: Ray Carver sits at a green-felt poker table in a casino poker room, cards in hand, grinning, a wall clock behind him showing 2:30, warm amber haze",
+     "cast": [
+      "ray"
+     ],
+     "place": "poker_room"
+    },
+    {
+     "kind": "stock",
+     "query": "playing cards shuffle dark table"
+    }
+   ],
+   "pause_after": 0.8
+  },
+  {
+   "part": "hook",
+   "text": "",
+   "shots": [
+    {
+     "kind": "title",
+     "text": "THE PIT BOSS MYSTERIES"
+    }
+   ],
+   "pause_after": 0,
+   "silent": 3.5
+  },
+  {
+   "part": "client",
+   "text": "My name is Walt Kessler. For thirty-one years I was a pit boss at the Silver Anchor, the biggest casino in Harbor Point. You stand on a casino floor that long, you learn one thing. Cards don't lie. People do. And everybody, sooner or later, shows you how.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Establishing shot of the Silver Anchor casino on the boardwalk at night in light rain",
+     "cast": [],
+     "place": "anchor_ext",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Younger-looking memory of Walt in a dark suit standing watch over a busy casino table-games pit, arms folded, observing players, amber chandeliers",
+     "cast": [
+      "walt"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "ocean waves night"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Walt's calm grey eyes in the diner booth, half of his face lit by teal neon",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner",
+     "fx": [
+      "neon"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "neon lights reflection wet street night"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "I retired two years ago. Now people find me here, at the Lucky Seven, third booth from the door. They bring me the kind of trouble the police call \"a family matter.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "The Lucky Seven diner exterior at night in the rain",
+     "cast": [],
+     "place": "diner_ext",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Walt sitting in the third booth from the door of the diner, coffee in front of him, looking toward the door",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "coffee pour cup diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "Emily Carver came in on a Thursday. She didn't order. She just put the folder on the table and said, \"You knew my father.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily, rain drops on her trench coat, standing in the diner doorway holding a manila folder against her chest",
+     "cast": [
+      "emily"
+     ],
+     "place": "diner",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Emily sitting across from Walt in the diner booth, putting a manila folder on the table, serious face",
+     "cast": [
+      "emily",
+      "walt"
+     ],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "I did. Ray Carver. Retired machinist. Bad knees, good jokes. Played seven-card stud every Tuesday from one to six, and tipped the dealers like a gentleman even when he lost.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Memory scene: Ray Carver laughing at a poker table, telling a joke to other players seen from behind",
+     "cast": [
+      "ray"
+     ],
+     "place": "poker_room"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Memory scene: Ray Carver sliding a tip chip toward a dealer whose face is out of frame, gentlemanly smile",
+     "cast": [
+      "ray"
+     ],
+     "place": "poker_room"
+    },
+    {
+     "kind": "stock",
+     "query": "poker cards table close up"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "Ray died in March. Two weeks after the funeral, Emily's older brother Kevin walked into the family lawyer's office with a will nobody had ever seen. Dated last spring. Signed, stamped, witnessed. It left everything to Kevin. The house on Bay Street. The savings. Even Ray's old truck.",
+   "shots": [
+    {
+     "kind": "stock",
+     "query": "rain cemetery umbrella"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Kevin walking confidently into a lawyer's office holding a document, gold watch on his wrist",
+     "cast": [
+      "kevin"
+     ],
+     "place": "lawyer_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a will on a dark wood table with a notary stamp and signatures, text unreadable",
+     "cast": [],
+     "place": "lawyer_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "A modest family house on a quiet street at dusk",
+     "cast": [],
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "An old faded pickup truck parked in a driveway at night under a street lamp",
+     "cast": [],
+     "fx": [
+      "rain"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "The will before that one, written in 2019, split it all down the middle.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Two documents side by side on a table, one older and yellowed, a hand drawing a line down the middle of a sheet with a pencil",
+     "cast": [],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "\"Kevin says Dad changed his mind,\" Emily told me. \"He says I didn't visit enough.\" She looked at her hands. \"I drove him to every doctor's appointment for three years.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily in the diner booth looking down at her hands on the table, hurt and tired",
+     "cast": [
+      "emily"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Memory: Emily helping her elderly father Ray out of a car in a hospital parking lot",
+     "cast": [
+      "emily",
+      "ray"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "car driving rain windshield wipers"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "I asked her the only question that matters at the start. \"What do you want, Emily? The money?\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt leaning forward in the booth, chip still between his fingers, asking a question",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "She thought about it. Most people don't.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily looking out the rain-streaked diner window, teal neon on her face, thinking",
+     "cast": [
+      "emily"
+     ],
+     "place": "diner",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "\"I want to know if my father really did this to me.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Emily looking straight at Walt, eyes wet but determined",
+     "cast": [
+      "emily"
+     ],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "client",
+   "text": "That's a question I can answer.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt flipping the green casino chip into his palm and closing his hand, a faint confident smile",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.8
+  },
+  {
+   "part": "clues",
+   "text": "First, I read the will. Not the words, the details. Signed Tuesday, March 4th of last year, 2:30 in the afternoon. Notarized by a man named Dale Pruitt, in an office in Millbrook.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt's index finger stopping on the date line of a typed will under a diner lamp, text blurred",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a round notary seal embossed on paper next to a signature, unreadable text",
+     "cast": []
+    },
+    {
+     "kind": "stock",
+     "query": "highway night driving lights"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "Millbrook is forty minutes from the Silver Anchor. And Tuesday at 2:30 was the one hour of the week you could set your watch by Ray Carver.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A stylized road map drawn in ink with two small towns connected by a winding coastal road, no readable labels",
+     "cast": []
+    },
+    {
+     "kind": "stock",
+     "query": "clock ticking close up"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "But a feeling is not proof. In my old job, you don't accuse a man of cheating because you have a feeling. You go to the tape.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Memory: a casino surveillance room with many monitors showing table games, glowing teal in the dark, no readable text",
+     "cast": [],
+     "fx": [
+      "neon"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "security camera ceiling"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "Second, I met Kevin.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt ringing the doorbell of Kevin's small house in the rain at dusk, porch light on",
+     "cast": [
+      "walt"
+     ],
+     "place": "kevin_house",
+     "fx": [
+      "rain"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "He invited me in like a man with nothing to hide. Nice watch. New one. He made coffee and talked about his father for ten minutes. How close they'd gotten at the end. How Dad worried Emily's husband would \"waste it all.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin opening the front door with a broad welcoming smile",
+     "cast": [
+      "kevin"
+     ],
+     "place": "kevin_house"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a shiny new gold wristwatch on Kevin's wrist as he pours coffee",
+     "cast": [
+      "kevin"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Kevin talking expansively in his living room, Walt listening quietly on the sofa, framed family photos on the wall",
+     "cast": [
+      "kevin",
+      "walt"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "coffee steam cup dark"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "Then I asked him something simple. \"Where did your dad spend his Tuesday afternoons?\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt asking a question, calm and still, holding a coffee mug, seen over Kevin's shoulder",
+     "cast": [
+      "walt",
+      "kevin"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "\"Home, mostly,\" Kevin said. \"He liked his shows.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin answering with a too-easy smile, glancing slightly away",
+     "cast": [
+      "kevin"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "And his right hand went up and tugged at his collar.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Kevin's right hand tugging at the collar of his light-blue shirt",
+     "cast": [
+      "kevin"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "I'd seen that move before. Five thousand times. On his father. Ray Carver tugged his collar every time he bluffed. Thirty years at my table, and he never once knew he was doing it.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Memory: Ray at the poker table tugging his shirt collar while pushing chips forward in a bluff",
+     "cast": [
+      "ray"
+     ],
+     "place": "poker_room"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Split composition: Kevin on the left and Ray on the right making the same collar-tugging gesture",
+     "cast": [
+      "kevin",
+      "ray"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "poker chips stack dark"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "Tells run in families, the same as noses.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt in the diner booth with a dry little smile, rolling the chip across his knuckles",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner",
+     "fx": [
+      "neon"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "Third, the notary.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A small strip mall at night, one office lit, a sign reading only NOTARY PUBLIC",
+     "cast": [],
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "Dale Pruitt had a strip-mall office between a vape shop and a tax preparer. He showed me his logbook. There it was: March 4th, 2:30, Raymond Carver, signature, driver's license number.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dale behind his metal desk, nervously opening a thick logbook for Walt",
+     "cast": [
+      "dale",
+      "walt"
+     ],
+     "place": "notary_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a handwritten notary logbook page with columns of entries, handwriting illegible, one line highlighted by a lamp",
+     "cast": [],
+     "place": "notary_office"
+    },
+    {
+     "kind": "stock",
+     "query": "old documents papers desk lamp"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "Everything in order. Too much in order. The ink on that one line was darker than the lines around it. Like it was written on a different day, with a different pen.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Extreme close-up of a logbook line written in noticeably darker ink than the faded lines above and below it, illegible handwriting",
+     "cast": [],
+     "place": "notary_office"
+    },
+    {
+     "kind": "stock",
+     "query": "fountain pen writing ink close up"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "And on the wall behind Dale's desk was a photo of a high-school football team. Dale in the front row. Number 22. Next to him, number 17.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A framed old high-school football team photo on a wood-panel wall, young players in jerseys, two in the front row wearing numbers 22 and 17",
+     "cast": [],
+     "place": "notary_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of the team photo: a young chubby player with number 22 next to a young broad-shouldered player with number 17 who has Kevin's face",
+     "cast": [
+      "kevin",
+      "dale"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "clues",
+   "text": "Kevin Carver.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt's face in shadow, eyes narrowing, a slow realization",
+     "cast": [
+      "walt"
+     ],
+     "place": "notary_office",
+     "fx": [
+      "neon"
+     ]
+    }
+   ],
+   "pause_after": 0.9
+  },
+  {
+   "part": "false",
+   "text": "Now, here's where it got messy.",
+   "shots": [
+    {
+     "kind": "stock",
+     "query": "storm clouds night"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "false",
+   "text": "Emily's husband, Josh, had been pushing her hard to fight the will. Too hard, she said. And two nights after I took the case, Rico, he ran security at the Anchor for twenty years, now he helps me out, sent me a photo. Josh and Kevin. In a parking lot. Talking like old friends.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Josh arguing passionately with Emily in a small kitchen at night",
+     "cast": [
+      "josh",
+      "emily"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Rico sitting in a parked car at night, rain on the windshield, holding up a phone",
+     "cast": [
+      "rico"
+     ],
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Night, a supermarket parking lot in light rain: Josh and Kevin standing by a car talking, seen from far away like a surveillance photo",
+     "cast": [
+      "josh",
+      "kevin"
+     ],
+     "place": "parking_lot",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "car headlights rain night"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "false",
+   "text": "Emily went white when I showed her. If her own husband was in on something with Kevin...",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily in the diner booth staring at a phone screen held by Walt, her face pale with shock",
+     "cast": [
+      "emily",
+      "walt"
+     ],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "false",
+   "text": "So I sat Josh down at the Lucky Seven. Dot brought pie. Josh didn't touch it.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dot setting a slice of cherry pie in front of Josh in the diner booth, Walt opposite",
+     "cast": [
+      "dot",
+      "josh",
+      "walt"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of an untouched slice of pie and a fork on a diner table",
+     "cast": [],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "false",
+   "text": "I asked him straight. He answered straight. No hands to the face. No collar. Eyes didn't slide away. His voice went up when he talked about Emily, not down. Liars get quiet. Josh got loud.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Josh speaking with open hands, looking Walt straight in the eye, emotional",
+     "cast": [
+      "josh"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Walt watching closely, perfectly still, studying Josh",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Dot behind the diner counter pausing with a coffee pot, glancing at the booth",
+     "cast": [
+      "dot"
+     ],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "false",
+   "text": "\"I went to beg him,\" Josh said. \"I told Kevin he could have the house, just give Emily something so she'd stop crying at night. He laughed at me.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Josh with wet eyes, jaw clenched",
+     "cast": [
+      "josh"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Memory: Kevin laughing in Josh's face in the rainy parking lot",
+     "cast": [
+      "kevin",
+      "josh"
+     ],
+     "place": "parking_lot",
+     "fx": [
+      "rain"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "false",
+   "text": "Josh wasn't the problem. Josh was just a man who loved his wife and didn't know what to do about it.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Josh and Emily embracing on their small porch at night under a porch light",
+     "cast": [
+      "josh",
+      "emily"
+     ],
+     "fx": [
+      "rain"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "false",
+   "text": "Which brought me back to Kevin.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin alone in his living room at night, admiring his new gold watch, smug",
+     "cast": [
+      "kevin"
+     ]
+    }
+   ],
+   "pause_after": 0.8
+  },
+  {
+   "part": "reveal",
+   "text": "Here's something most people don't know about casinos. When you play at a table with your player's club card, the pit boss enters your session into the system. Card number. Table. Time in. Time out. Average bet.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "The Silver Anchor casino at night, neon reflected in wet pavement",
+     "cast": [],
+     "place": "anchor_ext",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a plain player's club card with no logo resting on green felt next to stacks of chips",
+     "cast": [],
+     "place": "poker_room"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Memory: Walt as a pit boss typing on a terminal at a podium in the pit, screen glowing teal, text unreadable",
+     "cast": [
+      "walt"
+     ],
+     "fx": [
+      "neon"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "computer keyboard typing dark"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "It's how the casino decides who gets a free buffet. It's also a record, down to the minute, of where you were.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A lavish casino buffet table under warm lights, no people",
+     "cast": []
+    },
+    {
+     "kind": "stock",
+     "query": "clock second hand close up"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "For twenty years, I was the one entering Ray Carver's Tuesdays.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Memory: Walt in his pit boss suit nodding to Ray Carver who is taking a seat at a poker table",
+     "cast": [
+      "walt",
+      "ray"
+     ],
+     "place": "poker_room"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "I can't just walk in and ask for those records. I don't work there anymore. But Emily's lawyer can. One subpoena later, a printout arrived from the Silver Anchor.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt standing outside the casino entrance at night in the rain, hands in his coat pockets, not going in",
+     "cast": [
+      "walt"
+     ],
+     "place": "anchor_ext",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "A lawyer's hands, face out of frame, signing a legal form under a green banker's lamp",
+     "cast": [],
+     "place": "lawyer_office"
+    },
+    {
+     "kind": "stock",
+     "query": "printer printing paper"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "Tuesday, March 4th. Raymond Carver. Poker room, table six. In at 1:04 PM. Out at 5:41.",
+   "shots": [
+    {
+     "kind": "card",
+     "lines": [
+      "CARVER, RAYMOND",
+      "POKER ROOM  TABLE 6",
+      "IN 1:04 PM  OUT 5:41 PM",
+      "TUESDAY, MARCH 4"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a printout sheet with one line highlighted in yellow marker, text blurred",
+     "cast": [],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "At 2:30 that afternoon, when Ray was supposedly signing his life away in Millbrook, he was forty minutes away, holding a pair of jacks and complaining about the air conditioning. The cameras in the poker room had him too.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Memory: Ray at the poker table looking at two jacks in his hand, fanning himself with his flat cap, grumbling",
+     "cast": [
+      "ray"
+     ],
+     "place": "poker_room"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of two jack playing cards in an old man's hand on green felt",
+     "cast": [],
+     "place": "poker_room"
+    },
+    {
+     "kind": "draw",
+     "prompt": "A black ceiling camera dome above poker tables, a faint teal glow",
+     "cast": [],
+     "place": "poker_room",
+     "fx": [
+      "neon"
+     ]
+    },
+    {
+     "kind": "stock",
+     "query": "air conditioner vent"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "We met in the lawyer's office. Kevin brought Dale.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Lawyer's office: Kevin and Dale sitting on one side of the conference table, Emily and Walt on the other, tense",
+     "cast": [
+      "kevin",
+      "dale",
+      "emily",
+      "walt"
+     ],
+     "place": "lawyer_office",
+     "fx": [
+      "rain"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "The lawyer read the printout out loud. Then he slid it across the table.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A hand sliding a printout across a dark wood table toward Kevin",
+     "cast": [
+      "kevin"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "Kevin laughed. Said the casino's computer must be wrong. Said his dad must have left his card with a friend.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin laughing dismissively, leaning back in his chair",
+     "cast": [
+      "kevin"
+     ],
+     "place": "lawyer_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Dale beside him sweating, staring at the table",
+     "cast": [
+      "dale"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "And he tugged his collar.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Kevin's hand tugging at his shirt collar",
+     "cast": [
+      "kevin"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "I leaned across the table. \"Kevin,\" I said, \"I watched your father bluff for twenty years. He was a lot better at it than you.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt leaning across the conference table toward Kevin, calm, eyes locked",
+     "cast": [
+      "walt",
+      "kevin"
+     ],
+     "place": "lawyer_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Walt placing a green casino chip on the table in front of Kevin",
+     "cast": [
+      "walt"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "reveal",
+   "text": "Everybody has a tell.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dramatic close-up of Walt's face half in amber light, half in teal shadow",
+     "cast": [
+      "walt"
+     ],
+     "place": "lawyer_office",
+     "fx": [
+      "neon"
+     ]
+    }
+   ],
+   "pause_after": 1.0
+  },
+  {
+   "part": "reveal",
+   "text": "Dale broke first. Notaries can lose their commission for stamping a signature they didn't watch someone sign, and Dale knew it. He said Kevin brought him the paper already signed. Said it was just a favor between old teammates. Said he never thought anyone would check.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dale taking off his glasses and rubbing his eyes, defeated",
+     "cast": [
+      "dale"
+     ],
+     "place": "lawyer_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a notary stamp and ink pad on a desk",
+     "cast": [],
+     "place": "notary_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Kevin turning to stare at Dale in shock and anger",
+     "cast": [
+      "kevin",
+      "dale"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "The judge threw out the new will. The 2019 will stood. Half to Emily, half to Kevin.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Courthouse steps under a grey sky with sun breaking through the clouds",
+     "cast": [],
+     "place": "courthouse"
+    },
+    {
+     "kind": "stock",
+     "query": "gavel judge wood"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "Emily could have pushed for more. Her lawyer told her she had a case. She said no.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily on the courthouse steps shaking her head gently, sunlight on her face",
+     "cast": [
+      "emily"
+     ],
+     "place": "courthouse"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "\"Dad wanted us to split it,\" she said. \"So we split it.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily and Josh walking down the courthouse steps together, calm and relieved",
+     "cast": [
+      "emily",
+      "josh"
+     ],
+     "place": "courthouse"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "Kevin kept his half. But he had to sit in that courtroom while a stranger read out loud exactly what he'd done to his own sister. For a man like Kevin, that cost more than the house ever would. And the district attorney started asking Dale Pruitt a lot of questions about his logbook.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin sitting alone on a courtroom bench, head lowered, everyone else blurred",
+     "cast": [
+      "kevin"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Courtroom interior seen from the back benches, wooden railings, tall windows, no faces visible",
+     "cast": []
+    },
+    {
+     "kind": "draw",
+     "prompt": "Dale sitting nervously across a desk from an official whose face is out of frame, the logbook on the desk",
+     "cast": [
+      "dale"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "A week later, Emily came back to the Lucky Seven. She'd found something in her father's old jacket. A five-dollar Silver Anchor chip from 1989. The first chip Ray ever won at my table.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily sliding into the diner booth across from Walt in daylight, a small smile",
+     "cast": [
+      "emily",
+      "walt"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a faded red five-dollar casino chip with an anchor emblem on a diner table",
+     "cast": [],
+     "place": "diner"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "He used to flip it and tell me, \"This one goes to whichever of my kids never asked me for a dime.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Memory: Ray flipping a red chip into the air at the poker table, winking",
+     "cast": [
+      "ray"
+     ],
+     "place": "poker_room"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "It was in the pocket of the jacket he left to Emily.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily holding an old brown corduroy jacket, finding the chip in the pocket",
+     "cast": [
+      "emily"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "justice",
+   "text": "Ray knew. Ray always knew.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt looking at the chip in Emily's palm, a quiet warm smile, amber light",
+     "cast": [
+      "walt",
+      "emily"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "stock",
+     "query": "sunrise ocean calm"
+    }
+   ],
+   "pause_after": 1.2
+  },
+  {
+   "part": "teaser",
+   "text": "The bell over the door rang again before Emily's coffee got cold.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a small brass bell above a diner door, swinging",
+     "cast": [],
+     "place": "diner",
+     "fx": [
+      "neon"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "teaser",
+   "text": "A man in a good coat. Wedding ring he kept twisting.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Silhouette of a man in an expensive long coat standing in the diner doorway at night, rain behind him, face in shadow",
+     "cast": [],
+     "place": "diner",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a man's hands twisting a gold wedding ring",
+     "cast": []
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "teaser",
+   "text": "\"Mr. Kessler,\" he said. \"Every Friday, my wife goes to the Silver Anchor. And every Friday she loses exactly five hundred dollars.\"",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt looking up from his coffee toward the door, intrigued",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner"
+    },
+    {
+     "kind": "draw",
+     "prompt": "The Silver Anchor casino at night in the rain",
+     "cast": [],
+     "place": "anchor_ext",
+     "fx": [
+      "rain",
+      "neon"
+     ]
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "teaser",
+   "text": "Not four ninety. Not five ten. Exactly five hundred.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Five neat stacks of casino chips on green felt, perfectly even, amber light",
+     "cast": [],
+     "place": "poker_room"
+    }
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "part": "teaser",
+   "text": "Nobody loses exactly.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Walt rolling the green chip across his knuckles, eyes narrowed, teal neon on his face",
+     "cast": [
+      "walt"
+     ],
+     "place": "diner",
+     "fx": [
+      "neon",
+      "rain"
+     ]
+    }
+   ],
+   "pause_after": 0.6
+  },
+  {
+   "part": "teaser",
+   "text": "",
+   "shots": [
+    {
+     "kind": "title",
+     "text": "NEXT CASE: SHE LOST EXACTLY $500 EVERY FRIDAY"
+    }
+   ],
+   "pause_after": 0,
+   "silent": 4.0
+  }
+ ]
+}

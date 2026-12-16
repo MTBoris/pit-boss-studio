@@ -1,0 +1,75 @@
+{
+  "_note": "Character passports. Each look is fixed: every shot with a character is generated with that character's passport images as references. Change a look only with Boris's approval.",
+  "angles": [
+    {
+      "id": "front",
+      "text": "head-and-shoulders portrait, facing the viewer, neutral calm expression"
+    },
+    {
+      "id": "three_quarter",
+      "text": "three-quarter view facing left, chest-up, soft amber key light"
+    },
+    {
+      "id": "profile",
+      "text": "clean side profile facing right, chest-up, teal neon rim light"
+    },
+    {
+      "id": "full",
+      "text": "full body standing, whole outfit visible, simple dark diner/street background"
+    }
+  ],
+  "characters": {
+    "walt": {
+      "name": "Walt Kessler",
+      "role": "narrator, retired casino pit boss, 63",
+      "look": "white American man, 63, lean build, lined face with deep crow's feet, heavy-lidded observant grey eyes, silver hair combed straight back, short neatly trimmed grey beard, a small pale scar through his left eyebrow; charcoal wool overcoat over a grey vest and white shirt with open collar, no tie, no hat; often rolls a green casino chip across his knuckles"
+    },
+    "emily": {
+      "name": "Emily Carver",
+      "role": "client, Ray Carver's daughter, early 30s",
+      "look": "white American woman, 32, slim, shoulder-length wavy auburn hair, freckles, tired kind hazel eyes, little makeup; belted beige trench coat over a navy sweater, small silver stud earrings; often holds a worn manila folder"
+    },
+    "kevin": {
+      "name": "Kevin Carver",
+      "role": "Emily's older brother, the liar, about 40",
+      "look": "white American man, 40, former high-school football player gone soft, broad shoulders, square jaw, clean-shaven, dark brown hair slicked back with gel, confident half-smile; light-blue button-down shirt with the top button done, a new shiny gold wristwatch on his left wrist"
+    },
+    "josh": {
+      "name": "Josh",
+      "role": "Emily's husband, honest, mid 30s",
+      "look": "Hispanic American man, 35, stocky, warm brown eyes, short dark curly hair, full short dark beard, earnest open face; tan canvas work jacket over a red-and-black flannel shirt"
+    },
+    "dale": {
+      "name": "Dale Pruitt",
+      "role": "small-town notary, Kevin's old teammate, about 40",
+      "look": "white American man, 40, heavyset, round face, thinning sandy hair with a high forehead, wire-rimmed glasses, nervous eyes; short-sleeve white dress shirt with a loosened brown tie, a pen in the breast pocket"
+    },
+    "dot": {
+      "name": "Dot",
+      "role": "waitress at the Lucky Seven diner, late 50s",
+      "look": "Black American woman, 58, warm wry smile, grey-streaked hair in a high bun with a pencil stuck through it, cat-eye glasses on a beaded chain; teal diner waitress dress with a white collar and apron, a small name tag that is left blank"
+    },
+    "rico": {
+      "name": "Rico",
+      "role": "former casino security chief, Walt's friend, about 50",
+      "look": "Hispanic American man, 50, tall and heavy-set, shaved head, neat black-and-grey goatee, calm watchful dark eyes; black bomber jacket over a dark-grey crew-neck shirt"
+    },
+    "ray": {
+      "name": "Ray Carver",
+      "role": "Emily and Kevin's late father, retired machinist, seen in Walt's memories, about 70",
+      "look": "white American man, 70, wiry, big friendly grin with laugh lines, thick white eyebrows, short white hair under a faded navy flat cap, large rough machinist's hands; brown corduroy jacket over a plaid shirt",
+      "_extra": "not in Boris's list of 7 — proposed for flashbacks at the poker table; skip if Boris says no"
+    }
+  },
+  "places": {
+    "diner": "Interior of the Lucky Seven, a small 24-hour roadside diner at night: red vinyl booths, chrome counter with stools, pie case, rain-streaked windows with teal neon glow from outside, warm amber pendant lamps. Third booth from the door.",
+    "diner_ext": "Exterior of the Lucky Seven diner at night in the rain: a small chrome-and-glass diner with a glowing teal neon sign shaped like the number seven (no readable words), wet parking lot reflecting neon.",
+    "anchor_ext": "Exterior of the Silver Anchor, a fictional mid-size seaside casino hotel on a boardwalk at night: art-deco facade, a large neon anchor emblem (no readable words), wet pavement reflecting teal and amber light, ocean in the background.",
+    "poker_room": "Inside a casino poker room, late afternoon: rows of oval green-felt poker tables under low amber lights, padded rails, chip racks, ceiling camera domes, no readable signs.",
+    "kevin_house": "A small suburban two-story house at dusk in the rain, porch light on, a new pickup truck in the driveway.",
+    "notary_office": "A cramped strip-mall notary office: metal desk, stamp and ink pad, a thick logbook, filing cabinets, framed high-school football team photo on the wood-panel wall, fluorescent light mixed with teal neon from the window.",
+    "parking_lot": "An empty supermarket parking lot at night, light rain, sodium street lamps, two parked cars.",
+    "lawyer_office": "A small-town lawyer's office: dark wood conference table, green banker's lamp, law books, rain on the window, amber light.",
+    "courthouse": "Steps and columns of a small-town county courthouse, grey morning sky breaking into sunlight."
+  }
+}

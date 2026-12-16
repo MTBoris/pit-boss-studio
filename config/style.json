@@ -1,0 +1,8 @@
+{
+  "image_model": "gemini-nano-banana-2.1",
+  "image_size": "2K",
+  "aspect_ratio": "16:9",
+  "style": "Hand-drawn neo-noir graphic-novel illustration: confident ink linework, painterly digital color, deep night-blue shadows, electric teal neon accents, warm amber lamplight, wet reflective surfaces, cinematic composition, subtle film grain. Fictional setting: Harbor Point, a seaside casino town in New Jersey. Clearly an illustration, not a photograph.",
+  "negative": "No text, no letters, no captions, no logos, no brand names, no watermarks, no real people, no celebrities, no blood, no weapons, no violence, no gore.",
+  "voice": {"name": "en-US-DavisNeural", "rate": "-8%", "pitch": "-6%"}
+}

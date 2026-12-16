@@ -1,0 +1,77 @@
+"""Hard monthly spending cap for paid APIs (Gemini images, Azure voice).
+
+Every paid call goes through reserve(): it refuses (exit code 3) if this month's total plus the new cost would
+pass config/budget.json "monthly_cap_usd". Spending is logged to data/spend.json (committed by the workflows).
+
+python scripts/budget.py status        -> this month's spend and what is left
+"""
+import datetime, json, os, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CFG = os.path.join(ROOT, "config", "budget.json")
+LEDGER = os.path.join(ROOT, "data", "spend.json")
+
+
+class OverBudget(SystemExit):
+    def __init__(self, msg):
+        print("BUDGET STOP:", msg, flush=True)
+        super().__init__(3)
+
+
+def month():
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m")
+
+
+def cfg():
+    return json.load(open(CFG, encoding="utf-8"))
+
+
+def ledger():
+    try:
+        return json.load(open(LEDGER, encoding="utf-8"))
+    except FileNotFoundError:
+        return {"months": {}}
+
+
+def spent(m=None):
+    return round(sum(e["usd"] for e in ledger()["months"].get(m or month(), [])), 4)
+
+
+def image_price(model, size, mode="standard"):
+    return cfg()["prices_usd"][model][mode][size]
+
+
+def tts_price(chars):
+    return chars / 1e6 * cfg()["prices_usd"]["azure_tts_neural_per_1m_chars"]
+
+
+def check(usd, what=""):
+    cap = cfg()["monthly_cap_usd"]
+    now = spent()
+    if now + usd > cap + 1e-9:
+        raise OverBudget(f"{what}: ${usd:.4f} would bring {month()} to ${now + usd:.2f} > cap ${cap:.2f}")
+    return cap - now - usd
+
+
+def record(usd, what, **extra):
+    d = ledger()
+    d["months"].setdefault(month(), []).append(
+        {"t": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "usd": round(usd, 4), "what": what, **extra})
+    os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
+    json.dump(d, open(LEDGER, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+
+
+def reserve(usd, what, **extra):
+    """Check the cap, then log the cost (call right before the paid request)."""
+    left = check(usd, what)
+    record(usd, what, **extra)
+    return left
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["status"]:
+        cap = cfg()["monthly_cap_usd"]
+        s = spent()
+        print(f"{month()}: spent ${s:.2f} of ${cap:.2f}, left ${cap - s:.2f}")
+    else:
+        sys.exit(__doc__)
