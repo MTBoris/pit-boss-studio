@@ -1,13 +1,11 @@
-name: Voice samples for Walt (Azure, ~1 cent)
-on:
-  workflow_dispatch:
-    inputs:
-      voices: {description: "Voices to try", default: "en-US-DavisNeural en-US-GuyNeural en-US-BrianNeural en-US-ChristopherNeural"}
+name: Voice samples (characters + narrator options, ~5 cents)
+on: workflow_dispatch
 permissions: {contents: write}
 jobs:
   samples:
     runs-on: ubuntu-latest
     env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
     steps:
@@ -15,13 +13,24 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: |
+      - name: Samples
+        run: |
           mkdir -p samples
-          T="My name is Walt Kessler. For thirty-one years I was a pit boss at the Silver Anchor, the biggest casino in Harbor Point. Cards don't lie. People do. And everybody, sooner or later, shows you how."
-          for v in ${{ inputs.voices }}; do
-            VOICE_NAME=$v python scripts/narrate.py --sample samples/$v.wav "$T"
-            ffmpeg -v error -y -i samples/$v.wav -b:a 128k samples/$v.mp3 && rm samples/$v.wav
-          done
+          s() { python scripts/narrate.py --sample samples/$1.wav "${@:2}" && ffmpeg -v error -y -i samples/$1.wav -b:a 128k samples/$1.mp3 && rm samples/$1.wav; }
+          W="My name is Walt Kessler. For thirty-one years I was a pit boss at the Silver Anchor. You stand on a casino floor that long, you learn one thing. Cards don't lie. People do. And everybody, sooner or later, shows you how."
+          s walt-1-gemini-Algenib walt "$W"
+          s walt-2-gemini-Charon walt "$W" --voice Charon
+          s walt-3-gemini-Sadaltager walt "$W" --voice Sadaltager
+          s walt-4-azure-DavisHD walt "$W" --engine azure --voice "en-US-Davis:DragonHDLatestNeural"
+          s walt-5-azure-Davis walt "$W" --engine azure --voice en-US-DavisNeural
+          s emily emily "I want to know if my father really did this to me."
+          s kevin kevin "Home, mostly. He liked his shows."
+          s josh josh "I went to beg him. I told Kevin he could have the house. He laughed at me."
+          s dale dale "Everything's in order, Mr. Kessler. Everything's always in order here."
+          s dot dot "A man who talks like that doesn't leave the boy everything, honey."
+          s rico rico "Video, a few months. Player ratings, years. Every card, every table, every minute."
+          s ray ray "This one goes to whichever of my kids never asked me for a dime."
+          s stranger stranger "Every Friday, my wife goes to the Silver Anchor. And every Friday she loses exactly five hundred dollars."
       - if: always()
         run: |
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
