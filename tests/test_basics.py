@@ -18,8 +18,8 @@ def test_plan_cuts_every_6s_at_most():
     for ep in sorted(os.listdir(os.path.join(ROOT, "episodes"))):
         sb = json.load(open(os.path.join(ROOT, "episodes", ep, "storyboard.json")))
         shots = plan.plan(sb, fake_timeline(sb))
-        assert max(s["end"] - s["start"] for s in shots) <= 6.0 + 1e-6
-        assert all(s["kind"] in ("draw", "stock", "title", "card") for s in shots)
+        assert max(s["end"] - s["start"] for s in shots if s["kind"] != "intro") <= 6.0 + 1e-6
+        assert all(s["kind"] in ("draw", "stock", "title", "card", "intro") for s in shots)
 
 
 def test_storyboard_cast_exists():

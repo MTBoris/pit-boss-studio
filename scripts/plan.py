@@ -24,6 +24,8 @@ def plan(sb, tl):
         fit = max(1, int(D // MIN_S))
         used = avail[:fit]
         n = max(len(used), math.ceil(D / MAX_S))
+        if used[0].get("kind") == "intro":
+            n = 1  # studio card + title: one shot with its own cut inside
         bounds = [t["start"] + D * j / n for j in range(n + 1)]
         for j in range(n):
             si = j % len(used)
@@ -34,7 +36,7 @@ def plan(sb, tl):
                  "kind": spec["kind"], "src": shot_id(t["i"], si), "fx": spec.get("fx", []),
                  "move": spec.get("move") or MOVES[k % len(MOVES)], "crop": 1.0 if variant == 0 else 1.0 + 0.3 * min(variant, 2),
                  "variant": variant}
-            for key in ("text", "lines", "query", "talk"):
+            for key in ("text", "lines", "query", "talk", "studio", "series"):
                 if key in spec:
                     s[key] = spec[key]
             if variant:

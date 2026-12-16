@@ -17,6 +17,13 @@ def main(shots_path, clips, total, out):
         has_audio = os.path.exists(clip) and s["kind"] == "draw" and not s.get("variant") and subprocess.run(
             ["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", clip],
             capture_output=True, text=True).stdout.strip()
+        if s["kind"] == "intro":  # two soft low hits: studio card, then the title
+            for t0 in (s["start"], s["start"] + 0.42 * d):
+                ins += ["-f", "lavfi", "-t", "2.5", "-i", "sine=f=46:sample_rate=48000"]; n_in += 1
+                ms = int(t0 * 1000)
+                parts.append(f"[{n_in - 1}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=-8dB,"
+                             f"afade=t=in:d=0.02,afade=t=out:st=0.1:d=2.3,adelay={ms}|{ms}[p{len(parts)}]")
+            continue
         if has_audio:
             ins += ["-i", clip]; n_in += 1
             src = f"[{n_in - 1}:a]atrim=0:{d:.2f},asetpts=PTS-STARTPTS,loudnorm=I=-34:TP=-9,aresample=48000,aformat=sample_rates=48000:channel_layouts=stereo"

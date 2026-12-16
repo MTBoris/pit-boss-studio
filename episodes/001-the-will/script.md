@@ -13,7 +13,7 @@ I knew that was a lie the second I read it. Not because of the ink. Not because 
 *[Memory scene: Ray Carver sits at a green-felt blackjack table in the casino pit, two cards face up in front of him, grinning, warm amber haze; playing cards dealing blackjack table]*
 Because for twenty years, every Tuesday at 2:30, Ray Carver was sitting at my table.
 
-*[THE PIT BOSS MYSTERIES]*
+*[THE WILL]*
 
 ## The client
 

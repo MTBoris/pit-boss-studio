@@ -119,12 +119,14 @@
    "text": "",
    "shots": [
     {
-     "kind": "title",
-     "text": "THE PIT BOSS MYSTERIES"
+     "kind": "intro",
+     "studio": "RAINKEEP FILMS",
+     "series": "THE PIT BOSS MYSTERIES",
+     "text": "THE WILL"
     }
    ],
    "pause_after": 0,
-   "silent": 3.5
+   "silent": 6.0
   },
   {
    "part": "client",

@@ -33,7 +33,9 @@ beat("hook", "I knew that was a lie the second I read it. Not because of the ink
 beat("hook", "Because for twenty years, every Tuesday at 2:30, Ray Carver was sitting at my table.",
      D("Memory scene: Ray Carver sits at a green-felt blackjack table in the casino pit, two cards face up in front of him, grinning, warm amber haze", ["ray"], "blackjack_pit"),
      S("playing cards dealing blackjack table"), pause=0.8)
-B.append({"part": "hook", "text": "", "shots": [T("THE PIT BOSS MYSTERIES")], "pause_after": 0, "silent": 3.5})
+# opening: studio card, then the film's title (after the hook, so the first seconds are story, not logos)
+B.append({"part": "hook", "text": "", "shots": [{"kind": "intro", "studio": "RAINKEEP FILMS", "series": "THE PIT BOSS MYSTERIES", "text": "THE WILL"}],
+          "pause_after": 0, "silent": 6.0})
 
 # ---------------- CLIENT ----------------
 beat("client", "My name is Walt Kessler. For thirty-one years I was a pit boss at the Silver Anchor, the biggest casino in Harbor Point. You stand on a casino floor that long, you learn one thing. Cards don't lie. People do. And everybody, sooner or later, shows you how.",

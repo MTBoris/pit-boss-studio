@@ -60,6 +60,55 @@ def title_image(text):
     return np.asarray(im)
 
 
+def neon_card(big, small, small_above=False, big_size=150, small_size=46, bg=None):
+    """Studio/title card: neon teal word(s) + an amber typewriter line, on the night-blue wall (or a dimmed picture)."""
+    w, h = int(W * 1.25), int(H * 1.25)
+    im = Image.new("RGB", (w, h), (8, 12, 26))
+    d = ImageDraw.Draw(im)
+    for r in range(0, h, 6):
+        d.line([(0, r), (w, r)], fill=(10, 15, 30))
+    if bg and os.path.exists(bg):
+        pic = Image.open(bg).convert("RGB").resize((w, h))
+        im = Image.blend(im, pic, 0.38)
+        band = Image.new("L", (w, h), 0); ImageDraw.Draw(band).rectangle((0, h * 0.36, w, h * 0.64), fill=170)
+        im = Image.composite(Image.new("RGB", (w, h), (4, 7, 16)), im, band.filter(ImageFilter.GaussianBlur(60)))
+        d = ImageDraw.Draw(im)
+    fb, fs = font(big_size), font(small_size, bold=False)
+    while d.textlength(big, font=fb) > w * 0.75 and big_size > 60:
+        big_size -= 6; fb = font(big_size)
+    glow = Image.new("RGB", (w, h), (0, 0, 0)); gd = ImageDraw.Draw(glow)
+    yb = h / 2 - big_size * 0.62 + (small_size * 0.9 if small_above else -small_size * 0.6)
+    gd.text(((w - d.textlength(big, font=fb)) / 2, yb), big, font=fb, fill=(40, 230, 220))
+    blur = glow.filter(ImageFilter.GaussianBlur(20))
+    im = Image.fromarray(np.clip(np.asarray(im, np.int16) + np.asarray(blur, np.int16) * 1.4 + np.asarray(glow, np.int16) * 0.9, 0, 255).astype(np.uint8))
+    d = ImageDraw.Draw(im)
+    ys = yb - small_size * 1.9 if small_above else yb + big_size * 1.35
+    d.text(((w - d.textlength(small, font=fs)) / 2, ys), small, font=fs, fill=(255, 190, 110))
+    return np.asarray(im)
+
+
+class Intro:
+    """Studio card (neon flickers on) -> crossfade -> film title. One shot, timed inside."""
+    def __init__(self, s, seed):
+        self.a = Still(neon_card(s.get("studio", "RAINKEEP FILMS"), "presents",
+                                 bg=os.path.join(ROOT, "characters", "places", "kevin_house.png")), {"move": "in"}, None, seed)
+        self.b = Still(neon_card(s.get("text", ""), s.get("series", ""), small_above=True, big_size=190), {"move": "in"}, None, seed + 1)
+        self.rng = np.random.default_rng(seed)
+
+    def frame(self, p):
+        cut = 0.42
+        if p < cut - 0.06:
+            fr = self.a.frame(p / cut)
+            if p < 0.12:  # neon tube flickering on
+                on = 1.0 if self.rng.random() < min(1.0, p / 0.12 + 0.2) else 0.15
+                fr = (fr.astype(np.float32) * on).astype(np.uint8)
+            return fr
+        if p < cut + 0.04:
+            k = (p - (cut - 0.06)) / 0.10
+            return cv2.addWeighted(self.b.frame(0.0), k, self.a.frame(1.0), 1 - k, 0)
+        return self.b.frame((p - cut) / (1 - cut))
+
+
 def card_image(lines):
     """A casino session printout (dot-matrix look) with the key line highlighted."""
     w, h = int(W * 1.25), int(H * 1.25)
@@ -226,6 +275,9 @@ def main():
         elif s["kind"] == "stock":
             gen = stock_frames(os.path.join(a.stock, s["src"] + ".mp4"), n, seed)
             get = lambda j, g=gen: next(g)
+        elif s["kind"] == "intro":
+            it = Intro(s, seed); rain_amt = 0.35
+            get = lambda j, it=it, n=n: it.frame(j / max(1, n - 1))
         else:
             if s["kind"] == "title":
                 img = title_image(s["text"]); rain_amt = 0.35
