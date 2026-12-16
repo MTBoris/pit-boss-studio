@@ -166,9 +166,9 @@ def main(ep, out):
 if __name__ == "__main__":
     if sys.argv[1:2] == ["--sample"]:
         import argparse
-        ap = argparse.ArgumentParser(); ap.add_argument("flag"); ap.add_argument("out"); ap.add_argument("who"); ap.add_argument("text")
+        ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("who"); ap.add_argument("text")
         ap.add_argument("--engine"); ap.add_argument("--voice"); ap.add_argument("--style")
-        a = ap.parse_args()
+        a = ap.parse_args(sys.argv[2:])
         cfg = voices()
         v = dict(cfg["voices"][a.who])
         if a.engine: v["engine"] = a.engine
