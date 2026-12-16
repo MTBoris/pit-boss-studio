@@ -7,6 +7,8 @@ on:
       render: {description: "Render the video: yes/no", default: "yes"}
       upload: {description: "Upload to YouTube as UNLISTED: yes/no", default: "no"}
       only_until: {description: "Render only the first N seconds (preview), empty = whole episode", default: ""}
+      animate: {description: "Animate up to N key drawn shots with the video model (paid, $0.07/s)", default: "0"}
+      ab: {description: "Also render version A (plain stills, timer cuts, no world sound) to compare: yes/no", default: "no"}
 permissions: {contents: write}
 concurrency: {group: paid-gemini, cancel-in-progress: false}
 jobs:
@@ -37,6 +39,8 @@ jobs:
           gh release download "$TAG" -p frames.tar -D work 2>/dev/null && tar -xf work/frames.tar -C work/frames && rm work/frames.tar || echo "no frames yet"
           gh release download "$TAG" -p narration.flac -D work 2>/dev/null || echo "no narration yet"
           mkdir -p work/tts_cache
+          mkdir -p work/clips
+          gh release download "$TAG" -p clips.tar -D work 2>/dev/null && tar -xf work/clips.tar -C work/clips && rm work/clips.tar || echo "no animated clips yet"
           gh release download "$TAG" -p tts_cache.tar -D work 2>/dev/null && tar -xf work/tts_cache.tar -C work/tts_cache && rm work/tts_cache.tar || echo "no voice cache yet"
       - run: python scripts/budget.py status
       - name: Narration (reused if the text did not change)
@@ -56,19 +60,35 @@ jobs:
         if: always()
         run: |
           if ls work/tts_cache/*.pcm >/dev/null 2>&1; then tar -cf work/tts_cache.tar -C work/tts_cache . && gh release upload "$TAG" work/tts_cache.tar --clobber; echo "$(ls work/tts_cache/*.pcm | wc -l) lines kept"; fi
-      - run: python scripts/plan.py $EP work/timeline.json work/shots.json && cp work/shots.json $EP/build/shots.json
+      - name: Shot plan (cuts on pauses in the narration)
+        run: |
+          python scripts/pauses.py work/narration.wav work/pauses.json
+          python scripts/plan.py $EP work/timeline.json work/shots.json work/pauses.json && cp work/shots.json $EP/build/shots.json
+          if [ "${{ inputs.ab }}" = "yes" ]; then python scripts/plan.py $EP work/timeline.json work/shots_A.json; fi
       - name: Frames (Gemini)
         run: |
           U=""; [ -n "${{ inputs.only_until }}" ] && U="--until ${{ inputs.only_until }}"
           python scripts/images.py $EP work/shots.json work/frames --estimate $U
           if [ "${{ inputs.draw }}" = "yes" ]; then python scripts/images.py $EP work/shots.json work/frames $U; fi
+          if [ "${{ inputs.draw }}" = "yes" ] && [ -f work/shots_A.json ]; then python scripts/images.py $EP work/shots_A.json work/frames $U; fi
+      - name: Animate key shots (video model)
+        if: inputs.animate != '0'
+        run: |
+          U=""; [ -n "${{ inputs.only_until }}" ] && U="--until ${{ inputs.only_until }}"
+          python scripts/animate.py $EP work/shots.json work/frames work/clips $U --max ${{ inputs.animate }}
+      - name: Keep animated clips in release storage
+        if: always()
+        run: |
+          if ls work/clips/*.mp4 >/dev/null 2>&1; then tar -cf work/clips.tar -C work/clips . && gh release upload "$TAG" work/clips.tar --clobber; fi
       - name: Keep frames in release storage
         if: always()
         run: |
           if ls work/frames/*.png >/dev/null 2>&1; then tar -cf work/frames.tar -C work/frames . && gh release upload "$TAG" work/frames.tar --clobber; fi
       - name: Stock clips (+ license of each)
         if: inputs.render == 'yes'
-        run: python scripts/stock.py work/shots.json work/stock $EP/build/sources.json
+        run: |
+          python scripts/stock.py work/shots.json work/stock $EP/build/sources.json
+          if [ -f work/shots_A.json ]; then python scripts/stock.py work/shots_A.json work/stock $EP/build/sources.json; fi
       - name: Depth maps for parallax
         if: inputs.render == 'yes'
         run: |
@@ -77,16 +97,24 @@ jobs:
           python scripts/depth.py work/frames work/depth
       - name: Mix narration + music
         if: inputs.render == 'yes'
-        run: python scripts/mix.py work/narration.wav work/mix.wav $(python -c "import json; print(' '.join('music/'+t['file'] for t in json.load(open('music/sources.json'))['tracks']))" 2>/dev/null)
+        run: |
+          M=$(python -c "import json; print(' '.join('music/'+t['file'] for t in json.load(open('music/sources.json'))['tracks']))")
+          T=$(ffprobe -v error -show_entries format=duration -of csv=p=0 work/narration.wav)
+          python scripts/ambience.py work/shots.json work/clips $T work/ambience.wav
+          AMBIENCE=work/ambience.wav python scripts/mix.py work/narration.wav work/mix.wav $M
+          if [ -f work/shots_A.json ]; then python scripts/mix.py work/narration.wav work/mix_A.wav $M; fi
       - name: Render
         if: inputs.render == 'yes'
         run: |
           EXTRA=""; [ -n "${{ inputs.only_until }}" ] && EXTRA="--to ${{ inputs.only_until }}"
-          python scripts/render.py work/shots.json work/frames work/stock work/mix.wav work/video.mp4 --depth work/depth $EXTRA
+          python scripts/render.py work/shots.json work/frames work/stock work/mix.wav work/video.mp4 --depth work/depth --clips work/clips $EXTRA
+          if [ -f work/shots_A.json ]; then python scripts/render.py work/shots_A.json work/frames work/stock work/mix_A.wav work/video_A.mp4 --depth work/depth $EXTRA; fi
           ffprobe -v error -show_entries format=duration -of csv=p=0 work/video.mp4 | tee $EP/build/duration.txt
       - name: QA sheets
         if: inputs.render == 'yes'
-        run: python scripts/qa_sheet.py work/video.mp4 $EP/build/qa
+        run: |
+          python scripts/qa_sheet.py work/video.mp4 $EP/build/qa
+          if [ -f work/video_A.mp4 ]; then python scripts/qa_sheet.py work/video_A.mp4 $EP/build/qa_A; fi
       - name: Thumbnail
         if: inputs.render == 'yes'
         run: |
@@ -107,7 +135,13 @@ jobs:
           grep VIDEO_URL work/upload.log | cut -d' ' -f2 > $EP/build/youtube_url.txt
       - uses: actions/upload-artifact@v4
         if: inputs.render == 'yes'
-        with: {name: video, path: work/video.mp4, retention-days: 14}
+        with:
+          name: video
+          retention-days: 14
+          if-no-files-found: ignore
+          path: |
+            work/video.mp4
+            work/video_A.mp4
       - uses: actions/upload-artifact@v4
         if: always()
         with:

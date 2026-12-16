@@ -176,11 +176,27 @@ def stock_frames(path, n, seed):
         yield look.grade_stock(crop)
 
 
+def clip_frames(path, n):
+    """n frames from an animated clip of a drawn shot (same grade as the stills); holds/ping-pongs if the clip is short."""
+    cmd = ["ffmpeg", "-v", "error", "-i", path, "-an", "-vf",
+           f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+    raw = subprocess.run(cmd, capture_output=True).stdout
+    k = len(raw) // (W * H * 3)
+    if k == 0:
+        raise SystemExit(f"clip unreadable: {path}")
+    arr = np.frombuffer(raw[:k * W * H * 3], np.uint8).reshape(k, H, W, 3)
+    idx = list(range(k))
+    while len(idx) < n:
+        idx += idx[-2:0:-1] + idx[:]
+    for j in range(n):
+        yield look.grade(arr[idx[j]])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("shots"); ap.add_argument("frames"); ap.add_argument("stock"); ap.add_argument("audio"); ap.add_argument("out")
     ap.add_argument("--depth"); ap.add_argument("--from", dest="t0", type=float, default=0); ap.add_argument("--to", dest="t1", type=float)
-    ap.add_argument("--crf", default="19")
+    ap.add_argument("--crf", default="19"); ap.add_argument("--clips", help="animated clips CLIPS/<src>.mp4 replace the still")
     a = ap.parse_args()
     plan = json.load(open(a.shots))
     shots = [s for s in plan["shots"] if s["end"] > a.t0 and (a.t1 is None or s["start"] < a.t1)]
@@ -202,7 +218,12 @@ def main():
             continue
         seed = abs(hash(s["id"])) % (2 ** 31)
         rain_amt = 0.55 if "rain" in s.get("fx", []) else 0.0
-        if s["kind"] == "stock":
+        clip = os.path.join(a.clips, s["src"] + ".mp4") if a.clips and s["kind"] == "draw" and not s.get("variant") else None
+        if clip and os.path.exists(clip):
+            gen = clip_frames(clip, n)
+            get = lambda j, g=gen: next(g)
+            rain_amt *= 0.4  # the clip has its own rain
+        elif s["kind"] == "stock":
             gen = stock_frames(os.path.join(a.stock, s["src"] + ".mp4"), n, seed)
             get = lambda j, g=gen: next(g)
         else:

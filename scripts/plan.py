@@ -62,10 +62,27 @@ def fill_ambient(sb, shots, target=0.33):
     return shots
 
 
-def main(ep, tl_path, out):
+def snap_to_pauses(shots, pauses, reach=1.2, lo=3.0, hi=6.6):
+    """Move each cut inside a beat to the middle of the nearest pause in the narration (cut between phrases, not mid-word)."""
+    mids = [(a + b) / 2 for a, b in pauses]
+    moved = 0
+    for k in range(1, len(shots)):
+        p, s = shots[k - 1], shots[k]
+        if p["beat"] != s["beat"] or not mids:
+            continue
+        t = s["start"]
+        best = min(mids, key=lambda m: abs(m - t))
+        if abs(best - t) <= reach and lo <= best - p["start"] and lo <= s["end"] - best and best - p["start"] <= hi and s["end"] - best <= hi:
+            p["end"] = s["start"] = round(best, 3); moved += 1
+    return moved
+
+
+def main(ep, tl_path, out, pauses_path=None):
     sb = json.load(open(os.path.join(ep, "storyboard.json"), encoding="utf-8"))
     tl = json.load(open(tl_path, encoding="utf-8"))
     shots = plan(sb, tl)
+    if pauses_path:
+        print(f"{snap_to_pauses(shots, json.load(open(pauses_path)))} cuts moved onto pauses in the narration")
     used_draw = sorted({s["src"] for s in shots if s["kind"] == "draw"})
     used_stock = sorted({s["src"] for s in shots if s["kind"] == "stock"})
     durs = [s["end"] - s["start"] for s in shots]
@@ -75,4 +92,4 @@ def main(ep, tl_path, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
