@@ -33,7 +33,7 @@ def find_video(obj):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("frame"); ap.add_argument("out"); ap.add_argument("who"); ap.add_argument("line"); ap.add_argument("action")
-    ap.add_argument("--seconds", type=int, default=6)  # API default is 10s unless duration is sent (3s..15s); ap.add_argument("--resolution", default="720p")
+    ap.add_argument("--seconds", type=int, default=6); ap.add_argument("--resolution", default="720p")  # API default is 10s unless duration is sent (3s..15s)
     a = ap.parse_args()
     voices = json.load(open(os.path.join(budget.ROOT, "config", "voices.json")))["voices"]
     cast = json.load(open(os.path.join(budget.ROOT, "characters", "cast.json")))["characters"]
