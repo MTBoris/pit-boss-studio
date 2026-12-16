@@ -1,6 +1,6 @@
 """Drawn frames for an episode (Gemini), each with the passports of the characters in it and the place as references.
 
-python scripts/images.py EPISODE_DIR SHOTS.json FRAMES_DIR [--estimate] [--only b03s1,b05s0]
+python scripts/images.py EPISODE_DIR SHOTS.json FRAMES_DIR [--estimate] [--only b03s1,b05s0] [--until SECONDS]
 
 Only frames the plan actually uses are drawn; existing FRAMES_DIR/<id>.png are kept (delete one to redraw it).
 --estimate prints how many frames and what they cost, spends nothing.
@@ -45,13 +45,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ep"); ap.add_argument("shots"); ap.add_argument("frames")
     ap.add_argument("--estimate", action="store_true"); ap.add_argument("--only", default="")
+    ap.add_argument("--until", type=float, default=0, help="preview: only frames used before this second")
     a = ap.parse_args()
     sb = json.load(open(os.path.join(a.ep, "storyboard.json"), encoding="utf-8"))
     plan = json.load(open(a.shots))
     cast = json.load(open(os.path.join(ROOT, "characters", "cast.json"), encoding="utf-8"))
     st = gemini_image.style()
     todo = []
+    early = {x["src"] for x in plan["shots"] if x["kind"] == "draw" and x["start"] < a.until} if a.until else None
     for src in plan["draw"]:
+        if early is not None and src not in early:
+            continue
         if a.only and src not in a.only.split(","):
             continue
         if os.path.exists(os.path.join(a.frames, src + ".png")):

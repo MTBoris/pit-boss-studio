@@ -40,7 +40,7 @@ jobs:
       - name: Narration (reused if the text did not change)
         run: |
           mkdir -p $EP/build
-          H=$(python -c "import json,hashlib,sys; sb=json.load(open(sys.argv[1])); c=json.load(open('config/style.json'))['voice']; print(hashlib.sha1(json.dumps([[b.get('text'),b.get('silent'),b.get('pause_after')] for b in sb['beats']]+[c]).encode()).hexdigest())" $EP/storyboard.json)
+          H=$(python -c "import json,hashlib,sys; sb=json.load(open(sys.argv[1])); c=[json.load(open('config/style.json')).get('voice'),json.load(open('config/voices.json'))]; print(hashlib.sha1(json.dumps([[b.get('text'),b.get('silent'),b.get('pause_after')] for b in sb['beats']]+[c]).encode()).hexdigest())" $EP/storyboard.json)
           if [ -f work/narration.flac ] && [ -f $EP/build/timeline.json ] && [ "$(cat $EP/build/narration.sha1 2>/dev/null)" = "$H" ]; then
             ffmpeg -v error -y -i work/narration.flac work/narration.wav; cp $EP/build/timeline.json work/timeline.json; echo "narration reused"
           else
@@ -52,8 +52,9 @@ jobs:
       - run: python scripts/plan.py $EP work/timeline.json work/shots.json && cp work/shots.json $EP/build/shots.json
       - name: Frames (Gemini)
         run: |
-          if [ "${{ inputs.draw }}" = "yes" ]; then python scripts/images.py $EP work/shots.json work/frames
-          else python scripts/images.py $EP work/shots.json work/frames --estimate; fi
+          U=""; [ -n "${{ inputs.only_until }}" ] && U="--until ${{ inputs.only_until }}"
+          python scripts/images.py $EP work/shots.json work/frames --estimate $U
+          if [ "${{ inputs.draw }}" = "yes" ]; then python scripts/images.py $EP work/shots.json work/frames $U; fi
       - name: Keep frames in release storage
         if: always()
         run: |

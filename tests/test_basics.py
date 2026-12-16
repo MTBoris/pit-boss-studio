@@ -41,3 +41,14 @@ def test_upload_guards():
     with pytest.raises(SystemExit):
         yt_upload.validate({"title": "x", "description": "", "privacy": "public"})
     yt_upload.validate({"title": "My Brother Found Dad's Will", "description": "Fiction.", "privacy": "unlisted"})
+
+
+def test_talk_only_on_first_use_of_a_drawn_frame():
+    import json, sys, os
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
+    import plan
+    sb = {"beats": [{"part": "a", "text": "x", "shots": [{"kind": "draw", "talk": "emily"}]}], "ambient": {"a": ["rain"]}}
+    tl = {"beats": [{"i": 0, "start": 0, "end": 20}]}
+    shots = plan.plan(sb, tl)
+    talk = [s for s in shots if s.get("talk")]
+    assert len(talk) == 1 and talk[0]["kind"] == "draw" and talk[0]["variant"] == 0

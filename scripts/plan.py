@@ -37,6 +37,8 @@ def plan(sb, tl):
             for key in ("text", "lines", "query", "talk"):
                 if key in spec:
                     s[key] = spec[key]
+            if variant:
+                s.pop("talk", None)  # a talking clip is made once, for the first use of the frame
             shots.append(s)
     fill_ambient(sb, shots)
     return shots
@@ -56,6 +58,7 @@ def fill_ambient(sb, shots, target=0.33):
             q = amb[part].pop(0)
             n += 1
             s.update({"kind": "stock", "query": q, "src": f"amb{n:02d}", "id": f"amb{n:02d}", "crop": 1.0})
+            s.pop("talk", None)
     return shots
 
 
