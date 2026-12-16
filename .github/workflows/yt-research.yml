@@ -1,0 +1,19 @@
+name: Look at another YouTube channel (free, read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      handle: {description: "Channel handle, e.g. @SomeChannel", required: true}
+      n: {description: "How many latest videos", default: "15"}
+permissions: {contents: read}
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/yt_research.py "${{ inputs.handle }}" "${{ inputs.n }}"
