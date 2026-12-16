@@ -1,0 +1,126 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-16T16:32:37+00:00",
+    "usd": 0.0504,
+    "what": "image passport rico/profile",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:33:10+00:00",
+    "usd": 0.0504,
+    "what": "image passport rico/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:33:36+00:00",
+    "usd": 0.0504,
+    "what": "image passport ray/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:33:58+00:00",
+    "usd": 0.0504,
+    "what": "image passport ray/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:34:21+00:00",
+    "usd": 0.0504,
+    "what": "image passport ray/profile",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:34:54+00:00",
+    "usd": 0.0504,
+    "what": "image passport ray/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:35:24+00:00",
+    "usd": 0.0504,
+    "what": "image place diner",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:35:46+00:00",
+    "usd": 0.0504,
+    "what": "image place diner_ext",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:36:05+00:00",
+    "usd": 0.0504,
+    "what": "image place anchor_ext",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:36:27+00:00",
+    "usd": 0.0504,
+    "what": "image place kevin_house",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:36:59+00:00",
+    "usd": 0.0504,
+    "what": "image place notary_office",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:37:23+00:00",
+    "usd": 0.0504,
+    "what": "image place parking_lot",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:37:46+00:00",
+    "usd": 0.0504,
+    "what": "image place lawyer_office",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:38:27+00:00",
+    "usd": 0.0504,
+    "what": "image place courthouse",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-16T16:38:48+00:00",
+    "usd": 0.0504,
+    "what": "image place blackjack_pit",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   }
+  ]
+ }
+}
