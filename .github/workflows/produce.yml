@@ -36,6 +36,8 @@ jobs:
           mkdir -p work/frames work/stock work/depth
           gh release download "$TAG" -p frames.tar -D work 2>/dev/null && tar -xf work/frames.tar -C work/frames && rm work/frames.tar || echo "no frames yet"
           gh release download "$TAG" -p narration.flac -D work 2>/dev/null || echo "no narration yet"
+          mkdir -p work/tts_cache
+          gh release download "$TAG" -p tts_cache.tar -D work 2>/dev/null && tar -xf work/tts_cache.tar -C work/tts_cache && rm work/tts_cache.tar || echo "no voice cache yet"
       - run: python scripts/budget.py status
       - name: Narration (reused if the text did not change)
         run: |
@@ -44,11 +46,15 @@ jobs:
           if [ -f work/narration.flac ] && [ -f $EP/build/timeline.json ] && [ "$(cat $EP/build/narration.sha1 2>/dev/null)" = "$H" ]; then
             ffmpeg -v error -y -i work/narration.flac work/narration.wav; cp $EP/build/timeline.json work/timeline.json; echo "narration reused"
           else
-            python scripts/narrate.py $EP work
+            TTS_CACHE=work/tts_cache python scripts/narrate.py $EP work
             cp work/timeline.json $EP/build/timeline.json; echo $H > $EP/build/narration.sha1
             ffmpeg -v error -y -i work/narration.wav work/narration.flac
             gh release upload "$TAG" work/narration.flac --clobber
           fi
+      - name: Keep finished voice lines (so a stopped run never pays for them again)
+        if: always()
+        run: |
+          if ls work/tts_cache/*.pcm >/dev/null 2>&1; then tar -cf work/tts_cache.tar -C work/tts_cache . && gh release upload "$TAG" work/tts_cache.tar --clobber; echo "$(ls work/tts_cache/*.pcm | wc -l) lines kept"; fi
       - run: python scripts/plan.py $EP work/timeline.json work/shots.json && cp work/shots.json $EP/build/shots.json
       - name: Frames (Gemini)
         run: |

@@ -96,16 +96,41 @@ def gemini(text, v, model):
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(raw)
             raw = buf.getvalue()
         return raw
-    return _retry(call, "Gemini TTS")
+    try:
+        return _retry(call, "Gemini TTS")
+    except DailyLimit:
+        budget.refund(budget.gemini_tts_price(secs * 1.3), "tts gemini (daily limit, not billed)")
+        raise
+
+
+class DailyLimit(Exception):
+    """The API's requests-per-day quota is used up; finished lines stay in the cache, run again after the reset."""
+
+
+_last_call = [0.0]
+MIN_GAP_S = float(os.environ.get("TTS_MIN_GAP_S", "6.5"))  # Gemini TTS Tier 1: 10 requests/minute -> stay under it
 
 
 def _retry(fn, name):
     msg = ""
     for attempt in range(4):
+        if name.startswith("Gemini"):
+            wait = _last_call[0] + MIN_GAP_S - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            _last_call[0] = time.time()
         try:
             return fn()
         except urllib.error.HTTPError as e:
-            msg = f"HTTP {e.code} {e.read()[:400].decode('utf-8', 'replace')}"
+            body = e.read()[:400].decode("utf-8", "replace")
+            msg = f"HTTP {e.code} {body}"
+            if e.code == 429 and "per day" in body:
+                raise DailyLimit(msg)
+            if e.code == 429:
+                m = re.search(r"retry in (\d+)s", body)
+                print(f"{name}: per-minute limit, waiting", flush=True)
+                time.sleep(int(m.group(1)) + 2 if m else 30)
+                continue
         except Exception as e:  # noqa: BLE001
             msg = str(e)[:400]
         print(f"{name} error: {msg}", flush=True)
@@ -113,11 +138,24 @@ def _retry(fn, name):
     raise SystemExit(f"{name} failed: {msg}")
 
 
+CACHE = os.environ.get("TTS_CACHE", "")  # folder of finished lines, kept between runs so nothing is paid twice
+
+
 def speak(who, text, cfg=None):
     cfg = cfg or voices()
     v = cfg["voices"].get(who) or sys.exit(f"no voice for {who!r} in config/voices.json")
+    key = None
+    if CACHE:
+        import hashlib
+        key = os.path.join(CACHE, hashlib.sha1(json.dumps([v, cfg.get("gemini_model"), text], sort_keys=True).encode()).hexdigest() + ".pcm")
+        if os.path.exists(key):
+            return open(key, "rb").read()
     wav = azure(text, v) if v["engine"] == "azure" else gemini(text, v, cfg["gemini_model"])
-    return trim(to_pcm48(wav))
+    pcm = trim(to_pcm48(wav))
+    if key:
+        os.makedirs(CACHE, exist_ok=True)
+        open(key + ".tmp", "wb").write(pcm); os.replace(key + ".tmp", key)
+    return pcm
 
 
 def trim(raw, thr=250):
@@ -180,4 +218,9 @@ if __name__ == "__main__":
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(raw)
         print("sample", a.out, v)
     else:
-        main(sys.argv[1], sys.argv[2])
+        try:
+            main(sys.argv[1], sys.argv[2])
+        except DailyLimit as e:
+            print(f"::warning::Gemini TTS daily request limit reached ({e}). Finished lines are kept in the cache; "
+                  "run again after the daily reset (midnight Pacific time).", flush=True)
+            sys.exit(4)
