@@ -88,10 +88,24 @@ def neon_card(big, small, small_above=False, big_size=150, small_size=46, bg=Non
     return np.asarray(im)
 
 
+def pad_logo(path, k=0.80):
+    """Whole logo stays on screen while the camera moves: logo at k of the frame over a blurred, darkened copy of itself."""
+    img = cv2.cvtColor(cv2.imread(path), cv2.COLOR_BGR2RGB)
+    bg = cv2.GaussianBlur(cv2.resize(img, (W, H)), (0, 0), 25) * 0.45
+    w, h = int(W * k), int(H * k)
+    fg = cv2.resize(img, (w, h), interpolation=cv2.INTER_AREA)
+    out = bg.astype(np.uint8)
+    y, x = (H - h) // 2, (W - w) // 2
+    out[y:y + h, x:x + w] = fg
+    return out
+
+
 class Intro:
     """Studio card (neon flickers on) -> crossfade -> film title. One shot, timed inside."""
     def __init__(self, s, seed):
-        self.a = Still(neon_card(s.get("studio", "RAINKEEP FILMS"), "presents",
+        logo = os.path.join(ROOT, "assets", "studio_logo.png")  # Boris's Rainkeep Films logo (2026-12-17)
+        self.logo = os.path.exists(logo)
+        self.a = Still(pad_logo(logo), {"move": "in"}, None, seed) if self.logo else Still(neon_card(s.get("studio", "RAINKEEP FILMS"), "presents",
                                  bg=os.path.join(ROOT, "characters_photo" if look.PHOTO else "characters", "places", s.get("bg", "kevin_house") + ".png")), {"move": "in"}, None, seed)
         bg_b = os.path.join(ROOT, "characters_photo", "places", s.get("bg", "") + ".png") if look.PHOTO else None
         self.b = Still(neon_card(s.get("text", ""), s.get("series", ""), small_above=True, big_size=190, bg=bg_b), {"move": "in"}, None, seed + 1)
@@ -101,7 +115,9 @@ class Intro:
         cut = 0.42
         if p < cut - 0.06:
             fr = self.a.frame(p / cut)
-            if p < 0.12:  # neon tube flickering on
+            if self.logo and p < 0.10:  # fade in from black
+                return (fr.astype(np.float32) * (p / 0.10)).astype(np.uint8)
+            if not self.logo and p < 0.12:  # neon tube flickering on
                 on = 1.0 if self.rng.random() < min(1.0, p / 0.12 + 0.2) else 0.15
                 fr = (fr.astype(np.float32) * on).astype(np.uint8)
             return fr
@@ -278,7 +294,7 @@ def main():
             gen = stock_frames(os.path.join(a.stock, s["src"] + ".mp4"), n, seed)
             get = lambda j, g=gen: next(g)
         elif s["kind"] == "intro":
-            it = Intro(s, seed); rain_amt = 0.0 if look.PHOTO else 0.35
+            it = Intro(s, seed); rain_amt = 0.3 if it.logo else (0.0 if look.PHOTO else 0.35)
             get = lambda j, it=it, n=n: it.frame(j / max(1, n - 1))
         else:
             if s["kind"] == "title":
