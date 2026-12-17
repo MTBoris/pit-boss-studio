@@ -1,0 +1,294 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-17T15:26:32+00:00",
+    "usd": 0.0504,
+    "what": "image passport emily/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:26:52+00:00",
+    "usd": 0.0504,
+    "what": "image passport emily/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:27:13+00:00",
+    "usd": 0.0504,
+    "what": "image passport emily/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:27:33+00:00",
+    "usd": 0.0504,
+    "what": "image passport kevin/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:27:55+00:00",
+    "usd": 0.0504,
+    "what": "image passport kevin/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:28:18+00:00",
+    "usd": 0.0504,
+    "what": "image passport kevin/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:28:42+00:00",
+    "usd": 0.0504,
+    "what": "image passport josh/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:29:01+00:00",
+    "usd": 0.0504,
+    "what": "image passport josh/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:29:22+00:00",
+    "usd": 0.0504,
+    "what": "image passport josh/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:29:44+00:00",
+    "usd": 0.0504,
+    "what": "image passport ray/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:30:07+00:00",
+    "usd": 0.0504,
+    "what": "image passport ray/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:30:31+00:00",
+    "usd": 0.0504,
+    "what": "image passport ray/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:30:51+00:00",
+    "usd": 0.0504,
+    "what": "image passport dale/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:31:05+00:00",
+    "usd": 0.0504,
+    "what": "image passport dale/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:31:27+00:00",
+    "usd": 0.0504,
+    "what": "image passport dale/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:31:48+00:00",
+    "usd": 0.0504,
+    "what": "image passport dot/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:32:05+00:00",
+    "usd": 0.0504,
+    "what": "image passport dot/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:32:32+00:00",
+    "usd": 0.0504,
+    "what": "image passport dot/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:32:55+00:00",
+    "usd": 0.0504,
+    "what": "image passport lawyer/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:33:13+00:00",
+    "usd": 0.0504,
+    "what": "image passport lawyer/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:33:35+00:00",
+    "usd": 0.0504,
+    "what": "image passport lawyer/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:33:57+00:00",
+    "usd": 0.0504,
+    "what": "image passport doctor/front",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:34:20+00:00",
+    "usd": 0.0504,
+    "what": "image passport doctor/three_quarter",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:34:46+00:00",
+    "usd": 0.0504,
+    "what": "image passport doctor/full",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:35:09+00:00",
+    "usd": 0.0504,
+    "what": "image place bay_street_house",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:35:28+00:00",
+    "usd": 0.0504,
+    "what": "image place bay_street_living",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:35:50+00:00",
+    "usd": 0.0504,
+    "what": "image place emily_kitchen",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:36:10+00:00",
+    "usd": 0.0504,
+    "what": "image place emily_house",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:36:36+00:00",
+    "usd": 0.0504,
+    "what": "image place kevin_living",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:36:58+00:00",
+    "usd": 0.0504,
+    "what": "image place lawyer_office",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:37:20+00:00",
+    "usd": 0.0504,
+    "what": "image place notary_office",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:37:39+00:00",
+    "usd": 0.0504,
+    "what": "image place clinic",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:38:00+00:00",
+    "usd": 0.0504,
+    "what": "image place bakery",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:38:30+00:00",
+    "usd": 0.0504,
+    "what": "image place coastal_road",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:38:51+00:00",
+    "usd": 0.0504,
+    "what": "image place courthouse",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-17T15:39:09+00:00",
+    "usd": 0.0504,
+    "what": "image place cafe",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   }
+  ]
+ }
+}
