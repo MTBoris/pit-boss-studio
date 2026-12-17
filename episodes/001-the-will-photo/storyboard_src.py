@@ -27,9 +27,9 @@ def beat(part, text, *shots, pause=0.45):
 
 # ---------------- HOOK ----------------
 beat("hook", "The will said my father signed it on a Wednesday afternoon, at two-thirty, in a notary's office in Millbrook.",
-     P("Close-up: a woman's hands holding a typed last will on a bright kitchen table, the date line in focus, the words soft and unreadable, morning sunlight", ["emily"], "drawing_room"))
+     P("Close-up: a woman's hands holding a typed last will on a bright kitchen table, the date line in focus, the words soft and unreadable, morning sunlight", ["emily"], "living_room"))
 beat("hook", "I knew it was a lie the second I read it.",
-     P("Emily sitting at her kitchen table in morning light, reading a document, her face going very still", ["emily"], "drawing_room", move="in"))
+     P("Emily sitting at her kitchen table in morning light, reading a document, her face going very still", ["emily"], "living_room", move="in"))
 beat("hook", "Because every Wednesday at two-thirty, for three years, my father was in the passenger seat of my car.",
      P("Flashback on a sunny day: Emily driving an old silver sedan on a coastal road, her father Ray in the passenger seat laughing, seen through the windshield", ["emily", "richard"], "coastal_road",
        sound="car interior, soft road noise"), pause=0.8)
@@ -81,21 +81,21 @@ beat("wednesdays", "Kevin came by when he needed something. Thanksgiving, if the
      P("Flashback: a warm Thanksgiving table at Ray's house, Kevin arriving late at the door with car keys in his hand, Ray at the head of the table", ["kevin", "richard"], "study"),
      P("Kevin taking the truck keys from a hook by the door without looking at his father", ["kevin"], "study"))
 beat("wednesdays", "And now Kevin was telling everyone that Dad changed his mind. That I hadn't visited enough.",
-     P("Emily alone at her kitchen table in the evening under a warm lamp, the will in front of her, hands over her mouth", ["emily"], "drawing_room"))
+     P("Emily alone at her kitchen table in the evening under a warm lamp, the will in front of her, hands over her mouth", ["emily"], "living_room"))
 
 # ---------------- FIRST CLUE ----------------
 beat("clue", "That night I took out Dad's kitchen calendar. The one he kept by the fridge.",
-     P("Emily at her kitchen table opening an old paper wall calendar, every Wednesday circled in pen", ["emily"], "drawing_room"))
+     P("Emily at her kitchen table opening an old paper wall calendar, every Wednesday circled in pen", ["emily"], "living_room"))
 beat("clue", "The will was dated Wednesday, March 5th, last year. Two-thirty in the afternoon.",
-     P("Close-up: a finger stopping on one circled Wednesday in a paper calendar, handwriting illegible", place="drawing_room"))
+     P("Close-up: a finger stopping on one circled Wednesday in a paper calendar, handwriting illegible", place="living_room"))
 beat("clue", "Then I opened my phone and scrolled back.",
-     P("Close-up: Emily scrolling through a photo gallery on her phone, thumbnails of family photos, no readable text", ["emily"], "drawing_room"))
+     P("Close-up: Emily scrolling through a photo gallery on her phone, thumbnails of family photos, no readable text", ["emily"], "living_room"))
 beat("clue", "There he was. March 5th. The Bayview Heart Center waiting room. Making a face at a golf magazine.",
      P("Ray in a bright clinic waiting room making a silly face over a magazine, as if photographed on a phone", ["richard"], "clinic"))
 beat("clue", "And one more, an hour later. Dad, in my passenger seat, with sugar on his chin.",
      P("Ray in a car passenger seat holding a lemon donut, powdered sugar on his chin, laughing, as if photographed on a phone", ["richard"]))
 beat("clue", "But a photo on my phone is not proof. Kevin would say I changed the date. I needed something nobody could argue with.",
-     P("Emily's face in warm lamplight, hope turning into doubt, she puts the phone down", ["emily"], "drawing_room", move="in"))
+     P("Emily's face in warm lamplight, hope turning into doubt, she puts the phone down", ["emily"], "living_room", move="in"))
 
 # ---------------- NOTARY ----------------
 beat("notary", "So I went to Millbrook. To the notary on the will. A man named Dale Pruitt.",
@@ -132,21 +132,21 @@ beat("tell", "Kevin got Dad's nose. And Dad's tell.",
 
 # ---------------- FALSE LEAD ----------------
 beat("false", "Now here's where it got hard.",
-     P("Emily walking into her bright kitchen; her husband Josh on the phone turns away from her", ["emily", "josh"], "drawing_room"))
+     P("Emily walking into her bright kitchen; her husband Josh on the phone turns away from her", ["emily", "josh"], "living_room"))
 beat("false", "My husband, Josh, had been pushing me to fight the will. Too hard, I thought. And then my friend Dot showed me a photo her nephew took in the grocery store parking lot.",
-     P("Emily and her friend Dot at a cafe table by a window, Dot sliding a phone across to her", ["emily", "margaret"], "drawing_room"))
+     P("Emily and her friend Dot at a cafe table by a window, Dot sliding a phone across to her", ["emily", "margaret"], "living_room"))
 beat("false", "Josh and Kevin. Together. Talking like old friends.",
      P("A daylight grocery store parking lot seen from far away, Josh and Kevin standing by a car talking", ["josh", "kevin"], sound="parking lot, distant cars"))
 beat("false", "If my own husband was in on something with my brother...",
-     P("Close-up of Emily at the cafe table going pale", ["emily"], "drawing_room", move="in"))
+     P("Close-up of Emily at the cafe table going pale", ["emily"], "living_room", move="in"))
 beat("false", "That night I asked him. The kids were asleep upstairs. {emily|Were you with Kevin the other night?}",
-     P("Evening kitchen under a warm lamp, Emily standing with her arms folded, Josh at the table looking up", ["emily", "josh"], "drawing_room", talk="emily"))
+     P("Evening kitchen under a warm lamp, Emily standing with her arms folded, Josh at the table looking up", ["emily", "josh"], "living_room", talk="emily"))
 beat("false", "He didn't answer right away. It was the longest second of my marriage.",
-     P("Josh at the kitchen table, silent, looking at his hands", ["josh"], "drawing_room", move="in"))
+     P("Josh at the kitchen table, silent, looking at his hands", ["josh"], "living_room", move="in"))
 beat("false", "{josh|I went to beg him. I told him he could have the house. Just give you something, so you'd stop crying at night. He laughed at me.}",
-     P("Close-up of Josh with wet eyes, jaw tight, speaking", ["josh"], "drawing_room", talk="josh"))
+     P("Close-up of Josh with wet eyes, jaw tight, speaking", ["josh"], "living_room", talk="josh"))
 beat("false", "Josh wasn't the problem. Josh was just a man who loved his wife and didn't know what to do.",
-     P("Emily and Josh holding each other in the kitchen", ["emily", "josh"], "drawing_room"))
+     P("Emily and Josh holding each other in the kitchen", ["emily", "josh"], "living_room"))
 beat("false", "Which brought me back to Kevin. And before I tell you how it ended, do me a favor. If you've ever had a Kevin in your family, hit like, and subscribe with the bell on. And tell me in the comments: did you see it coming?",
      P("Kevin alone in his living room admiring his new gold watch, smug", ["kevin"], "penthouse"),
      P("Emily on her porch looking into the camera, a small knowing smile", ["emily"], "estate_ext"))
@@ -194,13 +194,13 @@ beat("jacket", "The day after the funeral, I'd taken only one thing from Dad's h
      P("Ray's quiet living room in afternoon light: an empty armchair, reading glasses on the windowsill", place="study"),
      P("An old brown corduroy jacket hanging on a hook by the front door, sunlight on it", place="study"))
 beat("jacket", "A week after court, I finally put it on. There was something in the pocket.",
-     P("Emily at home putting on the big brown corduroy jacket, finding a folded paper napkin in the pocket", ["emily"], "drawing_room"))
+     P("Emily at home putting on the big brown corduroy jacket, finding a folded paper napkin in the pocket", ["emily"], "living_room"))
 beat("jacket", "A napkin from the donut shop in Bayview. In Dad's handwriting.",
-     P("Close-up: a bakery paper napkin with a short handwritten note in shaky pen, illegible", place="drawing_room"))
+     P("Close-up: a bakery paper napkin with a short handwritten note in shaky pen, illegible", place="living_room"))
 beat("jacket", "{richard|For Em. The one who drove. Don't tell the doctor.}",
      P("Flashback: Ray in the car writing on a napkin with a pen, smiling to himself", ["richard"]))
 beat("jacket", "Dad knew. Dad always knew.",
-     P("Emily laughing and crying at the same time, holding the napkin to her chest", ["emily"], "drawing_room", move="in"), pause=0.9)
+     P("Emily laughing and crying at the same time, holding the napkin to her chest", ["emily"], "living_room", move="in"), pause=0.9)
 beat("jacket", "People ask me why I fought so hard for a house I didn't even want. It was never about the house. It was about who gets to tell the story of your father. If this story stayed with you, leave a like, subscribe, and turn on the bell. More family stories are coming.",
      P("Emily on her porch at golden hour wearing her father's jacket, looking into the camera", ["emily"], "estate_ext"),
      P("The silver sedan driving away on the coastal road at sunset", place="coastal_road"))

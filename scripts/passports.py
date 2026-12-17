@@ -54,7 +54,7 @@ def places(ids):
 def main(ids):
     st = gemini_image.style()
     cast = json.load(open(CAST, encoding="utf-8"))
-    ids = ids or list(cast["characters"])
+    ids = ids or cast.get("order") or list(cast["characters"])  # parents first: children use their portrait (ref_from)
     for cid in ids:
         ch = cast["characters"][cid]
         d = os.path.join(gemini_image.budget.CHARS, cid)
@@ -65,7 +65,16 @@ def main(ids):
             out = os.path.join(d, angle["id"] + ".png")
             if not os.path.exists(out):
                 refs = [] if angle["id"] == "front" else [front]
-                gemini_image.generate(out, prompt(st, ch, angle), refs, aspect="3:4" if angle["id"] == "full" else "1:1",
+                parent = ch.get("ref_from")
+                extra = ""
+                if parent and angle["id"] == "front":
+                    pf = os.path.join(gemini_image.budget.CHARS, parent, "front.png")
+                    if not os.path.exists(pf):
+                        raise SystemExit(f"{cid}: draw {parent} first (family resemblance)")
+                    refs = [pf]
+                    extra = (f" The reference photo is this person's parent {cast['characters'][parent]['name']}: a DIFFERENT person, "
+                             "but give a clear family resemblance in eye colour, eye shape, eyelids, eyebrow arch and cheekbones.")
+                gemini_image.generate(out, prompt(st, ch, angle) + extra + " " + cast.get("rules", ""), refs, aspect="3:4" if angle["id"] == "full" else "1:1",
                                       tag=f"passport {cid}/{angle['id']}")
             made.append(out)
         sheet(cid, made, os.path.join(gemini_image.budget.CHARS, f"sheet_{cid}.jpg"))

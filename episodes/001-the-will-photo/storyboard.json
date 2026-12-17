@@ -14,7 +14,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -29,7 +29,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room",
+     "place": "living_room",
      "move": "in"
     }
    ],
@@ -363,7 +363,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -378,7 +378,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -391,7 +391,7 @@
      "kind": "draw",
      "prompt": "Close-up: a finger stopping on one circled Wednesday in a paper calendar, handwriting illegible",
      "cast": [],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -406,7 +406,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -450,7 +450,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room",
+     "place": "living_room",
      "move": "in"
     }
    ],
@@ -689,7 +689,7 @@
       "emily",
       "josh"
      ],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -705,7 +705,7 @@
       "emily",
       "margaret"
      ],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -736,7 +736,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room",
+     "place": "living_room",
      "move": "in"
     }
    ],
@@ -753,7 +753,7 @@
       "emily",
       "josh"
      ],
-     "place": "drawing_room",
+     "place": "living_room",
      "talk": "emily"
     }
    ],
@@ -769,7 +769,7 @@
      "cast": [
       "josh"
      ],
-     "place": "drawing_room",
+     "place": "living_room",
      "move": "in"
     }
    ],
@@ -785,7 +785,7 @@
      "cast": [
       "josh"
      ],
-     "place": "drawing_room",
+     "place": "living_room",
      "talk": "josh"
     }
    ],
@@ -802,7 +802,7 @@
       "emily",
       "josh"
      ],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -1108,7 +1108,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -1121,7 +1121,7 @@
      "kind": "draw",
      "prompt": "Close-up: a bakery paper napkin with a short handwritten note in shaky pen, illegible",
      "cast": [],
-     "place": "drawing_room"
+     "place": "living_room"
     }
    ],
    "pause_after": 0.45
@@ -1150,7 +1150,7 @@
      "cast": [
       "emily"
      ],
-     "place": "drawing_room",
+     "place": "living_room",
      "move": "in"
     }
    ],

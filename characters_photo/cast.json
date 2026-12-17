@@ -1,5 +1,5 @@
 {
- "_note": "Photoreal passports v2 (rich old-money family, Boris 2026-12-17). Every shot with a character uses these images as references. All characters white American (Boris). Change a look only with Boris's approval.",
+ "_note": "Photoreal passports v3 from BORIS'S CHARACTER & LOCATION BIBLE (2026-12-17 21:42 UTC). His text is the standard. Family resemblance: Richard is drawn first; Emily and Kevin use Richard's portrait as reference (ref_from). All white. No logos/text. Natural skin, slight asymmetry, no model looks.",
  "angles": [
   {
    "id": "front",
@@ -15,66 +15,82 @@
   }
  ],
  "characters": {
+  "richard": {
+   "name": "Richard Carver",
+   "role": "founder of Carver Marine (superyachts), father of Emily and Kevin, 72, fortune about $1.4 billion",
+   "look": "white American man, 72, 188 cm, tall, lean, strong for his age; long rectangular face, pronounced cheekbones, slightly crooked nose from an old injury, deep-set pale gray-green eyes, strong jaw softened by age; medium-length silver-white hair combed back, slightly thinning on the crown; fair weathered skin with forehead lines and crow's feet, age spots on the hands; navy suit, light shirt, an old mechanical steel wristwatch; reserved, observant, proud expression"
+  },
   "emily": {
    "name": "Emily Carver",
-   "role": "narrator, Richard's daughter, 38, gave up a New York career to care for her father",
-   "look": "white American woman, 38, slim and elegant, shoulder-length wavy auburn hair, light freckles, kind hazel eyes, natural makeup; camel cashmere coat over a cream silk blouse, dark tailored trousers, small diamond stud earrings, a thin gold watch; quiet old-money style, no logos"
+   "role": "narrator, Richard's daughter, Kevin's younger sister, married to Josh, 39",
+   "ref_from": "richard",
+   "look": "white American woman, 39, about 171 cm, graceful healthy natural figure, attractive but not a fashion model; softly oval face with defined cheekbones and a delicate recognizable jawline; pale gray-green eyes inherited from her father (same eye shape and eyelids as Richard in the reference); natural arched eyebrows; long natural golden blonde hair below the shoulders with soft waves, golden and champagne tones, roots slightly darker blonde (never brown); fair skin with a healthy glow and a few very subtle freckles across the bridge of the nose, real pores, slight facial asymmetry; warm genuine smile, kind intelligent eyes; ivory cashmere coat over a cream fine sweater, tailored trousers, delicate silver earrings and a simple silver necklace; no heavy makeup, no perfect artificial teeth, no model pose"
   },
   "kevin": {
    "name": "Kevin Carver",
-   "role": "Emily's older brother, 42, chief operating officer of the family company, forged the will",
-   "look": "white American man, 42, broad-shouldered former prep-school football player, square jaw, clean-shaven, dark brown hair combed back, confident half-smile; perfectly tailored charcoal three-piece suit, crisp light-blue shirt, no tie, a heavy new gold luxury wristwatch on his left wrist, no visible brand"
+   "role": "Richard's son, Emily's older brother, COO of Carver Marine, 44",
+   "ref_from": "richard",
+   "look": "white American man, 44, 185 cm, broad shoulders, athletic but not a fitness model; broad rectangular face, strong heavy jaw, deep-set pale gray-green eyes and pronounced cheekbones clearly inherited from his father in the reference, same eyebrow arch as his sister; short dark brown hair with noticeable gray at the temples; a small scar beneath his lower lip; fair skin with a slightly reddish tone; expensive restrained charcoal suit, white shirt, understated tie, a gold mechanical watch without logo; controlled, guarded, formal smile"
   },
   "josh": {
-   "name": "Josh Hale",
-   "role": "Emily's husband, 40, architect, honest",
-   "look": "white American man, 40, tall and fit, warm brown eyes, short dark-blond hair, neat short beard, kind open face; navy quarter-zip cashmere sweater over a white oxford shirt, grey chinos"
-  },
-  "richard": {
-   "name": "Richard Carver",
-   "role": "the father, 74, founder of Carver Marine, a builder of luxury superyachts; fortune about $1.4 billion",
-   "look": "white American man, 74, tall and lean, silver hair neatly combed, thick white eyebrows, big warm grin with deep laugh lines, sharp blue eyes; navy cashmere overcoat or a navy blazer with a pale-blue shirt and a silk pocket square, a vintage steel watch"
+   "name": "Josh",
+   "role": "Emily's husband, 42, calm and practical, not impressed by wealth",
+   "look": "white American man, 42, about 180 cm, average build, not a model; slightly long rounded face, warm brown eyes; medium-brown hair slightly thinning at the front; short slightly uneven beard; a crease on his right cheek when he smiles; fair skin with a light pink tone; navy sweater over an open-collar shirt, classic trousers; calm attentive expression"
   },
   "margaret": {
    "name": "Margaret",
-   "role": "head housekeeper of the Carver estate for 25 years, 63, Emily's confidante",
-   "look": "white American woman, 63, silver hair in a neat low bun, warm wise eyes, light lines on her face, pearl stud earrings; dark-grey tailored housekeeper's dress with white collar and cuffs"
+   "role": "housekeeper of the Carver house, 61",
+   "look": "white American woman, 61, about 164 cm, average build, slightly rounded shoulders; narrow expressive face with natural wrinkles and smile lines; attentive, slightly tired blue eyes; dark blonde hair with gray in a neat low bun; a small mole near the right side of her jaw; dark practical trousers, a light blouse and a cardigan; observant, discreet expression"
   },
   "henry": {
    "name": "Henry",
-   "role": "the Carvers' butler, 66",
-   "look": "white British-born man, 66, upright posture, thinning grey hair combed back, clean-shaven, calm face; black butler's tailcoat suit, grey waistcoat, white shirt, black tie, white gloves"
+   "role": "butler and estate manager, 58",
+   "look": "white man, 58, about 178 cm, slim, very straight posture; narrow face, high forehead, prominent nose; dark blue eyes; dark-gray hair neatly combed to the side; charcoal-gray suit, white shirt, dark tie, sometimes a dark waistcoat, polished black shoes; formal, precise, reserved expression"
   },
   "dale": {
    "name": "Dale Pruitt",
-   "role": "private notary and estate attorney, Kevin's prep-school football teammate, 43",
-   "look": "white American man, 43, heavyset, round face, thinning sandy hair, frameless glasses, nervous eyes; expensive light-grey suit that fits a little tight, white shirt, burgundy tie"
+   "role": "notary who certified the will, 55",
+   "look": "white American man, 55, about 175 cm, slightly overweight; round face, soft features; hazel eyes; thinning sandy-gray hair; small rectangular reading glasses; conservative dark suit, light shirt, plain tie; cautious, nervous, adjusting his glasses"
   },
   "lawyer": {
-   "name": "Charles Whitmore",
-   "role": "senior partner of the family's Manhattan law firm, 62",
-   "look": "white American man, 62, distinguished, silver hair, neat grey beard, tortoiseshell reading glasses; dark navy pinstripe suit, white shirt, dark-green silk tie, gold cufflinks"
+   "name": "Mr. Whitmore",
+   "role": "Richard Carver's senior family attorney, 64",
+   "look": "white American man, 64, about 183 cm, lean; long narrow face, sharp nose, light blue eyes; silver thinning hair with a receding hairline; thin metal-rimmed glasses; impeccable dark navy suit, white shirt, restrained silk tie, a leather briefcase; methodical, professionally reserved expression"
   },
   "doctor": {
-   "name": "Dr. Helen Marsh",
-   "role": "Richard's private cardiologist at the Bayview Heart Institute, 52",
-   "look": "white American woman, 52, short silver-blonde bob, steady blue eyes, small pearl earrings; crisp white doctor's coat over a light-blue silk blouse, a stethoscope around her neck, no name tag text"
+   "name": "Dr. Marsh",
+   "role": "Richard's personal physician, 59, male",
+   "look": "white American man, 59, about 177 cm, average build, slightly stooped; broad kind face with pronounced wrinkles, visible bags under the eyes and lines between the brows; attentive dark brown eyes; short graying hair; short gray beard; white or light-blue doctor's coat over a calm shirt, dark trousers, no name tag text; calm, compassionate, careful expression"
   }
  },
  "places": {
-  "estate_ext": "The Carver estate in Harbor Point, Connecticut: a grand white Georgian mansion with black shutters and columns, a long gravel drive, manicured lawns running down to Long Island Sound, old oak trees in early autumn colors, a sunny afternoon.",
-  "grand_hall": "The entrance hall of the Carver mansion: black-and-white marble floor, a sweeping double staircase, a crystal chandelier, fresh white flowers on a round center table, tall windows with daylight.",
-  "drawing_room": "The formal drawing room of the Carver mansion: high ceilings with moldings, antique furniture, silk sofas, oil paintings of the sea and sailing ships, a marble fireplace, tall windows overlooking the lawn and the water.",
-  "study": "Richard Carver's study: dark walnut paneling, floor-to-ceiling bookshelves, a large partners desk, leather armchairs, framed photographs and scale models of superyachts, a window to the sea, a coat stand with a navy cashmere overcoat.",
-  "dining_room": "The formal dining room of the Carver mansion: a long mahogany table set with fine china, silver and crystal, candles, a chandelier, tall windows; staff in uniform standing by the sideboard.",
-  "pool_terrace": "The heated outdoor pool and stone terrace of the Carver estate on a warm late-summer evening, white loungers, a pool house, the lawn sloping to the sound and a private dock.",
-  "penthouse": "Kevin's Manhattan penthouse: floor-to-ceiling windows with a skyline view, minimalist luxury furniture, a white marble kitchen island, modern art on the walls, bright afternoon light.",
-  "law_firm": "A glass-walled conference room on a high floor of a Manhattan law firm: a long walnut table, leather chairs, a city skyline behind the glass, daylight.",
-  "notary_office": "A small private notary and estate-law office in an upscale Harbor Point building: polished wood desk, leather chairs, an embossing seal, a thick leather logbook, framed prep-school football team photo on the wall, daylight.",
-  "clinic": "The Bayview Heart Institute, a private cardiology clinic: elegant reception with light stone and wood, a calm waiting lounge with designer armchairs, orchids, big windows to a garden.",
-  "bakery": "A small charming old village bakery in Harbor Point: glass counter with trays of donuts including lemon-glazed ones, warm light, wooden shelves, a chalkboard without readable text.",
-  "shipyard": "The Carver Marine shipyard: a vast bright construction hall with a sleek white superyacht under construction, workers on scaffolding, the water beyond the open doors.",
-  "coastal_road": "A winding coastal road in Connecticut in early autumn, the sound sparkling on one side, stone walls and colorful trees on the other, a sunny morning.",
-  "courthouse": "Wide stone steps and white columns of a classic New England county courthouse on a crisp sunny November day, a few bare trees."
- }
+  "estate_ext": "The Carver coastal mansion in a wealthy Connecticut coastal community: a large private estate overlooking a wide ocean inlet; traditional New England architecture with restrained contemporary luxury; pale natural stone facade, dark slate roof, tall windows, mature trees, landscaped gardens, a long private driveway. A real privately owned property, not a palace or castle.",
+  "grand_hall": "The double-height marble entrance hall of the Carver mansion: pale cream marble floor, one broad elegant staircase with dark wooden handrails, tall windows with daylight, a restrained chandelier, a large understated console table with a few family photographs and fresh flowers.",
+  "living_room": "The main living room of the Carver mansion: elegant but lived-in, large windows overlooking the water, warm natural wood floor, cream sofas, comfortable armchairs, a stone fireplace, bookshelves, family photographs; muted beige, warm gray, dark green and walnut tones; no gold decoration, nothing hotel-like.",
+  "dining_room": "The formal dining room of the Carver mansion: a long dark walnut table for twelve, elegant upholstered chairs, white linen tablecloth, understated silver cutlery, crystal glasses, tasteful flowers, a large window to the garden; realistic table settings.",
+  "study": "Richard Carver's private office: dark walnut bookshelves, a large wooden desk with ordinary working documents, folders, reading glasses, pens and a mechanical clock, leather chairs, framed photographs of yachts under construction, large windows overlooking the ocean. The office of a businessman who built a major company, not a stereotypical billionaire's office.",
+  "pool": "The private outdoor infinity pool of the Carver estate overlooking the ocean inlet: natural stone terrace, understated outdoor furniture, mature landscaping, calm water, the horizon and the sea beyond; realistic daylight, reflections and shadows; no tropical resort look.",
+  "penthouse": "Kevin's Manhattan penthouse on an upper floor of a modern residential tower: floor-to-ceiling windows over the Manhattan skyline, contemporary dark walnut furniture, a large neutral sofa, a stone kitchen island, subtle architectural lighting, a spacious dining area; lived-in with a laptop, papers, books and personal objects; no futuristic architecture.",
+  "law_firm": "The Whitmore law firm conference room on an upper floor of a Manhattan office building: long walnut conference table, dark leather chairs, glass walls, discreet shelving, large city-view windows; folders, printed legal documents, water glasses and notepads on the table; professional and slightly intimidating.",
+  "notary_office": "Dale's small traditional American notary office: a practical wooden desk, filing cabinets, document shelves, ordinary office chairs, a small waiting area, neutral walls, fluorescent ceiling lights, a window onto an ordinary town street. Modest, contrasting with the Carver luxury.",
+  "clinic": "An upscale but believable private medical clinic reception: quiet, pale walls, light wood furniture, glass partitions, discreet medical equipment, clean professional lighting, nothing futuristic.",
+  "clinic_room": "Richard's consultation room at the private clinic: a doctor's desk with medical records and a small computer, an examination chair, pale walls, light wood, discreet medical equipment, realistic lighting.",
+  "shipyard": "The Carver Marine shipyard: a vast industrial superyacht construction hall with a 70-meter luxury superyacht under construction, elegant contemporary lines, unfinished sections showing its structure; steel and aluminum structures, scaffolding, overhead cranes, industrial lighting, technicians at work; beyond the open doors the water, other vessels and an industrial waterfront. A real billion-dollar yacht builder, not a marina.",
+  "coastal_road": "A quiet two-lane road along the Connecticut coastline: mature trees, stone walls, occasional traditional houses, glimpses of the water, overcast coastal sky, realistic American road markings and road surface, a car or two.",
+  "courthouse": "A traditional American county courthouse exterior: pale stone facade, broad entrance steps, tall windows, ordinary daylight.",
+  "courtroom": "Inside the county courthouse: a formal courtroom with wooden benches, the judge's elevated bench, a witness stand, American flag, subdued colors and ordinary daylight; not theatrical.",
+  "bakery": "A small independent New England neighborhood bakery: warm natural wood counter, a glass display case with fresh bread and pastries including lemon-glazed donuts, simple tables, large front windows onto an ordinary street; welcoming and everyday."
+ },
+ "rules": "Same face, age, eye colour, hair and build in every scene. Natural wrinkles and skin texture, faces not perfectly symmetrical, not artificially beautiful. Subtle realistic emotions. No logos, brands, watermarks or readable text.",
+ "order": [
+  "richard",
+  "emily",
+  "kevin",
+  "josh",
+  "margaret",
+  "henry",
+  "dale",
+  "lawyer",
+  "doctor"
+ ]
 }
