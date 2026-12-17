@@ -1,0 +1,68 @@
+{
+ "b00s1": {
+  "provider": "pixabay",
+  "id": "pixabay-74387",
+  "page": "https://pixabay.com/videos/id-74387/",
+  "file": "https://cdn.pixabay.com/video/2021/05/18/74387-552236084_large.mp4",
+  "author": "quocvo_net",
+  "duration": 13,
+  "license": "Pixabay Content License (free commercial use, no attribution required)",
+  "license_url": "https://pixabay.com/service/license-summary/",
+  "query": "rain on window night neon"
+ },
+ "b02s1": {
+  "provider": "pixabay",
+  "id": "pixabay-363849",
+  "page": "https://pixabay.com/videos/id-363849/",
+  "file": "https://cdn.pixabay.com/video/2026/07/13/363849_large.mp4",
+  "author": "jellymarketing",
+  "duration": 11,
+  "license": "Pixabay Content License (free commercial use, no attribution required)",
+  "license_url": "https://pixabay.com/service/license-summary/",
+  "query": "playing cards dealing blackjack table"
+ },
+ "b04s2": {
+  "provider": "pixabay",
+  "id": "pixabay-16160",
+  "page": "https://pixabay.com/videos/id-16160/",
+  "file": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_large.mp4",
+  "author": "Macb3t",
+  "duration": 40,
+  "license": "Pixabay Content License (free commercial use, no attribution required)",
+  "license_url": "https://pixabay.com/service/license-summary/",
+  "query": "ocean waves night"
+ },
+ "b04s4": {
+  "provider": "pixabay",
+  "id": "pixabay-5277",
+  "page": "https://pixabay.com/videos/id-5277/",
+  "file": "https://cdn.pixabay.com/video/2016/09/14/5277-182817495_large.mp4",
+  "author": "waiguobox",
+  "duration": 12,
+  "license": "Pixabay Content License (free commercial use, no attribution required)",
+  "license_url": "https://pixabay.com/service/license-summary/",
+  "query": "neon lights reflection wet street night"
+ },
+ "b05s2": {
+  "provider": "pixabay",
+  "id": "pixabay-209424",
+  "page": "https://pixabay.com/videos/id-209424/",
+  "file": "https://cdn.pixabay.com/video/2024/04/25/209424_large.mp4",
+  "author": "NGUYENTHONG7997",
+  "duration": 36,
+  "license": "Pixabay Content License (free commercial use, no attribution required)",
+  "license_url": "https://pixabay.com/service/license-summary/",
+  "query": "coffee pour cup diner"
+ },
+ "amb01": {
+  "provider": "pixabay",
+  "id": "pixabay-31632",
+  "page": "https://pixabay.com/videos/id-31632/",
+  "file": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_large.mp4",
+  "author": "caelan",
+  "duration": 23,
+  "license": "Pixabay Content License (free commercial use, no attribution required)",
+  "license_url": "https://pixabay.com/service/license-summary/",
+  "query": "boardwalk night ocean lights"
+ }
+}
