@@ -2,8 +2,11 @@
 
 All functions work on uint8 RGB numpy arrays of the output size (1920x1080) unless noted.
 """
+import os
 import numpy as np
 import cv2
+
+PHOTO = os.environ.get("LOOK", "noir") == "photo"   # photoreal film: keep natural colours and daylight
 
 W, H = 1920, 1080
 NAVY = np.array([0.05, 0.09, 0.20], np.float32)    # shadows
@@ -46,7 +49,17 @@ def lut():
     return _LUT
 
 
+def grade_photo(img):
+    """Photoreal look: natural colours, gentle filmic contrast, a touch of warmth. No night tint."""
+    x = img.astype(np.float32) / 255
+    x = x * x * (3 - 2 * x) * 0.25 + x * 0.75
+    x = x * np.array([1.02, 1.0, 0.97], np.float32)
+    return (np.clip(x, 0, 1) * 255 + 0.5).astype(np.uint8)
+
+
 def grade(img, strength=1.0):
+    if PHOTO:
+        return grade_photo(img)
     """uint8 RGB -> graded uint8 via 33^3 LUT with trilinear-free nearest lookup (fast; grain hides banding)."""
     L = lut()
     idx = (img.astype(np.uint16) * 32 + 127) // 255
@@ -58,6 +71,8 @@ def grade(img, strength=1.0):
 
 def grade_stock(img):
     """Stock video is real footage: desaturate more and darken so it sits with the drawings."""
+    if PHOTO:
+        return grade_photo(img)
     x = img.astype(np.float32) / 255
     lum = (x @ np.array([0.2126, 0.7152, 0.0722], np.float32))[..., None]
     x = x * 0.55 + lum * 0.45
@@ -65,14 +80,16 @@ def grade_stock(img):
     return grade((x * 255).astype(np.uint8))
 
 
-def vignette(w=W, h=H, k=0.55):
+def vignette(w=W, h=H, k=None):
+    k = (0.22 if PHOTO else 0.55) if k is None else k
     y, x = np.mgrid[0:h, 0:w].astype(np.float32)
     r = np.sqrt(((x - w / 2) / (w / 2)) ** 2 + ((y - h / 2) / (h / 2)) ** 2) / 1.414
     v = 1 - k * np.clip(r, 0, 1) ** 2.2
     return v[..., None].astype(np.float32)
 
 
-def grain_frames(n=12, w=W, h=H, sigma=9.0, seed=7):
+def grain_frames(n=12, w=W, h=H, sigma=None, seed=7):
+    sigma = (3.5 if PHOTO else 9.0) if sigma is None else sigma
     rng = np.random.default_rng(seed)
     fr = []
     for _ in range(n):

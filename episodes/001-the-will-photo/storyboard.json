@@ -1,0 +1,1181 @@
+{
+ "episode": "001-the-will-photo",
+ "look": "photo",
+ "narrator": "emily_n",
+ "ambient": {},
+ "beats": [
+  {
+   "part": "hook",
+   "text": "The will said my father signed it on a Wednesday afternoon, at two-thirty, in a notary's office in Millbrook.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up: a woman's hands holding a typed last will on a bright kitchen table, the date line in focus, the words soft and unreadable, morning sunlight",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "hook",
+   "text": "I knew it was a lie the second I read it.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily sitting at her kitchen table in morning light, reading a document, her face going very still",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_kitchen",
+     "move": "in"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "hook",
+   "text": "Because every Wednesday at two-thirty, for three years, my father was in the passenger seat of my car.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Flashback on a sunny day: Emily driving an old silver sedan on a coastal road, her father Ray in the passenger seat laughing, seen through the windshield",
+     "cast": [
+      "emily",
+      "ray"
+     ],
+     "place": "coastal_road",
+     "sound": "car interior, soft road noise"
+    }
+   ],
+   "pause_after": 0.8
+  },
+  {
+   "part": "hook",
+   "text": "",
+   "shots": [
+    {
+     "kind": "intro",
+     "studio": "RAINKEEP FILMS",
+     "series": "A FAMILY DRAMA",
+     "text": "THE WILL",
+     "bg": "bay_street_house"
+    }
+   ],
+   "pause_after": 0,
+   "silent": 6.0
+  },
+  {
+   "part": "family",
+   "text": "My name is Emily Carver. This is the story of how my brother tried to take everything our father left, and how one lemon donut brought it all down.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily standing on her front porch on a bright autumn day, looking into the camera as if about to tell a story, a faint sad smile",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_house"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up of a single lemon-glazed donut in a small paper bag on a car dashboard, sunlight",
+     "cast": [],
+     "place": "bakery"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "family",
+   "text": "If you like stories where the truth finally catches up, hit subscribe and turn on the bell, so you don't miss the next one.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily on the porch swing, relaxed, sunlight through orange autumn leaves",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_house",
+     "sound": "birds, light breeze"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "family",
+   "text": "My dad, Ray Carver, was a machinist for forty years. Bad knees. Good jokes.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Flashback: Ray at about 55 years old in a small machine shop, wiping his hands on a rag and grinning at a coworker out of frame, warm light",
+     "cast": [
+      "ray"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Ray at 74 laughing at his own joke at a family kitchen table, slapping his knee",
+     "cast": [
+      "ray"
+     ],
+     "place": "bay_street_living"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "family",
+   "text": "The kind of man who fixed the neighbor's lawnmower and refused to take a dime for it.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Ray kneeling next to an old lawnmower on a sunny front lawn with a wrench, waving away a neighbor's money with a smile, the neighbor seen only from behind",
+     "cast": [
+      "ray"
+     ],
+     "place": "bay_street_house",
+     "sound": "suburban street, birds"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "family",
+   "text": "He died in March.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A small funeral in a green cemetery under spring trees, a few people in dark clothes, Emily holding a white flower, soft light",
+     "cast": [
+      "emily"
+     ],
+     "sound": "quiet wind, birds"
+    }
+   ],
+   "pause_after": 0.8
+  },
+  {
+   "part": "family",
+   "text": "Two weeks after the funeral, my older brother Kevin walked into the family lawyer's office with a will none of us had ever seen.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin walking confidently into a bright lawyer's office holding a folder, a shiny gold watch on his wrist",
+     "cast": [
+      "kevin"
+     ],
+     "place": "lawyer_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "The lawyer Tom Reyes looking up from his desk, surprised, as a folder is put in front of him",
+     "cast": [
+      "lawyer"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "family",
+   "text": "Signed. Stamped. Witnessed. It left everything to Kevin.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up: the last page of a will on a wooden desk, a signature and a round embossed notary stamp, all text unreadable",
+     "cast": [],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "family",
+   "text": "The house on Bay Street. The savings. Even Dad's old truck.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Ray's modest white house on Bay Street on a sunny afternoon",
+     "cast": [],
+     "place": "bay_street_house",
+     "move": "in"
+    },
+    {
+     "kind": "draw",
+     "prompt": "An old faded blue pickup truck parked in the driveway, sunlight on the hood",
+     "cast": [],
+     "place": "bay_street_house"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "reading",
+   "text": "I remember the reading. Folding chairs. The lawyer's voice. Kevin stood by the window in that new suit and never once looked at me.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Lawyer's office: Emily sitting on a folding chair looking at her brother, Kevin standing by the big window with his back half turned, the lawyer at the desk",
+     "cast": [
+      "emily",
+      "kevin",
+      "lawyer"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "reading",
+   "text": "{emily|Kevin. When did Dad sign this?}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Emily on the chair, quiet, asking a question",
+     "cast": [
+      "emily"
+     ],
+     "place": "lawyer_office",
+     "talk": "emily"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "reading",
+   "text": "{kevin|Dad made his choice, Em. Don't make this ugly.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin by the window, not turning around, speaking over his shoulder, cold",
+     "cast": [
+      "kevin"
+     ],
+     "place": "lawyer_office",
+     "talk": "kevin"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "reading",
+   "text": "The will before that one, from 2019, split everything down the middle. Half to me. Half to Kevin.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Two documents side by side on a desk, an older one slightly yellowed, a hand drawing a pencil line down the middle of a blank sheet",
+     "cast": [],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "wednesdays",
+   "text": "For three years, every Wednesday, I drove Dad to the heart doctor in Bayview. Forty minutes each way.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Flashback, sunny morning: Emily helping Ray into the passenger seat of her car in front of the Bay Street house",
+     "cast": [
+      "emily",
+      "ray"
+     ],
+     "place": "bay_street_house"
+    },
+    {
+     "kind": "draw",
+     "prompt": "The silver sedan driving along the coastal road, the ocean sparkling",
+     "cast": [],
+     "place": "coastal_road",
+     "sound": "car passing, sea"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "wednesdays",
+   "text": "And every Wednesday, on the way home, he made me stop for a lemon donut. Every single time, he said the same thing.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Flashback: Ray in a cozy bakery pointing at a tray of lemon-glazed donuts, Emily beside him rolling her eyes and smiling",
+     "cast": [
+      "ray",
+      "emily"
+     ],
+     "place": "bakery"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "wednesdays",
+   "text": "{ray|Don't tell the doctor.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Ray in the passenger seat holding a paper bag, winking at the camera, sunlight",
+     "cast": [
+      "ray"
+     ],
+     "talk": "ray"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "wednesdays",
+   "text": "Kevin came by when he needed something. Thanksgiving, if there was pie. Otherwise, when he needed to borrow the truck.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Flashback: a warm Thanksgiving table at Ray's house, Kevin arriving late at the door with car keys in his hand, Ray at the head of the table",
+     "cast": [
+      "kevin",
+      "ray"
+     ],
+     "place": "bay_street_living"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Kevin taking the truck keys from a hook by the door without looking at his father",
+     "cast": [
+      "kevin"
+     ],
+     "place": "bay_street_living"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "wednesdays",
+   "text": "And now Kevin was telling everyone that Dad changed his mind. That I hadn't visited enough.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily alone at her kitchen table in the evening under a warm lamp, the will in front of her, hands over her mouth",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "clue",
+   "text": "That night I took out Dad's kitchen calendar. The one he kept by the fridge.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily at her kitchen table opening an old paper wall calendar, every Wednesday circled in pen",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "clue",
+   "text": "The will was dated Wednesday, March 5th, last year. Two-thirty in the afternoon.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up: a finger stopping on one circled Wednesday in a paper calendar, handwriting illegible",
+     "cast": [],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "clue",
+   "text": "Then I opened my phone and scrolled back.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up: Emily scrolling through a photo gallery on her phone, thumbnails of family photos, no readable text",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "clue",
+   "text": "There he was. March 5th. The Bayview Heart Center waiting room. Making a face at a golf magazine.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Ray in a bright clinic waiting room making a silly face over a magazine, as if photographed on a phone",
+     "cast": [
+      "ray"
+     ],
+     "place": "clinic"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "clue",
+   "text": "And one more, an hour later. Dad, in my passenger seat, with sugar on his chin.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Ray in a car passenger seat holding a lemon donut, powdered sugar on his chin, laughing, as if photographed on a phone",
+     "cast": [
+      "ray"
+     ]
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "clue",
+   "text": "But a photo on my phone is not proof. Kevin would say I changed the date. I needed something nobody could argue with.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily's face in warm lamplight, hope turning into doubt, she puts the phone down",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_kitchen",
+     "move": "in"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "notary",
+   "text": "So I went to Millbrook. To the notary on the will. A man named Dale Pruitt.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A small strip mall in bright daylight, Emily walking toward a small office door",
+     "cast": [
+      "emily"
+     ],
+     "place": "notary_office",
+     "sound": "parking lot, distant traffic"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "notary",
+   "text": "He showed me his logbook before I even asked.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dale behind a metal desk quickly opening a thick logbook toward Emily, nervous",
+     "cast": [
+      "dale"
+     ],
+     "place": "notary_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "notary",
+   "text": "{dale|Everything's in order, Ms. Carver. Everything's always in order here.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dale talking too fast, sweating a little, pushing up his glasses",
+     "cast": [
+      "dale"
+     ],
+     "place": "notary_office",
+     "talk": "dale"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "notary",
+   "text": "He said it twice. Honest people say things once.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Emily, noticing, eyes narrowing slightly",
+     "cast": [
+      "emily"
+     ],
+     "place": "notary_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "notary",
+   "text": "March 5th. Two-thirty. Raymond Carver. And the ink on that one line was darker than every line around it. Like it was written on a different day, with a different pen.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Extreme close-up: a handwritten logbook page, one line written in noticeably darker ink than the faded lines around it, handwriting illegible",
+     "cast": [],
+     "place": "notary_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "notary",
+   "text": "And on the wall behind him, a high-school football photo. Dale in the front row. Number 22. Next to him, number 17.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A framed old high-school football team photo on a wood-panel wall, two front-row players wearing jersey numbers 22 and 17",
+     "cast": [],
+     "place": "notary_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "notary",
+   "text": "My brother.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of the old team photo: teenage number 17 with a young Kevin's face",
+     "cast": [
+      "kevin"
+     ],
+     "place": "notary_office",
+     "move": "in"
+    }
+   ],
+   "pause_after": 0.8
+  },
+  {
+   "part": "tell",
+   "text": "The next day I went to see Kevin. He let me in like a man with nothing to hide. Made coffee. New watch.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin opening his front door with a big welcoming smile",
+     "cast": [
+      "kevin"
+     ],
+     "place": "kevin_living"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Close-up: Kevin pouring coffee, a shiny new gold watch on his wrist",
+     "cast": [
+      "kevin"
+     ],
+     "place": "kevin_living"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "tell",
+   "text": "He talked about how close he and Dad got at the end. How Dad worried my husband would waste the money.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin on his big grey sofa talking easily, gesturing, Emily listening with a mug in her hands",
+     "cast": [
+      "kevin",
+      "emily"
+     ],
+     "place": "kevin_living"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "tell",
+   "text": "Then I asked him something simple. {emily|Where was Dad on Wednesday afternoons?}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily holding a coffee mug, calm, asking a question, seen over Kevin's shoulder",
+     "cast": [
+      "emily",
+      "kevin"
+     ],
+     "place": "kevin_living",
+     "talk": "emily"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "tell",
+   "text": "{kevin|Home, mostly. He liked his shows.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin answering with an easy smile, his eyes sliding away",
+     "cast": [
+      "kevin"
+     ],
+     "place": "kevin_living",
+     "talk": "kevin"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "tell",
+   "text": "And his right hand went up and tugged at his collar.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up: Kevin's right hand tugging at the collar of his light-blue shirt",
+     "cast": [
+      "kevin"
+     ],
+     "place": "kevin_living"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "tell",
+   "text": "I'd seen that a thousand times. On our father. Every time Dad told Mom he was just at the hardware store, his hand went to his collar.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Flashback: Ray in a hallway on an old phone, tugging his shirt collar with his right hand, sheepish smile",
+     "cast": [
+      "ray"
+     ],
+     "place": "bay_street_living"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "tell",
+   "text": "Kevin got Dad's nose. And Dad's tell.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily looking at Kevin, very still, understanding",
+     "cast": [
+      "emily"
+     ],
+     "place": "kevin_living",
+     "move": "in"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "Now here's where it got hard.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily walking into her bright kitchen; her husband Josh on the phone turns away from her",
+     "cast": [
+      "emily",
+      "josh"
+     ],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "My husband, Josh, had been pushing me to fight the will. Too hard, I thought. And then my friend Dot showed me a photo her nephew took in the grocery store parking lot.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily and her friend Dot at a cafe table by a window, Dot sliding a phone across to her",
+     "cast": [
+      "emily",
+      "dot"
+     ],
+     "place": "cafe"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "Josh and Kevin. Together. Talking like old friends.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A daylight grocery store parking lot seen from far away, Josh and Kevin standing by a car talking",
+     "cast": [
+      "josh",
+      "kevin"
+     ],
+     "sound": "parking lot, distant cars"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "If my own husband was in on something with my brother...",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Emily at the cafe table going pale",
+     "cast": [
+      "emily"
+     ],
+     "place": "cafe",
+     "move": "in"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "That night I asked him. The kids were asleep upstairs. {emily|Were you with Kevin the other night?}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Evening kitchen under a warm lamp, Emily standing with her arms folded, Josh at the table looking up",
+     "cast": [
+      "emily",
+      "josh"
+     ],
+     "place": "emily_kitchen",
+     "talk": "emily"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "He didn't answer right away. It was the longest second of my marriage.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Josh at the kitchen table, silent, looking at his hands",
+     "cast": [
+      "josh"
+     ],
+     "place": "emily_kitchen",
+     "move": "in"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "{josh|I went to beg him. I told him he could have the house. Just give you something, so you'd stop crying at night. He laughed at me.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up of Josh with wet eyes, jaw tight, speaking",
+     "cast": [
+      "josh"
+     ],
+     "place": "emily_kitchen",
+     "talk": "josh"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "Josh wasn't the problem. Josh was just a man who loved his wife and didn't know what to do.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily and Josh holding each other in the kitchen",
+     "cast": [
+      "emily",
+      "josh"
+     ],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "false",
+   "text": "Which brought me back to Kevin. And before I tell you how it ended, do me a favor. If you've ever had a Kevin in your family, hit like, and subscribe with the bell on. And tell me in the comments: did you see it coming?",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin alone in his living room admiring his new gold watch, smug",
+     "cast": [
+      "kevin"
+     ],
+     "place": "kevin_living"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Emily on her porch looking into the camera, a small knowing smile",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_house"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "proof",
+   "text": "Here's what Kevin forgot. Heart doctors keep records. Down to the minute.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A bright cardiology clinic reception, a printer pushing out a sheet of paper",
+     "cast": [],
+     "place": "clinic"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "proof",
+   "text": "My lawyer asked the Bayview Heart Center for Dad's records. And his doctor, Dr. Helen Marsh, said she would come and tell it herself.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dr. Helen Marsh in her white coat at the clinic, nodding firmly while on the phone",
+     "cast": [
+      "doctor"
+     ],
+     "place": "clinic"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "meeting",
+   "text": "We met in the lawyer's office. Kevin brought Dale.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Lawyer's conference table in daylight: Kevin and Dale on one side, Emily and the lawyer on the other, Dr. Marsh sitting at the end",
+     "cast": [
+      "kevin",
+      "dale",
+      "emily",
+      "lawyer",
+      "doctor"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "meeting",
+   "text": "{doctor|Wednesday, March 5th. Raymond Carver checked in at one fifty-two. At two-fifteen I put him on a treadmill for a stress test. He complained the whole time that my room was cold. He left at three twenty-four.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dr. Marsh speaking calmly, a printed record in her hand",
+     "cast": [
+      "doctor"
+     ],
+     "place": "lawyer_office",
+     "talk": "doctor"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "meeting",
+   "text": "At two-thirty, when Dad was supposedly signing his life away in Millbrook, he was forty minutes away, with wires on his chest, complaining about the cold.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Flashback: Ray on a treadmill in a bright clinic room with heart monitor wires on his chest, grumbling, Dr. Marsh beside him smiling",
+     "cast": [
+      "ray",
+      "doctor"
+     ],
+     "place": "clinic"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "meeting",
+   "text": "Kevin laughed. Said the clinic's computer must be wrong. And he tugged his collar.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin leaning back in his chair laughing it off, his right hand going to his shirt collar; Dale beside him sweating",
+     "cast": [
+      "kevin",
+      "dale"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "meeting",
+   "text": "{emily|Kevin, Dad lied to Mom about the hardware store for twenty years. He was a lot better at it than you.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily leaning forward across the table, calm, looking her brother in the eye",
+     "cast": [
+      "emily"
+     ],
+     "place": "lawyer_office",
+     "talk": "emily"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "meeting",
+   "text": "Dale broke first. A notary can lose his license for stamping a signature he didn't watch someone sign. He said Kevin brought the paper already signed. A favor between old teammates.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Dale taking off his glasses and rubbing his eyes, defeated",
+     "cast": [
+      "dale"
+     ],
+     "place": "lawyer_office"
+    },
+    {
+     "kind": "draw",
+     "prompt": "Kevin turning to stare at Dale in shock and anger",
+     "cast": [
+      "kevin"
+     ],
+     "place": "lawyer_office"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "justice",
+   "text": "The judge threw out the new will. The 2019 will stood. Half to me. Half to Kevin.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "A small-town courthouse on a sunny day",
+     "cast": [],
+     "place": "courthouse",
+     "move": "up"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "justice",
+   "text": "My lawyer said I could push for more. I said no. {emily|Dad wanted us to split it. So we split it.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily and Josh walking down the courthouse steps together in the sun, relieved",
+     "cast": [
+      "emily",
+      "josh"
+     ],
+     "place": "courthouse"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "justice",
+   "text": "Kevin kept his half. But he had to sit in that courtroom while a stranger read out loud what he'd done to his own sister. And the district attorney started asking Dale Pruitt a lot of questions.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin sitting alone on a courtroom bench, head down, everyone else blurred",
+     "cast": [
+      "kevin"
+     ]
+    },
+    {
+     "kind": "draw",
+     "prompt": "Dale sitting nervously across a desk from an official whose face is out of frame",
+     "cast": [
+      "dale"
+     ]
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "justice",
+   "text": "Outside, Kevin stopped next to me. {kevin|He'd have laughed at all this, you know.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "On the courthouse steps Kevin stops next to Emily, looking at the sky, not at her",
+     "cast": [
+      "kevin",
+      "emily"
+     ],
+     "place": "courthouse",
+     "talk": "kevin"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "justice",
+   "text": "{emily|No. He'd have been ashamed. Of both of us, for letting it get this far.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily turning to her brother, quiet and firm",
+     "cast": [
+      "emily"
+     ],
+     "place": "courthouse",
+     "talk": "emily"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "justice",
+   "text": "Then I put Dad's truck keys in his hand. {emily|You always wanted it. Take my half too. I've got his jacket.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up: Emily putting an old truck key on a worn leather keychain into Kevin's open palm",
+     "cast": [
+      "emily",
+      "kevin"
+     ],
+     "place": "courthouse"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "justice",
+   "text": "I left him standing there. I think he held those keys a long time.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Kevin alone on the courthouse steps holding the keys, the sun behind him, a long shadow",
+     "cast": [
+      "kevin"
+     ],
+     "place": "courthouse"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "jacket",
+   "text": "The day after the funeral, I'd taken only one thing from Dad's house. His old brown jacket. It hung by that door for thirty years.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Ray's quiet living room in afternoon light: an empty armchair, reading glasses on the windowsill",
+     "cast": [],
+     "place": "bay_street_living"
+    },
+    {
+     "kind": "draw",
+     "prompt": "An old brown corduroy jacket hanging on a hook by the front door, sunlight on it",
+     "cast": [],
+     "place": "bay_street_living"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "jacket",
+   "text": "A week after court, I finally put it on. There was something in the pocket.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily at home putting on the big brown corduroy jacket, finding a folded paper napkin in the pocket",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "jacket",
+   "text": "A napkin from the donut shop in Bayview. In Dad's handwriting.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Close-up: a bakery paper napkin with a short handwritten note in shaky pen, illegible",
+     "cast": [],
+     "place": "emily_kitchen"
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "jacket",
+   "text": "{ray|For Em. The one who drove. Don't tell the doctor.}",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Flashback: Ray in the car writing on a napkin with a pen, smiling to himself",
+     "cast": [
+      "ray"
+     ]
+    }
+   ],
+   "pause_after": 0.45
+  },
+  {
+   "part": "jacket",
+   "text": "Dad knew. Dad always knew.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily laughing and crying at the same time, holding the napkin to her chest",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_kitchen",
+     "move": "in"
+    }
+   ],
+   "pause_after": 0.9
+  },
+  {
+   "part": "jacket",
+   "text": "People ask me why I fought so hard for a house I didn't even want. It was never about the house. It was about who gets to tell the story of your father. If this story stayed with you, leave a like, subscribe, and turn on the bell. More family stories are coming.",
+   "shots": [
+    {
+     "kind": "draw",
+     "prompt": "Emily on her porch at golden hour wearing her father's jacket, looking into the camera",
+     "cast": [
+      "emily"
+     ],
+     "place": "emily_house"
+    },
+    {
+     "kind": "draw",
+     "prompt": "The silver sedan driving away on the coastal road at sunset",
+     "cast": [],
+     "place": "coastal_road"
+    }
+   ],
+   "pause_after": 0.45
+  }
+ ]
+}

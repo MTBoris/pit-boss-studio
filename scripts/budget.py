@@ -8,6 +8,10 @@ python scripts/budget.py status        -> this month's spend and what is left
 import datetime, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# LOOK=noir (default, drawn) or LOOK=photo (photoreal film): own style file and own character passports, same code.
+LOOK = os.environ.get("LOOK", "noir")
+STYLE_JSON = os.path.join(ROOT, "config", "style.json" if LOOK == "noir" else f"style_{LOOK}.json")
+CHARS = os.path.join(ROOT, "characters" if LOOK == "noir" else f"characters_{LOOK}")
 CFG = os.path.join(ROOT, "config", "budget.json")
 LEDGER = os.path.join(ROOT, "data", "spend.json")          # old single ledger (read only)
 LEDGER_DIR = os.path.join(ROOT, "data", "spend")            # one file per run: parallel runs never conflict in git

@@ -16,15 +16,19 @@ MOTION = {"in": "slow push-in", "out": "slow pull-back", "left": "slow pan left"
           "up": "slow tilt up", "down": "slow tilt down"}
 
 
+NOIR_LEAD = ("Animate this hand-drawn noir illustration as one continuous shot, keeping exactly the same drawing style, colors, "
+             "faces and outfits; it must stay a drawing, not live action.")
+
+
 def seconds_for(shot):
     return int(min(15, max(3, math.ceil(shot["end"] - shot["start"] + 0.3))))
 
 
 def prompt_for(spec, shot, style):
     fx = spec.get("fx", [])
-    sound = "rain" if "rain" in fx else "quiet room tone"
-    return (f"Animate this hand-drawn noir illustration as one continuous shot, keeping exactly the same drawing style, colors, "
-            f"faces and outfits; it must stay a drawing, not live action. What happens: {spec['prompt']}. "
+    sound = spec.get("sound") or ("rain" if "rain" in fx else "quiet room tone")
+    lead = json.load(open(budget.STYLE_JSON)).get("animate_lead", NOIR_LEAD)
+    return (f"{lead} What happens: {spec['prompt']}. "
             f"Natural, subtle, realistic movement of people and things (breathing, small gestures, blinking, steam, light flicker"
             f"{', rain falling and running down glass' if 'rain' in fx else ''}); {MOTION.get(shot.get('move'), 'slow push-in')}. "
             f"Nobody speaks: no dialogue, no narration, no music; only natural ambient sound ({sound}). No text on screen. Style: {style}")
@@ -38,7 +42,7 @@ def main():
     a = ap.parse_args()
     sb = json.load(open(os.path.join(a.ep, "storyboard.json"), encoding="utf-8"))
     plan = json.load(open(a.shots))
-    style = json.load(open(os.path.join(budget.ROOT, "config", "style.json")))["style"]
+    style = json.load(open(budget.STYLE_JSON))["style"]
     rate = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"]["720p_per_second"]
     cands = []
     for s in plan["shots"]:

@@ -17,12 +17,12 @@ def refs_for(spec, cast):
     refs, names = [], []
     for c in spec.get("cast", []):
         for angle in ("front", "three_quarter"):
-            p = os.path.join(ROOT, "characters", c, angle + ".png")
+            p = os.path.join(budget.CHARS, c, angle + ".png")
             if os.path.exists(p):
                 refs.append(p)
         names.append(c)
     if spec.get("place"):
-        p = os.path.join(ROOT, "characters", "places", spec["place"] + ".png")
+        p = os.path.join(budget.CHARS, "places", spec["place"] + ".png")
         if os.path.exists(p):
             refs.append(p)
     return refs[:13], names
@@ -49,7 +49,7 @@ def main():
     a = ap.parse_args()
     sb = json.load(open(os.path.join(a.ep, "storyboard.json"), encoding="utf-8"))
     plan = json.load(open(a.shots))
-    cast = json.load(open(os.path.join(ROOT, "characters", "cast.json"), encoding="utf-8"))
+    cast = json.load(open(os.path.join(budget.CHARS, "cast.json"), encoding="utf-8"))
     st = gemini_image.style()
     todo = []
     early = {x["src"] for x in plan["shots"] if x["kind"] == "draw" and x["start"] < a.until} if a.until else None
@@ -70,7 +70,7 @@ def main():
     budget.check(len(todo) * price, f"{len(todo)} frames")  # refuse before starting if the whole batch does not fit
     for src, spec in todo:
         refs, names = refs_for(spec, cast)
-        missing = [c for c in spec.get("cast", []) if not os.path.exists(os.path.join(ROOT, "characters", c, "front.png"))]
+        missing = [c for c in spec.get("cast", []) if not os.path.exists(os.path.join(budget.CHARS, c, "front.png"))]
         if missing:
             raise SystemExit(f"{src}: no passport for {missing}; make and approve passports first")
         gemini_image.generate(os.path.join(a.frames, src + ".png"), prompt_for(spec, cast, st, names), refs, tag=src)

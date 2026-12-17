@@ -16,7 +16,7 @@ API = "https://generativelanguage.googleapis.com/v1beta"
 
 
 def style():
-    return json.load(open(os.path.join(ROOT, "config", "style.json"), encoding="utf-8"))
+    return json.load(open(budget.STYLE_JSON, encoding="utf-8"))
 
 
 def _post(url, body, timeout=300):

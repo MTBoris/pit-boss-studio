@@ -4,12 +4,13 @@ on:
     inputs:
       which: {description: "Character ids (space-separated) or empty for all", default: ""}
       places: {description: "Also draw place references: yes/no", default: "no"}
+      look: {description: "noir (drawn, characters/) or photo (photoreal, characters_photo/)", default: "noir"}
 permissions: {contents: write}
 concurrency: {group: paid-gemini, cancel-in-progress: false}
 jobs:
   passports:
     runs-on: ubuntu-latest
-    env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+    env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", LOOK: "${{ inputs.look }}"}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,10 +28,12 @@ jobs:
           retention-days: 30
           path: |
             characters
+            characters_photo
             data/spend
       - name: Save (images + spend ledger), even after a budget stop
         if: always()
         run: |
-          bash scripts/git_save.sh "Passports: ${{ inputs.which || 'all' }}" characters data/spend
+          D=characters; [ "${{ inputs.look }}" = "photo" ] && D=characters_photo
+          bash scripts/git_save.sh "Passports ($D): ${{ inputs.which || 'all' }}" $D data/spend
       - run: python scripts/budget.py status
         if: always()

@@ -78,10 +78,12 @@ def main():
     ap.add_argument("--seconds", type=int, default=6); ap.add_argument("--resolution", default="720p")  # API default is 10s unless duration is sent (3s..15s)
     a = ap.parse_args()
     voices = json.load(open(os.path.join(budget.ROOT, "config", "voices.json")))["voices"]
-    cast = json.load(open(os.path.join(budget.ROOT, "characters", "cast.json")))["characters"]
+    cast = json.load(open(os.path.join(budget.CHARS, "cast.json")))["characters"]
     name = cast.get(a.who, {}).get("name", a.who)
-    style = json.load(open(os.path.join(budget.ROOT, "config", "style.json")))["style"]
-    prompt = (f"Animate this hand-drawn noir illustration as a {a.seconds}-second shot, keeping exactly the same drawing style, colors, face and outfit. "
+    style = json.load(open(budget.STYLE_JSON))["style"]
+    st = json.load(open(budget.STYLE_JSON))
+    medium = st.get("medium", "hand-drawn noir illustration")
+    prompt = (f"Animate this {medium} as a {a.seconds}-second shot, keeping exactly the same look, colors, face and outfit. "
               f"{a.action}. {name} looks slightly off camera and says, with clear natural lip sync: \"{a.line}\" "
               f"Voice: {voices.get(a.who, {}).get('style', '')}. Only this one line is spoken; no music, no narration, only quiet room tone. "
               f"Subtle natural movement, slow camera push-in. Style: {style} No text on screen.")

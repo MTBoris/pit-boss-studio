@@ -21,16 +21,16 @@ def voices():
     return json.load(open(os.path.join(budget.ROOT, "config", "voices.json"), encoding="utf-8"))
 
 
-def segments(text):
-    """'a {emily|b} c' -> [('walt','a'), ('emily','b'), ('walt','c')]"""
+def segments(text, narrator="walt"):
+    """'a {emily|b} c' -> [('walt','a'), ('emily','b'), ('walt','c')] (narrator: storyboard "narrator", default walt)"""
     out, pos = [], 0
     for m in SEG.finditer(text):
         if text[pos:m.start()].strip():
-            out.append(("walt", text[pos:m.start()].strip()))
+            out.append((narrator, text[pos:m.start()].strip()))
         out.append((m.group(1), m.group(2).strip()))
         pos = m.end()
     if text[pos:].strip():
-        out.append(("walt", text[pos:].strip()))
+        out.append((narrator, text[pos:].strip()))
     return out
 
 
@@ -181,7 +181,7 @@ def main(ep, out, max_s=0.0):
     chunks, beats, t = [silence(0.4)], [], 0.4
     for i, b in enumerate(sb["beats"]):
         raw = b""
-        segs = segments(b.get("text", ""))
+        segs = segments(b.get("text", ""), sb.get("narrator", "walt"))
         for k, (who, txt) in enumerate(segs):
             if k:
                 raw += silence(0.18 if who != segs[k - 1][0] else 0.1)

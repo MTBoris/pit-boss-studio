@@ -1,15 +1,71 @@
 {
-  "_note": "One fixed voice per character for every episode. Change only with Boris's approval. engine: gemini (Gemini TTS) or azure.",
-  "gemini_model": "gemini-3.8-flash-tts",
-  "voices": {
-    "walt":  {"engine": "gemini", "voice": "Algenib", "style": "a low, calm, unhurried man in his sixties with a dry sense of humor, telling a story across a diner counter late at night"},
-    "emily": {"engine": "gemini", "voice": "Achernar", "style": "a tired but steady woman in her early thirties, quiet and sincere"},
-    "kevin": {"engine": "gemini", "voice": "Sadachbia", "style": "a confident, slightly smug man of forty, too relaxed"},
-    "josh":  {"engine": "gemini", "voice": "Achird", "style": "an honest, emotional man in his thirties, voice getting louder when upset"},
-    "dale":  {"engine": "gemini", "voice": "Enceladus", "style": "a nervous, sweaty small-town clerk, talking a little too fast"},
-    "dot":   {"engine": "gemini", "voice": "Gacrux", "style": "a warm, wry diner waitress in her late fifties"},
-    "rico":  {"engine": "gemini", "voice": "Alnilam", "style": "a big, calm former casino security chief, few words"},
-    "ray":   {"engine": "gemini", "voice": "Zubenelgenubi", "style": "a cheerful old machinist, joking"},
-    "stranger": {"engine": "gemini", "voice": "Iapetus", "style": "a well-dressed man, worried, trying to sound composed"}
+ "_note": "One fixed voice per character for every episode. Change only with Boris's approval. engine: gemini (Gemini TTS) or azure.",
+ "gemini_model": "gemini-3.8-flash-tts",
+ "voices": {
+  "walt": {
+   "engine": "gemini",
+   "voice": "Algenib",
+   "style": "a low, calm, unhurried man in his sixties with a dry sense of humor, telling a story across a diner counter late at night"
+  },
+  "emily": {
+   "engine": "gemini",
+   "voice": "Achernar",
+   "style": "a tired but steady woman in her early thirties, quiet and sincere"
+  },
+  "kevin": {
+   "engine": "gemini",
+   "voice": "Sadachbia",
+   "style": "a confident, slightly smug man of forty, too relaxed"
+  },
+  "josh": {
+   "engine": "gemini",
+   "voice": "Achird",
+   "style": "an honest, emotional man in his thirties, voice getting louder when upset"
+  },
+  "dale": {
+   "engine": "gemini",
+   "voice": "Enceladus",
+   "style": "a nervous, sweaty small-town clerk, talking a little too fast"
+  },
+  "dot": {
+   "engine": "gemini",
+   "voice": "Gacrux",
+   "style": "a warm, wry diner waitress in her late fifties"
+  },
+  "rico": {
+   "engine": "gemini",
+   "voice": "Alnilam",
+   "style": "a big, calm former casino security chief, few words"
+  },
+  "ray": {
+   "engine": "gemini",
+   "voice": "Zubenelgenubi",
+   "style": "a cheerful old machinist, joking"
+  },
+  "stranger": {
+   "engine": "gemini",
+   "voice": "Iapetus",
+   "style": "a well-dressed man, worried, trying to sound composed"
+  },
+  "emily_n": {
+   "engine": "gemini",
+   "voice": "Achernar",
+   "style": "a warm, steady woman in her late thirties telling her own family's story to a friend, sincere, with quiet emotion, never theatrical"
+  },
+  "lawyer": {
+   "engine": "gemini",
+   "voice": "Charon",
+   "style": "a calm, kind small-town lawyer in his fifties"
+  },
+  "doctor": {
+   "engine": "gemini",
+   "voice": "Kore",
+   "style": "a calm, precise woman doctor in her fifties, speaking plainly and firmly"
+  },
+  "woman": {
+   "engine": "gemini",
+   "voice": "Sulafat",
+   "style": "a soft-spoken woman in her fifties, hurt but dignified"
   }
+ }
 }

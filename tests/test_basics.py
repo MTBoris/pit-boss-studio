@@ -23,15 +23,20 @@ def test_plan_cuts_every_6s_at_most():
 
 
 def test_storyboard_cast_exists():
-    cast = json.load(open(os.path.join(ROOT, "characters", "cast.json")))
     for ep in sorted(os.listdir(os.path.join(ROOT, "episodes"))):
         sb = json.load(open(os.path.join(ROOT, "episodes", ep, "storyboard.json")))
+        chars = "characters" if sb.get("look", "noir") == "noir" else "characters_" + sb["look"]
+        cast = json.load(open(os.path.join(ROOT, chars, "cast.json")))
+        voices = json.load(open(os.path.join(ROOT, "config", "voices.json")))["voices"]
+        assert sb.get("narrator", "walt") in voices
         for b in sb["beats"]:
             for s in b["shots"]:
                 for c in s.get("cast", []):
                     assert c in cast["characters"], c
                 if s.get("place"):
                     assert s["place"] in cast["places"], s["place"]
+                if s.get("talk"):
+                    assert s["talk"] in voices, s["talk"]
 
 
 def test_upload_guards():

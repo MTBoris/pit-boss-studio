@@ -12,14 +12,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gemini_image  # noqa: E402
 
 ROOT = gemini_image.ROOT
-CAST = os.path.join(ROOT, "characters", "cast.json")
+CAST = os.path.join(gemini_image.budget.CHARS, "cast.json")
 
 
 def prompt(st, ch, angle):
-    return (f"{st['style']}\n\nCHARACTER MODEL SHEET IMAGE for an animated series. {angle['text']}. "
+    return (f"{st['style']}\n\n{st.get('sheet_kind', 'CHARACTER MODEL SHEET IMAGE for an animated series')}. {angle['text']}. "
             f"Character: {ch['name']}, {ch['role']}. Appearance: {ch['look']}. "
             f"Keep exactly the same face, hair, age and outfit as in the reference image(s), if any. "
-            f"One person only, centered, plain dark background with a soft night-blue gradient.\n{st['negative']}")
+            f"One person only, centered, {st.get('sheet_bg', 'plain dark background with a soft night-blue gradient')}.\n{st['negative']}")
 
 
 def sheet(cid, paths, out):
@@ -46,7 +46,7 @@ def places(ids):
     for pid, desc in cast["places"].items():
         if ids and pid not in ids:
             continue
-        out = os.path.join(ROOT, "characters", "places", pid + ".png")
+        out = os.path.join(gemini_image.budget.CHARS, "places", pid + ".png")
         if not os.path.exists(out):
             gemini_image.generate(out, place_prompt(st, desc), [], tag=f"place {pid}")
 
@@ -57,7 +57,7 @@ def main(ids):
     ids = ids or list(cast["characters"])
     for cid in ids:
         ch = cast["characters"][cid]
-        d = os.path.join(ROOT, "characters", cid)
+        d = os.path.join(gemini_image.budget.CHARS, cid)
         os.makedirs(d, exist_ok=True)
         front = os.path.join(d, "front.png")
         made = []
@@ -68,7 +68,7 @@ def main(ids):
                 gemini_image.generate(out, prompt(st, ch, angle), refs, aspect="3:4" if angle["id"] == "full" else "1:1",
                                       tag=f"passport {cid}/{angle['id']}")
             made.append(out)
-        sheet(cid, made, os.path.join(ROOT, "characters", f"sheet_{cid}.jpg"))
+        sheet(cid, made, os.path.join(gemini_image.budget.CHARS, f"sheet_{cid}.jpg"))
         print("sheet", cid, flush=True)
 
 
