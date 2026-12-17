@@ -1,0 +1,25 @@
+name: Live-action test, 3 clips (paid, ~$1.41)
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+concurrency: {group: paid-gemini, cancel-in-progress: false}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", LOOK: photo}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install --quiet pillow
+      - run: python scripts/live_test.py tests_media/live
+      - name: Contact frames (1 per second) for review
+        if: always()
+        run: |
+          for f in tests_media/live/*.mp4; do ffmpeg -v error -y -i "$f" -vf "fps=1,scale=480:-1,tile=6x1" -frames:v 1 "${f%.mp4}-strip.jpg"; done || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: live-test, if-no-files-found: ignore, retention-days: 30, path: "tests_media/live\ndata/spend"}
+      - if: always()
+        run: bash scripts/git_save.sh "Live-action test" tests_media/live data/spend
+      - run: python scripts/budget.py status
+        if: always()
