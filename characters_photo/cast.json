@@ -33,8 +33,8 @@
    "look": "white American man, 44, 185 cm, broad shoulders, athletic but not a fitness model; broad rectangular face, strong heavy jaw, deep-set pale gray-green eyes and pronounced cheekbones clearly inherited from his father in the reference, same eyebrow arch as his sister; short dark brown hair with noticeable gray at the temples; a small scar beneath his lower lip; fair skin with a slightly reddish tone; expensive restrained charcoal suit, white shirt, understated tie, a gold mechanical watch without logo; controlled, guarded, formal smile"
   },
   "josh": {
-   "name": "Josh",
-   "role": "Emily's husband, 42, calm and practical, not impressed by wealth",
+   "name": "Josh Hale",
+   "role": "Emily's husband (kept his surname Hale), 42, calm and practical, not impressed by wealth",
    "look": "white American man, 42, about 180 cm, average build, not a model; slightly long rounded face, warm brown eyes; medium-brown hair slightly thinning at the front; short slightly uneven beard; a crease on his right cheek when he smiles; fair skin with a light pink tone; navy sweater over an open-collar shirt, classic trousers; calm attentive expression"
   },
   "margaret": {
@@ -49,8 +49,8 @@
   },
   "dale": {
    "name": "Dale Pruitt",
-   "role": "notary who certified the will, 55",
-   "look": "white American man, 55, about 175 cm, slightly overweight; round face, soft features; hazel eyes; thinning sandy-gray hair; small rectangular reading glasses; conservative dark suit, light shirt, plain tie; cautious, nervous, adjusting his glasses"
+   "role": "notary who certified the will, 44, Kevin's school friend and prep-school football teammate",
+   "look": "white American man, 44, about 175 cm, slightly overweight; round face, soft features; hazel eyes; thinning sandy hair; small rectangular reading glasses; conservative dark suit, light shirt, plain tie; cautious, nervous, adjusting his glasses"
   },
   "lawyer": {
    "name": "Mr. Whitmore",
@@ -58,7 +58,7 @@
    "look": "white American man, 64, about 183 cm, lean; long narrow face, sharp nose, light blue eyes; silver thinning hair with a receding hairline; thin metal-rimmed glasses; impeccable dark navy suit, white shirt, restrained silk tie, a leather briefcase; methodical, professionally reserved expression"
   },
   "doctor": {
-   "name": "Dr. Marsh",
+   "name": "Dr. Alan Marsh",
    "role": "Richard's personal physician, 59, male",
    "look": "white American man, 59, about 177 cm, average build, slightly stooped; broad kind face with pronounced wrinkles, visible bags under the eyes and lines between the brows; attentive dark brown eyes; short graying hair; short gray beard; white or light-blue doctor's coat over a calm shirt, dark trousers, no name tag text; calm, compassionate, careful expression"
   }
