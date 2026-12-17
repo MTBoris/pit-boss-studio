@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       takes: {description: "Number of takes", default: "2"}
+      first: {description: "First prompt number (1 or 2)", default: "1"}
 permissions: {contents: write}
 concurrency: {group: paid-gemini, cancel-in-progress: false}
 jobs:
@@ -14,10 +15,19 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: python scripts/logo_anim.py tests_media/logo ${{ inputs.takes }}
+      - run: python scripts/logo_anim.py tests_media/logo ${{ inputs.takes }} ${{ inputs.first }}
       - name: Strips (1 frame per second) for review
         if: always()
         run: for f in tests_media/logo/intro-take*.mp4; do ffmpeg -v error -y -i "$f" -vf "fps=1,scale=480:-1,tile=6x1" -frames:v 1 "${f%.mp4}-strip.jpg"; done || true
+      - name: Keep the paid clips (mp4 is not in git) as artifact and in release storage
+        if: always()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release view store-intro >/dev/null 2>&1 || gh release create store-intro --title "Studio intro clips" --notes "Paid logo animation takes." --prerelease
+          for f in tests_media/logo/*.mp4; do [ -f "$f" ] && gh release upload store-intro "$f" --clobber; done || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: logo-intro, if-no-files-found: ignore, retention-days: 30, path: tests_media/logo}
       - if: always()
         run: bash scripts/git_save.sh "Logo intro takes" tests_media/logo data/spend
       - run: python scripts/budget.py status

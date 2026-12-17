@@ -20,12 +20,12 @@ PROMPTS = [
 ]
 
 
-def main(out, takes=2):
+def main(out, takes=2, first=1):
     rate = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"]["720p_per_second"]
     budget.check(rate * 6 * takes, f"{takes} logo takes")
     os.makedirs(out, exist_ok=True)
     logo = os.path.join(budget.ROOT, "assets", "studio_logo.png")
-    for i in range(takes):
+    for i in range(first - 1, first - 1 + takes):
         raw = os.path.join(out, f"raw-take{i + 1}.mp4")
         fin = os.path.join(out, f"intro-take{i + 1}.mp4")
         if not os.path.exists(raw):
@@ -35,4 +35,4 @@ def main(out, takes=2):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 2)
+    main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 2, int(sys.argv[3]) if len(sys.argv) > 3 else 1)
