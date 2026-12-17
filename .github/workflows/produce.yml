@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Look of this episode (storyboard "look": noir or photo)
+      - name: Look of this episode (noir or photo, from storyboard)
         run: |
           echo "LOOK=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('look','noir'))" $EP/storyboard.json)" >> $GITHUB_ENV
       - name: Tools
