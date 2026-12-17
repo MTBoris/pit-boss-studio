@@ -1,13 +1,13 @@
 {
-  "_note": "LOOK=photo: photoreal family-drama film (Boris 2026-12-17). Daylight and warm interiors, no constant rain, no casino. Every frame must show exactly what the sentence says.",
-  "image_model": "gemini-nano-banana-2.1",
-  "image_size": "2K",
-  "aspect_ratio": "16:9",
-  "medium": "photorealistic film still",
-  "style": "Photorealistic cinematic film still from a modern American family drama movie: shot on a full-frame cinema camera, 35-50 mm lens, natural soft daylight or warm interior lamps, true-to-life skin texture and colors, shallow depth of field, gentle film grain, bright and inviting, not gloomy. Fictional present-day small coastal towns in the USA.",
-  "negative": "No text, no letters, no captions, no logos, no brand names, no watermarks, no real people, no celebrities, no casino, no rain unless the scene asks for it, no blood, no weapons, no violence, no gore. Natural human hands with five fingers.",
-  "sheet_kind": "CASTING REFERENCE PHOTO for a film",
-  "sheet_bg": "plain light-grey studio background, soft natural window light",
-  "animate_lead": "Animate this photorealistic film still as one continuous live-action film shot, keeping exactly the same people, faces, outfits, place, lighting and colors.",
-  "voice": null
+ "_note": "LOOK=photo: photoreal family-drama film about a very rich old-money family (Boris 2026-12-17). Fictional town of Harbor Point on the Connecticut shore of Long Island Sound; story runs September to November. Every frame must look like real life and show exactly what the sentence says.",
+ "image_model": "gemini-nano-banana-2.1",
+ "image_size": "2K",
+ "aspect_ratio": "16:9",
+ "medium": "photorealistic film still",
+ "style": "Photorealistic cinematic film still from a high-budget modern American drama about a very wealthy old-money family: shot on a full-frame cinema camera, 35-50 mm lens, natural soft daylight or warm interior lamps, true-to-life skin texture, expensive tailored clothes, luxurious real-looking interiors and estates, shallow depth of field, gentle film grain, bright and elegant, not gloomy. Fictional town of Harbor Point on the Connecticut shore of Long Island Sound, early autumn.",
+ "negative": "No text, no letters, no captions, no logos, no brand names, no watermarks, no real people, no celebrities, no casino, no rain unless the scene asks for it, no blood, no weapons, no violence, no gore. Natural human hands with five fingers.",
+ "sheet_kind": "CASTING REFERENCE PHOTO for a film",
+ "sheet_bg": "plain light-grey studio background, soft natural window light",
+ "animate_lead": "Animate this photorealistic film still as one continuous live-action film shot, keeping exactly the same people, faces, outfits, place, lighting and colors.",
+ "voice": null
 }

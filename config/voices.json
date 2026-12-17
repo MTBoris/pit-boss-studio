@@ -66,6 +66,21 @@
    "engine": "gemini",
    "voice": "Sulafat",
    "style": "a soft-spoken woman in her fifties, hurt but dignified"
+  },
+  "richard": {
+   "engine": "gemini",
+   "voice": "Zubenelgenubi",
+   "style": "a warm, witty, self-made billionaire in his seventies who never lost his working-class humor"
+  },
+  "margaret": {
+   "engine": "gemini",
+   "voice": "Gacrux",
+   "style": "a calm, warm head housekeeper in her sixties, discreet and wise"
+  },
+  "henry": {
+   "engine": "gemini",
+   "voice": "Iapetus",
+   "style": "a dignified elderly butler, quiet and precise"
   }
  }
 }

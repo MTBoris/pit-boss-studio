@@ -1,40 +1,80 @@
 {
-  "_note": "Photoreal passports for the photo version (LOOK=photo). Every shot with a character uses these images as references. Change a look only with Boris's approval.",
-  "angles": [
-    {"id": "front", "text": "head-and-shoulders portrait photo, facing the camera, calm natural expression"},
-    {"id": "three_quarter", "text": "three-quarter view facing left, chest-up, warm window light"},
-    {"id": "full", "text": "full-body photo standing, whole outfit visible"}
-  ],
-  "characters": {
-    "emily": {"name": "Emily Carver", "role": "narrator, Ray's daughter, 38",
-      "look": "white American woman, 38, slim, shoulder-length wavy auburn hair, light freckles, kind hazel eyes, natural light makeup; navy cardigan over a cream blouse, dark jeans, small silver stud earrings"},
-    "kevin": {"name": "Kevin Carver", "role": "Emily's older brother, forged the will, 42",
-      "look": "white American man, 42, broad-shouldered former high-school football player gone a little soft, square jaw, clean-shaven, dark brown hair combed back, confident half-smile; new navy suit jacket over a light-blue button-down shirt, no tie, a shiny new gold wristwatch on his left wrist"},
-    "josh": {"name": "Josh", "role": "Emily's husband, honest, 40",
-      "look": "Hispanic American man, 40, stocky, warm brown eyes, short dark curly hair, short full dark beard, earnest open face; red-and-black flannel shirt over a grey t-shirt"},
-    "ray": {"name": "Ray Carver", "role": "Emily and Kevin's father, retired machinist, 74 (flashbacks)",
-      "look": "white American man, 74, wiry, big friendly grin with deep laugh lines, thick white eyebrows, short white hair, faded navy flat cap, large rough hands; brown corduroy jacket over a plaid shirt"},
-    "dale": {"name": "Dale Pruitt", "role": "small-town notary, Kevin's old teammate, 44",
-      "look": "white American man, 44, heavyset, round face, thinning sandy hair, wire-rimmed glasses, nervous eyes; short-sleeve white dress shirt with a loosened brown tie, a pen in the breast pocket"},
-    "dot": {"name": "Dot", "role": "Emily's friend and neighbor, 63",
-      "look": "Black American woman, 63, warm wry smile, short grey natural hair, round tortoiseshell glasses; mustard-yellow cardigan over a white top, small gold hoop earrings"},
-    "lawyer": {"name": "Tom Reyes", "role": "the family lawyer, 55",
-      "look": "Hispanic American man, 55, calm and kind, salt-and-pepper short hair, neat grey mustache, reading glasses on a cord; grey suit, white shirt, dark-green tie"},
-    "doctor": {"name": "Dr. Helen Marsh", "role": "Ray's cardiologist at the Bayview Heart Center, 52",
-      "look": "white American woman, 52, short silver-blonde bob, steady blue eyes, small pearl earrings; white doctor's coat over a light-blue blouse, a stethoscope around her neck, no name tag text"}
+ "_note": "Photoreal passports v2 (rich old-money family, Boris 2026-12-17). Every shot with a character uses these images as references. All characters white American (Boris). Change a look only with Boris's approval.",
+ "angles": [
+  {
+   "id": "front",
+   "text": "head-and-shoulders portrait photo, facing the camera, calm natural expression"
   },
-  "places": {
-    "bay_street_house": "Ray's modest white two-story family house on a quiet tree-lined street on a sunny afternoon: small front porch, a tidy lawn, an old faded blue pickup truck in the driveway.",
-    "bay_street_living": "Inside Ray's house: a quiet modest living room in soft afternoon light, a worn brown armchair, a pair of reading glasses on the windowsill, family photos on the wall, a coat hook by the front door.",
-    "emily_kitchen": "Emily's bright family kitchen: white cabinets, a wooden table with four chairs, a window over the sink with morning sunlight, kids' drawings on the fridge, a coffee maker.",
-    "emily_house": "Emily's small blue suburban house with a front porch and a porch swing, flower pots, a sunny autumn day with orange leaves.",
-    "kevin_living": "Kevin's living room: new expensive grey sofa, a huge TV, glass coffee table, modern and showy, bright afternoon light through large windows.",
-    "lawyer_office": "A small-town lawyer's office in daylight: dark wood desk and a conference table, bookshelves with law books, a large bright window, framed diplomas without readable text.",
-    "notary_office": "A small, slightly shabby notary office in a strip mall: metal desk, a stamp and ink pad, a thick logbook, filing cabinets, wood-panel wall, fluorescent light mixed with daylight from the front window.",
-    "clinic": "A bright modern cardiology clinic: reception counter, waiting room with light-wood chairs, plants, big windows, calm and clean.",
-    "bakery": "A small cozy local bakery: glass counter with trays of donuts including lemon-glazed ones, warm light, chalkboard menu without readable text.",
-    "coastal_road": "A two-lane coastal road on a sunny morning, the ocean on one side, low green hills on the other, light clouds.",
-    "courthouse": "Wide stone steps and white columns of a small-town county courthouse on a sunny day, blue sky with a few clouds.",
-    "cafe": "A bright neighborhood cafe: small round tables by a big window, plants, mugs of coffee, soft morning light."
+  {
+   "id": "three_quarter",
+   "text": "three-quarter view facing left, chest-up, warm window light"
+  },
+  {
+   "id": "full",
+   "text": "full-body photo standing, whole outfit visible"
   }
+ ],
+ "characters": {
+  "emily": {
+   "name": "Emily Carver",
+   "role": "narrator, Richard's daughter, 38, gave up a New York career to care for her father",
+   "look": "white American woman, 38, slim and elegant, shoulder-length wavy auburn hair, light freckles, kind hazel eyes, natural makeup; camel cashmere coat over a cream silk blouse, dark tailored trousers, small diamond stud earrings, a thin gold watch; quiet old-money style, no logos"
+  },
+  "kevin": {
+   "name": "Kevin Carver",
+   "role": "Emily's older brother, 42, chief operating officer of the family company, forged the will",
+   "look": "white American man, 42, broad-shouldered former prep-school football player, square jaw, clean-shaven, dark brown hair combed back, confident half-smile; perfectly tailored charcoal three-piece suit, crisp light-blue shirt, no tie, a heavy new gold luxury wristwatch on his left wrist, no visible brand"
+  },
+  "josh": {
+   "name": "Josh Hale",
+   "role": "Emily's husband, 40, architect, honest",
+   "look": "white American man, 40, tall and fit, warm brown eyes, short dark-blond hair, neat short beard, kind open face; navy quarter-zip cashmere sweater over a white oxford shirt, grey chinos"
+  },
+  "richard": {
+   "name": "Richard Carver",
+   "role": "the father, 74, founder of Carver Marine, a builder of luxury superyachts; fortune about $1.4 billion",
+   "look": "white American man, 74, tall and lean, silver hair neatly combed, thick white eyebrows, big warm grin with deep laugh lines, sharp blue eyes; navy cashmere overcoat or a navy blazer with a pale-blue shirt and a silk pocket square, a vintage steel watch"
+  },
+  "margaret": {
+   "name": "Margaret",
+   "role": "head housekeeper of the Carver estate for 25 years, 63, Emily's confidante",
+   "look": "white American woman, 63, silver hair in a neat low bun, warm wise eyes, light lines on her face, pearl stud earrings; dark-grey tailored housekeeper's dress with white collar and cuffs"
+  },
+  "henry": {
+   "name": "Henry",
+   "role": "the Carvers' butler, 66",
+   "look": "white British-born man, 66, upright posture, thinning grey hair combed back, clean-shaven, calm face; black butler's tailcoat suit, grey waistcoat, white shirt, black tie, white gloves"
+  },
+  "dale": {
+   "name": "Dale Pruitt",
+   "role": "private notary and estate attorney, Kevin's prep-school football teammate, 43",
+   "look": "white American man, 43, heavyset, round face, thinning sandy hair, frameless glasses, nervous eyes; expensive light-grey suit that fits a little tight, white shirt, burgundy tie"
+  },
+  "lawyer": {
+   "name": "Charles Whitmore",
+   "role": "senior partner of the family's Manhattan law firm, 62",
+   "look": "white American man, 62, distinguished, silver hair, neat grey beard, tortoiseshell reading glasses; dark navy pinstripe suit, white shirt, dark-green silk tie, gold cufflinks"
+  },
+  "doctor": {
+   "name": "Dr. Helen Marsh",
+   "role": "Richard's private cardiologist at the Bayview Heart Institute, 52",
+   "look": "white American woman, 52, short silver-blonde bob, steady blue eyes, small pearl earrings; crisp white doctor's coat over a light-blue silk blouse, a stethoscope around her neck, no name tag text"
+  }
+ },
+ "places": {
+  "estate_ext": "The Carver estate in Harbor Point, Connecticut: a grand white Georgian mansion with black shutters and columns, a long gravel drive, manicured lawns running down to Long Island Sound, old oak trees in early autumn colors, a sunny afternoon.",
+  "grand_hall": "The entrance hall of the Carver mansion: black-and-white marble floor, a sweeping double staircase, a crystal chandelier, fresh white flowers on a round center table, tall windows with daylight.",
+  "drawing_room": "The formal drawing room of the Carver mansion: high ceilings with moldings, antique furniture, silk sofas, oil paintings of the sea and sailing ships, a marble fireplace, tall windows overlooking the lawn and the water.",
+  "study": "Richard Carver's study: dark walnut paneling, floor-to-ceiling bookshelves, a large partners desk, leather armchairs, framed photographs and scale models of superyachts, a window to the sea, a coat stand with a navy cashmere overcoat.",
+  "dining_room": "The formal dining room of the Carver mansion: a long mahogany table set with fine china, silver and crystal, candles, a chandelier, tall windows; staff in uniform standing by the sideboard.",
+  "pool_terrace": "The heated outdoor pool and stone terrace of the Carver estate on a warm late-summer evening, white loungers, a pool house, the lawn sloping to the sound and a private dock.",
+  "penthouse": "Kevin's Manhattan penthouse: floor-to-ceiling windows with a skyline view, minimalist luxury furniture, a white marble kitchen island, modern art on the walls, bright afternoon light.",
+  "law_firm": "A glass-walled conference room on a high floor of a Manhattan law firm: a long walnut table, leather chairs, a city skyline behind the glass, daylight.",
+  "notary_office": "A small private notary and estate-law office in an upscale Harbor Point building: polished wood desk, leather chairs, an embossing seal, a thick leather logbook, framed prep-school football team photo on the wall, daylight.",
+  "clinic": "The Bayview Heart Institute, a private cardiology clinic: elegant reception with light stone and wood, a calm waiting lounge with designer armchairs, orchids, big windows to a garden.",
+  "bakery": "A small charming old village bakery in Harbor Point: glass counter with trays of donuts including lemon-glazed ones, warm light, wooden shelves, a chalkboard without readable text.",
+  "shipyard": "The Carver Marine shipyard: a vast bright construction hall with a sleek white superyacht under construction, workers on scaffolding, the water beyond the open doors.",
+  "coastal_road": "A winding coastal road in Connecticut in early autumn, the sound sparkling on one side, stone walls and colorful trees on the other, a sunny morning.",
+  "courthouse": "Wide stone steps and white columns of a classic New England county courthouse on a crisp sunny November day, a few bare trees."
+ }
 }

@@ -14,7 +14,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -29,7 +29,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_kitchen",
+     "place": "drawing_room",
      "move": "in"
     }
    ],
@@ -44,7 +44,7 @@
      "prompt": "Flashback on a sunny day: Emily driving an old silver sedan on a coastal road, her father Ray in the passenger seat laughing, seen through the windshield",
      "cast": [
       "emily",
-      "ray"
+      "richard"
      ],
      "place": "coastal_road",
      "sound": "car interior, soft road noise"
@@ -61,7 +61,7 @@
      "studio": "RAINKEEP FILMS",
      "series": "A FAMILY DRAMA",
      "text": "THE WILL",
-     "bg": "bay_street_house"
+     "bg": "estate_ext"
     }
    ],
    "pause_after": 0,
@@ -77,7 +77,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_house"
+     "place": "estate_ext"
     },
     {
      "kind": "draw",
@@ -98,7 +98,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_house",
+     "place": "estate_ext",
      "sound": "birds, light breeze"
     }
    ],
@@ -112,16 +112,16 @@
      "kind": "draw",
      "prompt": "Flashback: Ray at about 55 years old in a small machine shop, wiping his hands on a rag and grinning at a coworker out of frame, warm light",
      "cast": [
-      "ray"
+      "richard"
      ]
     },
     {
      "kind": "draw",
      "prompt": "Ray at 74 laughing at his own joke at a family kitchen table, slapping his knee",
      "cast": [
-      "ray"
+      "richard"
      ],
-     "place": "bay_street_living"
+     "place": "study"
     }
    ],
    "pause_after": 0.45
@@ -134,9 +134,9 @@
      "kind": "draw",
      "prompt": "Ray kneeling next to an old lawnmower on a sunny front lawn with a wrench, waving away a neighbor's money with a smile, the neighbor seen only from behind",
      "cast": [
-      "ray"
+      "richard"
      ],
-     "place": "bay_street_house",
+     "place": "estate_ext",
      "sound": "suburban street, birds"
     }
    ],
@@ -167,7 +167,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "lawyer_office"
+     "place": "law_firm"
     },
     {
      "kind": "draw",
@@ -175,7 +175,7 @@
      "cast": [
       "lawyer"
      ],
-     "place": "lawyer_office"
+     "place": "law_firm"
     }
    ],
    "pause_after": 0.45
@@ -188,7 +188,7 @@
      "kind": "draw",
      "prompt": "Close-up: the last page of a will on a wooden desk, a signature and a round embossed notary stamp, all text unreadable",
      "cast": [],
-     "place": "lawyer_office"
+     "place": "law_firm"
     }
    ],
    "pause_after": 0.45
@@ -201,14 +201,14 @@
      "kind": "draw",
      "prompt": "Ray's modest white house on Bay Street on a sunny afternoon",
      "cast": [],
-     "place": "bay_street_house",
+     "place": "estate_ext",
      "move": "in"
     },
     {
      "kind": "draw",
      "prompt": "An old faded blue pickup truck parked in the driveway, sunlight on the hood",
      "cast": [],
-     "place": "bay_street_house"
+     "place": "estate_ext"
     }
    ],
    "pause_after": 0.45
@@ -225,7 +225,7 @@
       "kevin",
       "lawyer"
      ],
-     "place": "lawyer_office"
+     "place": "law_firm"
     }
    ],
    "pause_after": 0.45
@@ -240,7 +240,7 @@
      "cast": [
       "emily"
      ],
-     "place": "lawyer_office",
+     "place": "law_firm",
      "talk": "emily"
     }
    ],
@@ -256,7 +256,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "lawyer_office",
+     "place": "law_firm",
      "talk": "kevin"
     }
    ],
@@ -270,7 +270,7 @@
      "kind": "draw",
      "prompt": "Two documents side by side on a desk, an older one slightly yellowed, a hand drawing a pencil line down the middle of a blank sheet",
      "cast": [],
-     "place": "lawyer_office"
+     "place": "law_firm"
     }
    ],
    "pause_after": 0.45
@@ -284,9 +284,9 @@
      "prompt": "Flashback, sunny morning: Emily helping Ray into the passenger seat of her car in front of the Bay Street house",
      "cast": [
       "emily",
-      "ray"
+      "richard"
      ],
-     "place": "bay_street_house"
+     "place": "estate_ext"
     },
     {
      "kind": "draw",
@@ -306,7 +306,7 @@
      "kind": "draw",
      "prompt": "Flashback: Ray in a cozy bakery pointing at a tray of lemon-glazed donuts, Emily beside him rolling her eyes and smiling",
      "cast": [
-      "ray",
+      "richard",
       "emily"
      ],
      "place": "bakery"
@@ -316,15 +316,15 @@
   },
   {
    "part": "wednesdays",
-   "text": "{ray|Don't tell the doctor.}",
+   "text": "{richard|Don't tell the doctor.}",
    "shots": [
     {
      "kind": "draw",
      "prompt": "Ray in the passenger seat holding a paper bag, winking at the camera, sunlight",
      "cast": [
-      "ray"
+      "richard"
      ],
-     "talk": "ray"
+     "talk": "richard"
     }
    ],
    "pause_after": 0.45
@@ -338,9 +338,9 @@
      "prompt": "Flashback: a warm Thanksgiving table at Ray's house, Kevin arriving late at the door with car keys in his hand, Ray at the head of the table",
      "cast": [
       "kevin",
-      "ray"
+      "richard"
      ],
-     "place": "bay_street_living"
+     "place": "study"
     },
     {
      "kind": "draw",
@@ -348,7 +348,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "bay_street_living"
+     "place": "study"
     }
    ],
    "pause_after": 0.45
@@ -363,7 +363,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -378,7 +378,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -391,7 +391,7 @@
      "kind": "draw",
      "prompt": "Close-up: a finger stopping on one circled Wednesday in a paper calendar, handwriting illegible",
      "cast": [],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -406,7 +406,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -419,7 +419,7 @@
      "kind": "draw",
      "prompt": "Ray in a bright clinic waiting room making a silly face over a magazine, as if photographed on a phone",
      "cast": [
-      "ray"
+      "richard"
      ],
      "place": "clinic"
     }
@@ -434,7 +434,7 @@
      "kind": "draw",
      "prompt": "Ray in a car passenger seat holding a lemon donut, powdered sugar on his chin, laughing, as if photographed on a phone",
      "cast": [
-      "ray"
+      "richard"
      ]
     }
    ],
@@ -450,7 +450,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_kitchen",
+     "place": "drawing_room",
      "move": "in"
     }
    ],
@@ -570,7 +570,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "kevin_living"
+     "place": "penthouse"
     },
     {
      "kind": "draw",
@@ -578,7 +578,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "kevin_living"
+     "place": "penthouse"
     }
    ],
    "pause_after": 0.45
@@ -594,7 +594,7 @@
       "kevin",
       "emily"
      ],
-     "place": "kevin_living"
+     "place": "penthouse"
     }
    ],
    "pause_after": 0.45
@@ -610,7 +610,7 @@
       "emily",
       "kevin"
      ],
-     "place": "kevin_living",
+     "place": "penthouse",
      "talk": "emily"
     }
    ],
@@ -626,7 +626,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "kevin_living",
+     "place": "penthouse",
      "talk": "kevin"
     }
    ],
@@ -642,7 +642,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "kevin_living"
+     "place": "penthouse"
     }
    ],
    "pause_after": 0.45
@@ -655,9 +655,9 @@
      "kind": "draw",
      "prompt": "Flashback: Ray in a hallway on an old phone, tugging his shirt collar with his right hand, sheepish smile",
      "cast": [
-      "ray"
+      "richard"
      ],
-     "place": "bay_street_living"
+     "place": "study"
     }
    ],
    "pause_after": 0.45
@@ -672,7 +672,7 @@
      "cast": [
       "emily"
      ],
-     "place": "kevin_living",
+     "place": "penthouse",
      "move": "in"
     }
    ],
@@ -689,7 +689,7 @@
       "emily",
       "josh"
      ],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -703,9 +703,9 @@
      "prompt": "Emily and her friend Dot at a cafe table by a window, Dot sliding a phone across to her",
      "cast": [
       "emily",
-      "dot"
+      "margaret"
      ],
-     "place": "cafe"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -736,7 +736,7 @@
      "cast": [
       "emily"
      ],
-     "place": "cafe",
+     "place": "drawing_room",
      "move": "in"
     }
    ],
@@ -753,7 +753,7 @@
       "emily",
       "josh"
      ],
-     "place": "emily_kitchen",
+     "place": "drawing_room",
      "talk": "emily"
     }
    ],
@@ -769,7 +769,7 @@
      "cast": [
       "josh"
      ],
-     "place": "emily_kitchen",
+     "place": "drawing_room",
      "move": "in"
     }
    ],
@@ -785,7 +785,7 @@
      "cast": [
       "josh"
      ],
-     "place": "emily_kitchen",
+     "place": "drawing_room",
      "talk": "josh"
     }
    ],
@@ -802,7 +802,7 @@
       "emily",
       "josh"
      ],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -817,7 +817,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "kevin_living"
+     "place": "penthouse"
     },
     {
      "kind": "draw",
@@ -825,7 +825,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_house"
+     "place": "estate_ext"
     }
    ],
    "pause_after": 0.45
@@ -872,7 +872,7 @@
       "lawyer",
       "doctor"
      ],
-     "place": "lawyer_office"
+     "place": "law_firm"
     }
    ],
    "pause_after": 0.45
@@ -887,7 +887,7 @@
      "cast": [
       "doctor"
      ],
-     "place": "lawyer_office",
+     "place": "law_firm",
      "talk": "doctor"
     }
    ],
@@ -901,7 +901,7 @@
      "kind": "draw",
      "prompt": "Flashback: Ray on a treadmill in a bright clinic room with heart monitor wires on his chest, grumbling, Dr. Marsh beside him smiling",
      "cast": [
-      "ray",
+      "richard",
       "doctor"
      ],
      "place": "clinic"
@@ -920,7 +920,7 @@
       "kevin",
       "dale"
      ],
-     "place": "lawyer_office"
+     "place": "law_firm"
     }
    ],
    "pause_after": 0.45
@@ -935,7 +935,7 @@
      "cast": [
       "emily"
      ],
-     "place": "lawyer_office",
+     "place": "law_firm",
      "talk": "emily"
     }
    ],
@@ -951,7 +951,7 @@
      "cast": [
       "dale"
      ],
-     "place": "lawyer_office"
+     "place": "law_firm"
     },
     {
      "kind": "draw",
@@ -959,7 +959,7 @@
      "cast": [
       "kevin"
      ],
-     "place": "lawyer_office"
+     "place": "law_firm"
     }
    ],
    "pause_after": 0.45
@@ -1087,13 +1087,13 @@
      "kind": "draw",
      "prompt": "Ray's quiet living room in afternoon light: an empty armchair, reading glasses on the windowsill",
      "cast": [],
-     "place": "bay_street_living"
+     "place": "study"
     },
     {
      "kind": "draw",
      "prompt": "An old brown corduroy jacket hanging on a hook by the front door, sunlight on it",
      "cast": [],
-     "place": "bay_street_living"
+     "place": "study"
     }
    ],
    "pause_after": 0.45
@@ -1108,7 +1108,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
@@ -1121,20 +1121,20 @@
      "kind": "draw",
      "prompt": "Close-up: a bakery paper napkin with a short handwritten note in shaky pen, illegible",
      "cast": [],
-     "place": "emily_kitchen"
+     "place": "drawing_room"
     }
    ],
    "pause_after": 0.45
   },
   {
    "part": "jacket",
-   "text": "{ray|For Em. The one who drove. Don't tell the doctor.}",
+   "text": "{richard|For Em. The one who drove. Don't tell the doctor.}",
    "shots": [
     {
      "kind": "draw",
      "prompt": "Flashback: Ray in the car writing on a napkin with a pen, smiling to himself",
      "cast": [
-      "ray"
+      "richard"
      ]
     }
    ],
@@ -1150,7 +1150,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_kitchen",
+     "place": "drawing_room",
      "move": "in"
     }
    ],
@@ -1166,7 +1166,7 @@
      "cast": [
       "emily"
      ],
-     "place": "emily_house"
+     "place": "estate_ext"
     },
     {
      "kind": "draw",
