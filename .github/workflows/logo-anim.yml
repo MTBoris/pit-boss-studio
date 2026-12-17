@@ -1,0 +1,24 @@
+name: Animated studio intro from logo (paid, ~$0.42 per take)
+on:
+  workflow_dispatch:
+    inputs:
+      takes: {description: "Number of takes", default: "2"}
+permissions: {contents: write}
+concurrency: {group: paid-gemini, cancel-in-progress: false}
+jobs:
+  logo:
+    runs-on: ubuntu-latest
+    env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python scripts/logo_anim.py tests_media/logo ${{ inputs.takes }}
+      - name: Strips (1 frame per second) for review
+        if: always()
+        run: for f in tests_media/logo/intro-take*.mp4; do ffmpeg -v error -y -i "$f" -vf "fps=1,scale=480:-1,tile=6x1" -frames:v 1 "${f%.mp4}-strip.jpg"; done || true
+      - if: always()
+        run: bash scripts/git_save.sh "Logo intro takes" tests_media/logo data/spend
+      - run: python scripts/budget.py status
+        if: always()
