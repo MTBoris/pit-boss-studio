@@ -1,0 +1,244 @@
+{
+ "total": 83.086,
+ "shots": [
+  {
+   "id": "b00s0v0",
+   "beat": 0,
+   "start": 0.4,
+   "end": 5.252,
+   "kind": "draw",
+   "src": "b00s0",
+   "fx": [
+    "neon",
+    "rain"
+   ],
+   "move": "left",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b00s1v0",
+   "beat": 0,
+   "start": 5.252,
+   "end": 10.09,
+   "kind": "stock",
+   "src": "b00s1",
+   "fx": [],
+   "move": "out",
+   "crop": 1.0,
+   "variant": 0,
+   "query": "rain on window night neon"
+  },
+  {
+   "id": "b01s0v0",
+   "beat": 1,
+   "start": 10.09,
+   "end": 13.655,
+   "kind": "draw",
+   "src": "b01s0",
+   "fx": [
+    "rain",
+    "neon"
+   ],
+   "move": "right",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b01s1v0",
+   "beat": 1,
+   "start": 13.655,
+   "end": 17.546,
+   "kind": "draw",
+   "src": "b01s1",
+   "fx": [],
+   "move": "up",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b02s0v0",
+   "beat": 2,
+   "start": 17.546,
+   "end": 21.824,
+   "kind": "draw",
+   "src": "b02s0",
+   "fx": [],
+   "move": "in",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b02s1v0",
+   "beat": 2,
+   "start": 21.824,
+   "end": 27.216,
+   "kind": "stock",
+   "src": "b02s1",
+   "fx": [],
+   "move": "down",
+   "crop": 1.0,
+   "variant": 0,
+   "query": "playing cards dealing blackjack table"
+  },
+  {
+   "id": "b03s0v0",
+   "beat": 3,
+   "start": 27.216,
+   "end": 33.216,
+   "kind": "intro",
+   "src": "b03s0",
+   "fx": [],
+   "move": "out",
+   "crop": 1.0,
+   "variant": 0,
+   "text": "THE WILL",
+   "studio": "RAINKEEP FILMS",
+   "series": "THE PIT BOSS MYSTERIES"
+  },
+  {
+   "id": "b04s0v0",
+   "beat": 4,
+   "start": 33.216,
+   "end": 38.194,
+   "kind": "draw",
+   "src": "b04s0",
+   "fx": [
+    "rain",
+    "neon"
+   ],
+   "move": "in",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b04s1v0",
+   "beat": 4,
+   "start": 38.194,
+   "end": 43.468,
+   "kind": "draw",
+   "src": "b04s1",
+   "fx": [],
+   "move": "left",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b04s2v0",
+   "beat": 4,
+   "start": 43.468,
+   "end": 47.473,
+   "kind": "stock",
+   "src": "b04s2",
+   "fx": [],
+   "move": "out",
+   "crop": 1.0,
+   "variant": 0,
+   "query": "ocean waves night"
+  },
+  {
+   "id": "b04s3v0",
+   "beat": 4,
+   "start": 47.473,
+   "end": 52.995,
+   "kind": "draw",
+   "src": "b04s3",
+   "fx": [
+    "neon"
+   ],
+   "move": "right",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b04s4v0",
+   "beat": 4,
+   "start": 52.995,
+   "end": 58.106,
+   "kind": "stock",
+   "src": "b04s4",
+   "fx": [],
+   "move": "up",
+   "crop": 1.0,
+   "variant": 0,
+   "query": "neon lights reflection wet street night"
+  },
+  {
+   "id": "b05s0v0",
+   "beat": 5,
+   "start": 58.106,
+   "end": 63.976,
+   "kind": "draw",
+   "src": "b05s0",
+   "fx": [
+    "rain",
+    "neon"
+   ],
+   "move": "in",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b05s1v0",
+   "beat": 5,
+   "start": 63.976,
+   "end": 69.846,
+   "kind": "draw",
+   "src": "b05s1",
+   "fx": [
+    "rain"
+   ],
+   "move": "down",
+   "crop": 1.0,
+   "variant": 0
+  },
+  {
+   "id": "b05s2v0",
+   "beat": 5,
+   "start": 69.846,
+   "end": 75.136,
+   "kind": "stock",
+   "src": "b05s2",
+   "fx": [],
+   "move": "out",
+   "crop": 1.0,
+   "variant": 0,
+   "query": "coffee pour cup diner"
+  },
+  {
+   "id": "amb01",
+   "beat": 5,
+   "start": 75.136,
+   "end": 81.586,
+   "kind": "stock",
+   "src": "amb01",
+   "fx": [
+    "rain",
+    "neon"
+   ],
+   "move": "in",
+   "crop": 1.0,
+   "variant": 1,
+   "query": "boardwalk night ocean lights"
+  }
+ ],
+ "draw": [
+  "b00s0",
+  "b01s0",
+  "b01s1",
+  "b02s0",
+  "b04s0",
+  "b04s1",
+  "b04s3",
+  "b05s0",
+  "b05s1"
+ ],
+ "stock": [
+  "amb01",
+  "b00s1",
+  "b02s1",
+  "b04s2",
+  "b04s4",
+  "b05s2"
+ ]
+}

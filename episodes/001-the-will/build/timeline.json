@@ -1,0 +1,104 @@
+{
+ "voices": {
+  "walt": {
+   "engine": "gemini",
+   "voice": "Algenib",
+   "style": "a low, calm, unhurried man in his sixties with a dry sense of humor, telling a story across a diner counter late at night"
+  },
+  "emily": {
+   "engine": "gemini",
+   "voice": "Achernar",
+   "style": "a tired but steady woman in her early thirties, quiet and sincere"
+  },
+  "kevin": {
+   "engine": "gemini",
+   "voice": "Sadachbia",
+   "style": "a confident, slightly smug man of forty, too relaxed"
+  },
+  "josh": {
+   "engine": "gemini",
+   "voice": "Achird",
+   "style": "an honest, emotional man in his thirties, voice getting louder when upset"
+  },
+  "dale": {
+   "engine": "gemini",
+   "voice": "Enceladus",
+   "style": "a nervous, sweaty small-town clerk, talking a little too fast"
+  },
+  "dot": {
+   "engine": "gemini",
+   "voice": "Gacrux",
+   "style": "a warm, wry diner waitress in her late fifties"
+  },
+  "rico": {
+   "engine": "gemini",
+   "voice": "Alnilam",
+   "style": "a big, calm former casino security chief, few words"
+  },
+  "ray": {
+   "engine": "gemini",
+   "voice": "Zubenelgenubi",
+   "style": "a cheerful old machinist, joking"
+  },
+  "stranger": {
+   "engine": "gemini",
+   "voice": "Iapetus",
+   "style": "a well-dressed man, worried, trying to sound composed"
+  }
+ },
+ "total": 83.086,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.4,
+   "speech": 9.19,
+   "end": 10.09,
+   "speakers": [
+    "walt"
+   ]
+  },
+  {
+   "i": 1,
+   "start": 10.09,
+   "speech": 6.956,
+   "end": 17.546,
+   "speakers": [
+    "walt"
+   ]
+  },
+  {
+   "i": 2,
+   "start": 17.546,
+   "speech": 8.87,
+   "end": 27.216,
+   "speakers": [
+    "walt"
+   ]
+  },
+  {
+   "i": 3,
+   "start": 27.216,
+   "speech": 6.0,
+   "end": 33.216,
+   "speakers": []
+  },
+  {
+   "i": 4,
+   "start": 33.216,
+   "speech": 24.39,
+   "end": 58.106,
+   "speakers": [
+    "walt"
+   ]
+  },
+  {
+   "i": 5,
+   "start": 58.106,
+   "speech": 22.98,
+   "end": 81.586,
+   "speakers": [
+    "walt"
+   ]
+  }
+ ]
+}
