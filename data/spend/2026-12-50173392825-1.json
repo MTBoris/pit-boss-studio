@@ -1,0 +1,28 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-17T22:48:27+00:00",
+    "usd": 0.42,
+    "what": "logo take 1 raw-take1.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-17T22:48:51+00:00",
+    "usd": 0.0026,
+    "what": "logo take 1 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-17T22:48:54+00:00",
+    "usd": 0.42,
+    "what": "logo take 2 raw-take2.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-17T22:49:21+00:00",
+    "usd": 0.0026,
+    "what": "logo take 2 length correction (6.0s actual)"
+   }
+  ]
+ }
+}
