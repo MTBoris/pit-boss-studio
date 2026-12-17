@@ -1,1 +1,11 @@
-{"_note": "Stock clip ids never to use again (faces of identifiable people, readable brands/text, bad quality).", "ids": []}
+{
+ "_note": "Stock clip ids never to use again (faces of identifiable people, readable brands/text, bad quality).",
+ "ids": [
+  "pixabay-16160",
+  "pixabay-74387"
+ ],
+ "_why": {
+  "pixabay-74387": "neon sign with song lyric text (We can be heroes) - third-party text",
+  "pixabay-16160": "ocean at night almost black on screen"
+ }
+}
