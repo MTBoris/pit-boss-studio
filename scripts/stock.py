@@ -26,6 +26,25 @@ def get(url, headers=None):
             time.sleep(3 * (attempt + 1))
 
 
+def download(url, path):
+    """Download with our own app name as User-Agent (urlretrieve sends none and got HTTP 403); a few tries."""
+    req = urllib.request.Request(url, headers=UA)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r, open(path + ".part", "wb") as f:
+                while True:
+                    b = r.read(1 << 20)
+                    if not b:
+                        break
+                    f.write(b)
+            os.replace(path + ".part", path)
+            return True
+        except Exception as e:  # noqa: BLE001
+            print("download failed:", url.split("?")[0], e, flush=True)
+            time.sleep(3 * (attempt + 1))
+    return False
+
+
 def pexels(q, need):
     key = os.environ.get("PEXELS_API_KEY")
     if not key:
@@ -85,8 +104,9 @@ def main(shots_path, out_dir, sources_path):
             cand = [c for c in pixabay(n["query"], n["dur"]) + pexels(n["query"], n["dur"]) if c["id"] not in used and c["id"] not in block]
         if not cand:
             missing.append(src); print("NO CLIP for", src, repr(n["query"]), flush=True); continue
-        c = cand[0]
-        urllib.request.urlretrieve(c["file"], path)
+        c = next((c for c in cand[:5] if download(c["file"], path)), None)
+        if not c:
+            missing.append(src); print("DOWNLOAD FAILED for", src, repr(n["query"]), flush=True); continue
         c["query"] = n["query"]
         sources[src] = c; used.add(c["id"])
         print(f"{src}: {c['id']} ({c['provider']}, {c['duration']}s) {n['query']!r}", flush=True)
