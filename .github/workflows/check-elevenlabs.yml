@@ -1,0 +1,36 @@
+name: Check ElevenLabs key (free, no generation)
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env: {ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: User, plan, quota and voices (read-only)
+        run: |
+          python - <<'PY' | tee elevenlabs-check.txt
+          import json, os, urllib.request, urllib.error
+          k = os.environ.get("ELEVENLABS_API_KEY", "")
+          print("key present:", bool(k), "length:", len(k))
+          def get(path):
+              r = urllib.request.Request("https://api.elevenlabs.io" + path, headers={"xi-api-key": k, "User-Agent": "pit-boss-studio"})
+              try:
+                  return json.load(urllib.request.urlopen(r, timeout=60))
+              except urllib.error.HTTPError as e:
+                  print(path, "HTTP", e.code, e.read()[:300].decode("utf-8", "replace")); return None
+          s = get("/v1/user/subscription")
+          if s:
+              print("PLAN:", s.get("tier"), "| status:", s.get("status"), "| characters used:", s.get("character_count"), "of", s.get("character_limit"),
+                    "| next reset (unix):", s.get("next_character_count_reset_unix"))
+          v = get("/v2/voices?page_size=100")
+          if v:
+              vs = v.get("voices", [])
+              print("VOICES available to this account:", len(vs))
+              for x in vs:
+                  l = x.get("labels") or {}
+                  print(f"  {x.get('voice_id')}  {x.get('name')}  | {l.get('gender','')} {l.get('age','')} {l.get('accent','')} {l.get('descriptive', l.get('description',''))} | {x.get('category')}")
+          PY
+      - uses: actions/upload-artifact@v4
+        with: {name: elevenlabs-check, path: elevenlabs-check.txt}
+      - run: |
+          mkdir -p data/checks && cp elevenlabs-check.txt data/checks/ && bash scripts/git_save.sh "ElevenLabs check" data/checks
