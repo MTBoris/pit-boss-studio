@@ -21,6 +21,20 @@
    "author": "none (AI-generated, SynthID-watermarked)",
    "license": "Output owned by the channel per Gemini API terms; no third-party rights",
    "prompt": "A warm, gentle noir-jazz ballad, about 2 minutes 30 seconds: soft piano chords, brushed drums, upright bass, a mellow clarinet melody. Hopeful dawn after the rain. Instrumental only, no vocals, soft enough to sit under a voice."
+  },
+  {
+   "file": "drama-tense.mp3",
+   "source": "Generated with Google lyria-3.5 via Gemini API on 2026-12-18 for this series",
+   "author": "none (AI-generated, SynthID-watermarked)",
+   "license": "Output owned by the channel per Gemini API terms; no third-party rights",
+   "prompt": "A restrained, tense family-drama film underscore, about 2 minutes 30 seconds: low sustained strings, a slow soft piano motif, a quiet pulse underneath, building suspense without big drums. Instrumental only, no vocals, stays soft under dialogue."
+  },
+  {
+   "file": "drama-warm.mp3",
+   "source": "Generated with Google lyria-3.5 via Gemini API on 2026-12-18 for this series",
+   "author": "none (AI-generated, SynthID-watermarked)",
+   "license": "Output owned by the channel per Gemini API terms; no third-party rights",
+   "prompt": "A warm, emotional family-drama film underscore, about 2 minutes 30 seconds: gentle piano melody, soft strings, a feeling of love, memory and quiet relief. Instrumental only, no vocals, stays soft under dialogue."
   }
  ]
 }
