@@ -66,6 +66,12 @@
    "name": "Judge Eleanor Hayes",
    "role": "probate judge of the county court, 63",
    "look": "white American woman, 63, about 168 cm, slim; an oval face with fine wrinkles, calm intelligent hazel eyes, a straight nose; short silver-gray hair in a neat chin-length bob; small pearl earrings; black judicial robe over a white collar; composed, fair, attentive expression"
+  },
+  "claire": {
+   "name": "Claire Price",
+   "role": "28, says she is Richard Carver's daughter; her mother Anna was a young maid in the Carver house in 1997",
+   "ref_from": "richard",
+   "look": "white American woman, 28, about 168 cm, slim; an oval face with defined cheekbones; pale gray-green eyes with the same eye shape, eyelids and eyebrow arch as Richard in the reference (clear family resemblance); shoulder-length straight dark blonde hair, often tucked behind one ear; fair skin, no makeup except a little mascara, a tiny freckle on the left cheekbone; a simple dark green wool coat, a cream knit sweater, dark jeans, a worn brown leather shoulder bag; proud, nervous, determined expression; she looks modest but not poor or pitiful"
   }
  },
  "places": {
@@ -84,7 +90,9 @@
   "coastal_road": "A quiet two-lane road along the Connecticut coastline: mature trees, stone walls, occasional traditional houses, glimpses of the water, overcast coastal sky, realistic American road markings and road surface, a car or two.",
   "courthouse": "A traditional American county courthouse exterior: pale stone facade, broad entrance steps, tall windows, ordinary daylight.",
   "courtroom": "Inside the county courthouse: a formal courtroom with wooden benches, the judge's elevated bench, a witness stand, American flag, subdued colors and ordinary daylight; not theatrical.",
-  "bakery": "A small independent New England neighborhood bakery: warm natural wood counter, a glass display case with fresh bread and pastries including lemon-glazed donuts, simple tables, large front windows onto an ordinary street; welcoming and everyday."
+  "bakery": "A small independent New England neighborhood bakery: warm natural wood counter, a glass display case with fresh bread and pastries including lemon-glazed donuts, simple tables, large front windows onto an ordinary street; welcoming and everyday.",
+  "kitchen": "The large kitchen of the Carver mansion: cream cabinetry, a long marble island, professional range, copper pans, big windows to the garden, warm practical lighting; staff cooking; realistic, lived-in, not a showroom.",
+  "front_porch": "The front entrance of the Carver mansion at early evening dusk: wide pale stone steps wet and glistening after a recent rain, a tall dark wooden double door with brass handles, two warm lantern lights on either side, glowing tall windows, mature trees and a clear deep-blue twilight sky; inviting, warm, not gloomy."
  },
  "rules": "Same face, age, eye colour, hair and build in every scene. Natural wrinkles and skin texture, faces not perfectly symmetrical, not artificially beautiful. Subtle realistic emotions. No logos, brands, watermarks or readable text.",
  "order": [
@@ -97,6 +105,7 @@
   "dale",
   "lawyer",
   "doctor",
-  "judge"
+  "judge",
+  "claire"
  ]
 }

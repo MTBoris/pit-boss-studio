@@ -1,6 +1,6 @@
 """Film extras: calls to subscribe in Emily's fixed voice (ElevenLabs TTS, subscription credits) and drama music beds (Lyria, ~$0.08 each).
 
-python scripts/film_extras.py OUT_DIR    -> OUT_DIR/cta1.mp3 cta2.mp3 cta3.mp3, music/drama-tense.mp3, music/drama-warm.mp3
+python scripts/film_extras.py OUT_DIR [FILM.json]   -> OUT_DIR/cta1.mp3 cta2.mp3 cta3.mp3, music/drama-tense.mp3, music/drama-warm.mp3
 Existing files are never made again. Music source goes to music/sources.json.
 """
 import base64, datetime, json, os, sys, urllib.error, urllib.request
@@ -59,6 +59,8 @@ def lyria(name, prompt):
 
 if __name__ == "__main__":
     out = sys.argv[1]; os.makedirs(out, exist_ok=True)
+    if len(sys.argv) > 2:  # the film file may carry its own calls to subscribe
+        CTA.update(json.load(open(sys.argv[2], encoding="utf-8")).get("cta", {}))
     voice = json.load(open(os.path.join(budget.ROOT, "config", "voices.json")))["elevenlabs"]["emily"]
     for k, text in CTA.items():
         p = os.path.join(out, k + ".mp3")

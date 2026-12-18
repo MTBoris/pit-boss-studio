@@ -1,0 +1,830 @@
+{
+ "_note": "THE OTHER DAUGHTER, part 1 'The Doorbell' (Boris 'да' 2026-12-18 20:03 UTC, ~$40). Script: /mnt/project-files/pit-boss/photo-version/other-daughter/01-story-and-part1.md (v5). Teaser = shot c0 reused before the intro. Captions = name subtitles on first appearance. One speaker per clip, speaker three-quarter to camera, medium or medium close-up.",
+ "scenes": [
+  {
+   "id": "K",
+   "place": "kitchen",
+   "light": "warm evening kitchen light, blue dusk in the windows, steam from the pots",
+   "wardrobe": {
+    "henry": "charcoal suit with dark waistcoat, white shirt, dark tie, white cotton gloves only while serving",
+    "margaret": "a dark gray formal staff dress with a white collar, hair in a neat low bun"
+   },
+   "shots": [
+    {
+     "id": "k1",
+     "seconds": 4,
+     "cast": [
+      "margaret",
+      "henry"
+     ],
+     "frame": "Wide shot of the big mansion kitchen on Thanksgiving evening: two cooks in white working at the range, Margaret tasting a sauce at the marble island, Henry entering through the door carrying a bottle of red wine",
+     "move": "Slow push in.",
+     "action": "Cooks stir pots and plate food; Margaret tastes the sauce; Henry walks in with the wine.",
+     "sound": "busy kitchen, pans, steam"
+    },
+    {
+     "id": "k2",
+     "cast": [
+      "henry"
+     ],
+     "caption": "HENRY — the Carvers' butler",
+     "frame": "Medium shot of Henry at the kitchen island holding the wine bottle, facing the camera three-quarter, cooks blurred behind",
+     "move": "Static camera.",
+     "who": "henry",
+     "line": "Mr. Kevin called. He's coming. Early, he said.",
+     "action": "Henry sets the bottle down and speaks dryly."
+    },
+    {
+     "id": "k3",
+     "seconds": 7,
+     "cast": [
+      "margaret"
+     ],
+     "caption": "MARGARET — housekeeper",
+     "frame": "Medium shot of Margaret at the stove with a wooden spoon in her hand, turning toward the camera three-quarter, surprised",
+     "move": "Static camera, slight handheld.",
+     "who": "margaret",
+     "line": "Early? Kevin? Thirty years, that boy was never early for anything.",
+     "action": "Margaret turns from the stove in disbelief, spoon in hand."
+    },
+    {
+     "id": "k4",
+     "seconds": 5,
+     "cast": [
+      "henry"
+     ],
+     "frame": "Medium close-up of Henry, deadpan, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "henry",
+     "line": "Then I'll count the silver twice.",
+     "action": "Henry says it with a perfectly straight face."
+    },
+    {
+     "id": "k5",
+     "seconds": 8,
+     "cast": [
+      "margaret"
+     ],
+     "frame": "Medium shot of Margaret laughing, then her face softening, facing the camera three-quarter, a lemon tart cooling on the counter beside her",
+     "move": "Very slow push in.",
+     "who": "margaret",
+     "line": "First Thanksgiving without Richard... I made his lemon tart anyway.",
+     "action": "Margaret laughs, then looks at the lemon tart and speaks softly."
+    },
+    {
+     "id": "k6",
+     "seconds": 7,
+     "cast": [
+      "henry"
+     ],
+     "frame": "Medium shot of Henry looking at the lemon tart, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "henry",
+     "line": "Good. Somebody in this house should still do what he liked.",
+     "action": "Henry nods gently."
+    },
+    {
+     "id": "k7",
+     "seconds": 3,
+     "cast": [
+      "margaret"
+     ],
+     "frame": "Medium shot of Margaret turning away to the stove, her back half to camera",
+     "move": "Static camera.",
+     "action": "Margaret quickly wipes her eyes with the back of her hand. Nobody speaks.",
+     "sound": "kitchen"
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "place": "grand_hall",
+   "light": "early evening: warm chandelier and lamp light, deep-blue dusk in the tall windows",
+   "wardrobe": {
+    "emily": "a warm coral silk blouse, cream tailored trousers, small delicate silver necklace and earrings, long golden hair loose",
+    "kevin": "midnight-blue suit, white shirt, dark navy tie, gold mechanical watch",
+    "josh": "navy crew-neck sweater over a light-blue collared shirt, brown wool jacket",
+    "henry": "charcoal suit with dark waistcoat, white shirt, dark tie, white cotton gloves only while serving"
+   },
+   "shots": [
+    {
+     "id": "h1",
+     "seconds": 4,
+     "cast": [
+      "emily"
+     ],
+     "frame": "Wide shot of the double-height marble entrance hall with the broad staircase: Emily arranging autumn flowers on the console table, a large oil portrait of an elegant older blonde woman on the wall",
+     "move": "Slow push in.",
+     "action": "Emily adjusts the flowers and steps back to look at them.",
+     "sound": "quiet house, distant kitchen"
+    },
+    {
+     "id": "h1b",
+     "seconds": 5,
+     "cast": [
+      "josh"
+     ],
+     "caption": "JOSH HALE — Emily's husband",
+     "frame": "Medium shot of Josh standing at a tall window of the hall looking out; outside in the dusk a dark sedan without badges comes up the long driveway with headlights on",
+     "move": "Static camera over his shoulder.",
+     "who": "josh",
+     "line": "He's here. Early.",
+     "action": "Josh watches the car arrive and says it over his shoulder."
+    },
+    {
+     "id": "h2",
+     "seconds": 5,
+     "cast": [
+      "henry",
+      "kevin"
+     ],
+     "caption": "KEVIN CARVER — Emily's brother",
+     "frame": "Medium wide shot from inside the hall: Henry opening the tall front door, Kevin stepping in from the dusk holding a bouquet of white lilies awkwardly like a folder",
+     "move": "Slow push in.",
+     "action": "Henry opens the door; Kevin steps in, cold air, lanterns behind him.",
+     "sound": "door opening"
+    },
+    {
+     "id": "h2b",
+     "cast": [
+      "henry",
+      "kevin"
+     ],
+     "frame": "Medium two-shot inside the door: Henry with a slight bow facing the camera three-quarter, Kevin beside him in profile",
+     "move": "Static camera.",
+     "who": "henry",
+     "line": "Good evening, Mr. Kevin. Happy Thanksgiving. May I take your coat?",
+     "action": "Henry bows slightly and reaches for Kevin's coat."
+    },
+    {
+     "id": "h2c",
+     "seconds": 5,
+     "cast": [
+      "kevin",
+      "henry"
+     ],
+     "frame": "Medium shot of Kevin handing his dark overcoat to Henry, Kevin facing the camera three-quarter with a polite smile",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "Henry. You haven't aged a day.",
+     "action": "Kevin hands over his coat with a polite smile."
+    },
+    {
+     "id": "h3",
+     "seconds": 8,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin in the hall holding the lilies out a little awkwardly, facing the camera three-quarter",
+     "move": "Static camera, slight handheld.",
+     "who": "kevin",
+     "line": "These are... I didn't know what you like anymore. So, lilies.",
+     "action": "Kevin offers the lilies, unsure of himself."
+    },
+    {
+     "id": "h4",
+     "seconds": 7,
+     "cast": [
+      "emily"
+     ],
+     "caption": "EMILY CARVER — Richard's daughter",
+     "frame": "Medium close-up of Emily taking the lilies, facing the camera three-quarter",
+     "move": "Very slow push in.",
+     "who": "emily",
+     "line": "I hate lilies. Mom loved them. Thank you, Kevin.",
+     "action": "Emily takes the flowers, pauses, then gives a small warm smile."
+    },
+    {
+     "id": "h5",
+     "seconds": 4,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin nodding toward someone off screen, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "Josh.",
+     "action": "Kevin nods once, formally."
+    },
+    {
+     "id": "h6",
+     "seconds": 7,
+     "cast": [
+      "josh"
+     ],
+     "frame": "Medium shot of Josh with his hands in his pockets, facing the camera three-quarter, dry expression",
+     "move": "Static camera.",
+     "who": "josh",
+     "line": "Kevin. You're early. That's new.",
+     "action": "Josh says it dryly without taking his hands out of his pockets."
+    },
+    {
+     "id": "h7",
+     "seconds": 8,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin smiling easily, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "Left the city at noon. Traffic on ninety-five on Thanksgiving, you know.",
+     "action": "Kevin shrugs and smiles easily."
+    },
+    {
+     "id": "h8",
+     "seconds": 5,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin looking up at the large oil portrait of his late mother, an elegant older blonde woman, on the hall wall; Kevin in profile",
+     "move": "Slow push in.",
+     "action": "Kevin's smile fades for a moment as he looks at the portrait. Nobody speaks.",
+     "sound": "quiet hall"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "place": "dining_room",
+   "light": "warm candlelight and soft chandelier light, deep-blue dusk in the window",
+   "wardrobe": {
+    "emily": "a warm coral silk blouse, cream tailored trousers, small delicate silver necklace and earrings, long golden hair loose",
+    "kevin": "midnight-blue suit, white shirt, dark navy tie, gold mechanical watch",
+    "josh": "navy crew-neck sweater over a light-blue collared shirt, brown wool jacket",
+    "henry": "charcoal suit with dark waistcoat, white shirt, dark tie, white cotton gloves only while serving",
+    "margaret": "a dark gray formal staff dress with a white collar, hair in a neat low bun"
+   },
+   "shots": [
+    {
+     "id": "d1",
+     "seconds": 5,
+     "cast": [
+      "emily",
+      "josh",
+      "kevin",
+      "henry",
+      "margaret"
+     ],
+     "frame": "Wide shot of the long dining table set for Thanksgiving: candles, autumn flowers, Emily, Josh and Kevin seated at one end, Henry pouring wine, Margaret carrying in a roast turkey",
+     "move": "Slow push in.",
+     "action": "Henry pours wine; Margaret sets down the turkey; candle flames flicker.",
+     "sound": "dining room, cutlery, soft talk"
+    },
+    {
+     "id": "d2",
+     "seconds": 8,
+     "cast": [
+      "emily"
+     ],
+     "frame": "Medium shot of Emily standing at the table with a glass of wine raised, facing the camera three-quarter, candles in front of her",
+     "move": "Static camera.",
+     "who": "emily",
+     "line": "Dad hated speeches, so I'll be quick. To Dad. And to Wednesdays.",
+     "action": "Emily raises her glass with a warm, slightly emotional smile."
+    },
+    {
+     "id": "d3",
+     "seconds": 5,
+     "cast": [
+      "josh",
+      "kevin"
+     ],
+     "frame": "Medium shot across the table: Josh and Kevin raising their glasses, crystal glasses clinking",
+     "move": "Static camera.",
+     "action": "Glasses clink over the candles. Nobody speaks.",
+     "sound": "glasses clinking"
+    },
+    {
+     "id": "d4",
+     "seconds": 9,
+     "cast": [
+      "josh"
+     ],
+     "frame": "Medium shot of Josh carving the turkey at the table, facing the camera three-quarter, grinning",
+     "move": "Static camera, slight handheld.",
+     "who": "josh",
+     "line": "Remember the year he decided to carve it himself? With the shipyard laser measure?",
+     "action": "Josh carves and grins at the memory."
+    },
+    {
+     "id": "d5",
+     "seconds": 8,
+     "cast": [
+      "emily"
+     ],
+     "frame": "Medium close-up of Emily laughing at the table, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "emily",
+     "line": "Every slice exactly two centimeters. Forty minutes. Everything was cold.",
+     "action": "Emily laughs while she talks."
+    },
+    {
+     "id": "d6",
+     "seconds": 8,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin laughing sincerely for the first time, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "And he made us say it was the best turkey of our lives.",
+     "action": "Kevin laughs and shakes his head."
+    },
+    {
+     "id": "d7",
+     "seconds": 7,
+     "cast": [
+      "margaret"
+     ],
+     "frame": "Medium shot of Margaret setting down a gravy boat, facing the camera three-quarter, a hint of a smile",
+     "move": "Static camera.",
+     "who": "margaret",
+     "line": "It was terrible. I made a second one in the kitchen.",
+     "action": "Margaret sets down the gravy boat and confesses with a straight face."
+    },
+    {
+     "id": "d8",
+     "seconds": 5,
+     "cast": [
+      "emily",
+      "josh",
+      "kevin",
+      "henry"
+     ],
+     "frame": "Medium wide shot of the table: everyone laughing, Henry by the sideboard allowing himself a tiny smile",
+     "move": "Static camera.",
+     "action": "Everyone laughs; Henry almost smiles. Nobody speaks words.",
+     "sound": "laughter"
+    },
+    {
+     "id": "d9",
+     "seconds": 8,
+     "cast": [
+      "kevin",
+      "margaret"
+     ],
+     "frame": "Medium shot of Kevin looking up at Margaret as she serves his plate, Kevin facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "Still no onions in mine? You remember that?",
+     "action": "Kevin looks at his plate, then at Margaret, surprised and touched."
+    },
+    {
+     "id": "d10",
+     "seconds": 7,
+     "cast": [
+      "margaret"
+     ],
+     "frame": "Medium close-up of Margaret, facing the camera three-quarter, calm and meaningful",
+     "move": "Very slow push in.",
+     "who": "margaret",
+     "line": "I remember everything that ever happened in this house, Mr. Kevin.",
+     "action": "Margaret answers quietly and holds his gaze a moment too long."
+    },
+    {
+     "id": "d11",
+     "seconds": 8,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin turning to Emily across the table, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "So how's the foundation? Dad said you want to build a sailing school for kids.",
+     "action": "Kevin asks with interest."
+    },
+    {
+     "id": "d12",
+     "seconds": 9,
+     "cast": [
+      "emily"
+     ],
+     "frame": "Medium close-up of Emily lighting up as she talks, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "emily",
+     "line": "Next summer. Twelve boats. Kids who've never even seen the ocean from a deck.",
+     "action": "Emily talks with passion, gesturing slightly."
+    },
+    {
+     "id": "d13",
+     "seconds": 7,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin leaning back, generous, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "Carver Marine could donate the boats. I'll bring it to the board.",
+     "action": "Kevin offers it casually, like it's nothing."
+    },
+    {
+     "id": "d14",
+     "seconds": 5,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Close shot on the table beside Kevin's plate: his phone lights up with a new message; his hand turns it face down without looking",
+     "move": "Static camera.",
+     "action": "The phone lights up; Kevin's hand calmly turns it face down. Nobody speaks.",
+     "sound": "soft phone buzz"
+    },
+    {
+     "id": "d15",
+     "seconds": 7,
+     "cast": [
+      "emily",
+      "josh"
+     ],
+     "frame": "Medium shot of Emily, touched, facing the camera three-quarter; Josh beside her looking at Kevin with suspicion",
+     "move": "Static camera.",
+     "who": "emily",
+     "line": "You'd really do that?",
+     "action": "Emily asks, touched; Josh narrows his eyes at Kevin."
+    },
+    {
+     "id": "d16",
+     "seconds": 8,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium close-up of Kevin speaking quietly, facing the camera three-quarter, candlelight on his face",
+     "move": "Very slow push in.",
+     "who": "kevin",
+     "line": "I miss him too, Em. I just never knew how to say it.",
+     "action": "Kevin speaks quietly and looks down."
+    },
+    {
+     "id": "d17",
+     "seconds": 7,
+     "cast": [
+      "emily"
+     ],
+     "frame": "Medium shot of Emily reaching across the table to take Kevin's hand, Emily facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "emily",
+     "line": "Then stay for dessert. Margaret made his tart.",
+     "action": "Emily squeezes his hand and smiles."
+    },
+    {
+     "id": "d18",
+     "seconds": 6,
+     "cast": [
+      "josh"
+     ],
+     "frame": "Medium shot of Josh raising his glass with a playful grin, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "josh",
+     "line": "To the lemon tart. The only thing this family never fights over.",
+     "action": "Josh raises his glass jokingly."
+    },
+    {
+     "id": "d19",
+     "seconds": 5,
+     "cast": [
+      "emily",
+      "josh",
+      "kevin"
+     ],
+     "frame": "Medium wide shot of the three at the table laughing warmly in candlelight",
+     "move": "Static camera.",
+     "action": "All three laugh together. Nobody speaks words.",
+     "sound": "laughter"
+    },
+    {
+     "id": "c0",
+     "seconds": 8,
+     "place": "front_porch",
+     "light": "early evening dusk, warm lantern light at the door, deep-blue sky, steps glistening after rain",
+     "cast": [
+      "claire"
+     ],
+     "caption": "CLAIRE PRICE",
+     "frame": "Medium shot outside the mansion's front door at dusk: Claire on the top step in her green coat, warm lanterns on both sides, glowing windows, her face lit by the lantern, nervous",
+     "move": "Very slow push in.",
+     "who": "claire",
+     "line": "Come on, Claire. Four hours. Don't turn around now.",
+     "action": "Claire whispers to herself, takes a breath and presses the doorbell.",
+     "sound": "quiet evening, distant sea"
+    },
+    {
+     "id": "d20",
+     "seconds": 5,
+     "cast": [
+      "henry"
+     ],
+     "frame": "Medium shot of Henry at the dining room sideboard turning toward the hall at the sound of the doorbell, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "henry",
+     "line": "Excuse me.",
+     "action": "Henry puts down the wine bottle and leaves the room.",
+     "sound": "doorbell chime, laughter fading"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "place": "grand_hall",
+   "light": "early evening: warm chandelier and lamp light, deep-blue dusk in the tall windows",
+   "wardrobe": {
+    "emily": "a warm coral silk blouse, cream tailored trousers, small delicate silver necklace and earrings, long golden hair loose",
+    "kevin": "midnight-blue suit, white shirt, dark navy tie, gold mechanical watch",
+    "josh": "navy crew-neck sweater over a light-blue collared shirt, brown wool jacket",
+    "henry": "charcoal suit with dark waistcoat, white shirt, dark tie, white cotton gloves only while serving",
+    "margaret": "a dark gray formal staff dress with a white collar, hair in a neat low bun",
+    "claire": "simple dark green wool coat, cream knit sweater, dark jeans, worn brown leather shoulder bag, an old paper envelope in her hand"
+   },
+   "shots": [
+    {
+     "id": "c1",
+     "seconds": 4,
+     "cast": [
+      "henry"
+     ],
+     "frame": "Wide shot of Henry walking across the marble hall toward the tall front door",
+     "move": "Slow pan following him.",
+     "action": "Henry walks briskly across the hall to the door.",
+     "sound": "footsteps on marble"
+    },
+    {
+     "id": "c2",
+     "seconds": 5,
+     "cast": [
+      "henry",
+      "claire"
+     ],
+     "frame": "Medium shot from inside: Henry opening the front door, Claire on the step in the dusk, lanterns behind her, holding an old envelope",
+     "move": "Static camera.",
+     "action": "Henry opens the door; Claire looks up at him nervously.",
+     "sound": "door opening"
+    },
+    {
+     "id": "c3",
+     "seconds": 8,
+     "cast": [
+      "claire"
+     ],
+     "frame": "Medium close-up of Claire at the open door, facing the camera three-quarter, lantern light",
+     "move": "Static camera, slight handheld.",
+     "who": "claire",
+     "line": "I'm sorry, I know it's a holiday. I need to see Emily Carver.",
+     "action": "Claire speaks quickly and nervously."
+    },
+    {
+     "id": "c4",
+     "seconds": 5,
+     "cast": [
+      "henry"
+     ],
+     "frame": "Medium shot of Henry at the door, polite and guarded, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "henry",
+     "line": "May I ask who is calling, miss?",
+     "action": "Henry asks politely."
+    },
+    {
+     "id": "c5",
+     "seconds": 6,
+     "cast": [
+      "claire"
+     ],
+     "frame": "Medium close-up of Claire, facing the camera three-quarter, holding the envelope close",
+     "move": "Static camera.",
+     "who": "claire",
+     "line": "Please just tell her... it's about her father.",
+     "action": "Claire hesitates, then speaks softly."
+    },
+    {
+     "id": "c6",
+     "seconds": 7,
+     "place": "dining_room",
+     "light": "warm candlelight, deep-blue dusk in the window",
+     "cast": [
+      "henry",
+      "emily"
+     ],
+     "frame": "Medium shot in the dining room: Henry bending to speak quietly to Emily at the table, Henry facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "henry",
+     "line": "Miss Emily. A young lady at the door. She says it's about your father.",
+     "action": "Henry speaks quietly into Emily's ear."
+    },
+    {
+     "id": "c7",
+     "seconds": 4,
+     "place": "dining_room",
+     "light": "warm candlelight, deep-blue dusk in the window",
+     "cast": [
+      "emily",
+      "josh",
+      "kevin"
+     ],
+     "frame": "Medium wide shot of the table: Emily, Josh and Kevin exchanging looks; Emily puts down her napkin and stands",
+     "move": "Static camera.",
+     "action": "They exchange looks; Emily stands up. Nobody speaks.",
+     "sound": "chair moving"
+    },
+    {
+     "id": "c8",
+     "seconds": 5,
+     "place": "dining_room",
+     "light": "warm candlelight, deep-blue dusk in the window",
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin rising from his chair, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "I'll come with you.",
+     "action": "Kevin stands up quickly and buttons his jacket."
+    },
+    {
+     "id": "c9",
+     "seconds": 6,
+     "cast": [
+      "henry",
+      "claire",
+      "emily",
+      "kevin",
+      "josh"
+     ],
+     "frame": "Medium wide shot of the hall: Emily, Kevin and Josh approaching; Henry beside Claire just inside the door, Henry facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "henry",
+     "line": "Miss, may I take your coat?",
+     "action": "Henry gestures toward Claire's coat."
+    },
+    {
+     "id": "c10",
+     "seconds": 6,
+     "cast": [
+      "claire"
+     ],
+     "frame": "Medium shot of Claire inside the door, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "claire",
+     "line": "No, thank you, Henry. I won't stay long.",
+     "action": "Claire answers Henry politely, clutching the envelope."
+    },
+    {
+     "id": "c11",
+     "seconds": 6,
+     "cast": [
+      "emily"
+     ],
+     "frame": "Medium close-up of Emily in the hall, facing the camera three-quarter, curious and cautious",
+     "move": "Static camera.",
+     "who": "emily",
+     "line": "I'm Emily. Do we... know each other?",
+     "action": "Emily speaks kindly but carefully."
+    },
+    {
+     "id": "c12",
+     "seconds": 9,
+     "cast": [
+      "claire"
+     ],
+     "frame": "Medium close-up of Claire, facing the camera three-quarter, taking a breath",
+     "move": "Very slow push in.",
+     "who": "claire",
+     "line": "No. Not yet. Richard Carver was my father.",
+     "action": "Claire pauses, breathes in, then says it."
+    },
+    {
+     "id": "c13",
+     "seconds": 4,
+     "cast": [
+      "emily",
+      "josh"
+     ],
+     "frame": "Medium two-shot of Emily frozen and Josh slowly lowering his wine glass",
+     "move": "Static camera.",
+     "action": "Silence. Emily stares; Josh lowers his glass. Nobody speaks.",
+     "sound": "silence, clock ticking"
+    },
+    {
+     "id": "c14",
+     "seconds": 9,
+     "cast": [
+      "kevin"
+     ],
+     "frame": "Medium shot of Kevin stepping forward, calm and polite like at a board meeting, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "kevin",
+     "line": "Miss, it's a family holiday. Leave your number with Henry. Our lawyer will call you.",
+     "action": "Kevin speaks calmly and coolly."
+    },
+    {
+     "id": "c15",
+     "seconds": 9,
+     "cast": [
+      "claire"
+     ],
+     "frame": "Medium close-up of Claire looking past Kevin at Emily, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "claire",
+     "line": "I didn't come for lawyers. I came to you. Everyone says you're the fair one.",
+     "action": "Claire ignores Kevin and speaks to Emily."
+    },
+    {
+     "id": "c16",
+     "seconds": 7,
+     "cast": [
+      "emily"
+     ],
+     "frame": "Medium close-up of Emily narrowing her eyes, facing the camera three-quarter",
+     "move": "Very slow push in.",
+     "who": "emily",
+     "line": "Wait. You called him Henry. Nobody told you his name.",
+     "action": "Emily notices something and speaks slowly."
+    },
+    {
+     "id": "c17",
+     "seconds": 7,
+     "cast": [
+      "claire",
+      "kevin"
+     ],
+     "frame": "Medium close-up of Claire, Kevin out of focus at the edge of frame; Claire facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "claire",
+     "line": "My mom... told me everything about this house.",
+     "action": "Claire's eyes flick to Kevin for a split second, then back to Emily."
+    },
+    {
+     "id": "c18",
+     "seconds": 7,
+     "cast": [
+      "emily"
+     ],
+     "frame": "Medium shot of Emily, firm, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "emily",
+     "line": "My father had two children. Kevin and me.",
+     "action": "Emily speaks firmly."
+    },
+    {
+     "id": "c19",
+     "seconds": 8,
+     "cast": [
+      "claire"
+     ],
+     "frame": "Medium shot of Claire taking an old photograph out of the envelope and holding it out, facing the camera three-quarter",
+     "move": "Static camera.",
+     "who": "claire",
+     "line": "Then tell me who this baby is. And look at the back.",
+     "action": "Claire holds out the photo with a shaking hand."
+    },
+    {
+     "id": "c20",
+     "seconds": 6,
+     "cast": [
+      "richard"
+     ],
+     "frame": "Close insert of an old faded color photograph held in Emily's fingers: a younger Richard Carver, about 44, smiling warmly while holding a newborn baby wrapped in a white blanket",
+     "move": "Very slow push in.",
+     "action": "Emily's fingers hold the photo; the camera moves closer. Nobody speaks.",
+     "sound": "silence"
+    },
+    {
+     "id": "c21",
+     "seconds": 5,
+     "cast": [],
+     "frame": "Close insert of the back of the old photograph in a woman's fingers: faded handwriting in blue ink, unreadable, and the year 1998 written clearly",
+     "move": "Very slow push in.",
+     "action": "The photo is turned over in her fingers. Nobody speaks.",
+     "sound": "silence"
+    },
+    {
+     "id": "c22",
+     "seconds": 5,
+     "cast": [
+      "margaret",
+      "emily"
+     ],
+     "frame": "Medium shot from behind Emily: Margaret entering the hall carrying a tray with the lemon tart, seeing the photo, her face going pale",
+     "move": "Static camera.",
+     "action": "Margaret stops dead and stares at the photo. Nobody speaks.",
+     "sound": "silence"
+    },
+    {
+     "id": "c23",
+     "seconds": 5,
+     "cast": [
+      "margaret"
+     ],
+     "frame": "Medium shot of Margaret as the tray slips from her hands, facing the camera three-quarter, pale",
+     "move": "Static camera.",
+     "who": "margaret",
+     "line": "Anna...",
+     "action": "The tray falls, the lemon tart lands on the marble floor; Margaret whispers the name.",
+     "sound": "tray clattering on marble"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "cta1": "If you love a family mystery, subscribe and turn on the bell, so you don't miss a single part.",
+  "cta2": "If you're enjoying the story so far, hit like. It really helps.",
+  "cta3": "Who is Anna? Subscribe, and don't miss what happens next."
+ }
+}

@@ -32,7 +32,8 @@ def norm(src, out, fade_in=False, fade_out=False, text=None):
     if text:
         f = os.path.join(budget.ROOT, "design", "fonts", "CourierPrime-Regular.ttf")
         f = f if os.path.exists(f) else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-        vf += (f",drawtext=fontfile='{f}':text='{text}':fontsize=44:fontcolor=white@0.9:x=80:y=h-130:"
+        tf = out + ".txt"; open(tf, "w").write(text)  # textfile: apostrophes in names are safe
+        vf += (f",drawtext=fontfile='{f}':textfile='{tf}':fontsize=44:fontcolor=white@0.9:x=80:y=h-130:"
                f"enable='between(t,0.3,{d - 0.3:.2f})':shadowcolor=black@0.6:shadowx=2:shadowy=2")
     has_a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", src],
                            capture_output=True, text=True).stdout.strip()
@@ -73,12 +74,16 @@ def main():
     ap.add_argument("film"); ap.add_argument("clips"); ap.add_argument("out")
     ap.add_argument("--intro"); ap.add_argument("--insert", action="append", default=[], help="SCENE_ID:file.mp4, played after that scene")
     ap.add_argument("--title", default="THE WILL"); ap.add_argument("--mid-cta-shot", default="g1")
+    ap.add_argument("--subtitle", default="a Rainkeep Films movie"); ap.add_argument("--teaser", help="shot id played before the intro")
     a = ap.parse_args()
     film = json.load(open(a.film, encoding="utf-8"))
     inserts = dict(x.split(":", 1) for x in a.insert)
     tmp = tempfile.mkdtemp(prefix="cut-")
     parts, warm = [], []  # warm: indices of parts under the warm music bed
     t = lambda n: os.path.join(tmp, f"{len(parts):03d}-{n}.mp4")  # noqa: E731
+    if a.teaser:
+        ts = next(x for g in film["scenes"] for x in g["shots"] if x["id"] == a.teaser)
+        parts.append(norm(os.path.join(a.clips, ts["id"] + ("-voiced.mp4" if ts.get("who") else ".mp4")), t("teaser"), fade_out=True))
     if a.intro:
         parts.append(norm(a.intro, t("intro")))
     for gi, g in enumerate(film["scenes"]):
@@ -95,7 +100,7 @@ def main():
                 warm.append(len(parts))
             parts.append(p)
         if gi == 0:  # title card right after the cold open
-            parts.append(card(a.title, "a Rainkeep Films movie", os.path.join(a.clips, "cta1.mp3"), t("title"), tmp,
+            parts.append(card(a.title, a.subtitle, os.path.join(a.clips, "cta1.mp3"), t("title"), tmp,
                               bg=os.path.join(a.clips, shots[0]["id"] + ".png")))
         if g["id"] in inserts:
             parts.append(norm(inserts[g["id"]], t("insert"), fade_in=True, fade_out=True))

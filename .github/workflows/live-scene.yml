@@ -33,7 +33,7 @@ jobs:
         run: python scripts/passports.py $(echo "${{ inputs.only }}" | tr ',' ' ')
       - name: Calls to subscribe (Emily's voice) and music
         if: inputs.phase == 'extras'
-        run: python scripts/film_extras.py work/scene
+        run: python scripts/film_extras.py work/scene ${{ inputs.scene }}
       - name: Run phase
         if: inputs.phase != 'passports' && inputs.phase != 'extras'
         env: {KEEP_CMD: "gh release upload ${{ env.TAG }} {f} --clobber"}
