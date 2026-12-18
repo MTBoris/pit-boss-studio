@@ -6,7 +6,7 @@ LOOK=photo python scripts/live_scene.py SCENE.json OUT_DIR clips    # 6 s clips 
 python scripts/live_scene.py SCENE.json OUT_DIR voice              # fixed voices (ElevenLabs STS) + cut -> OUT_DIR/scene.mp4
 Existing outputs are never paid for again (delete a file to redo it). --only s3,s5 limits to some shots.
 """
-import json, os, subprocess, sys, urllib.request, uuid
+import json, os, subprocess, sys, urllib.error, urllib.request, uuid
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import budget  # noqa: E402
@@ -72,11 +72,14 @@ def sts(wav_in, wav_out, voice_id, model):
     parts.append(f"--{b}\r\nContent-Disposition: form-data; name=\"audio\"; filename=\"a.wav\"\r\nContent-Type: audio/wav\r\n\r\n".encode()
                  + open(wav_in, "rb").read() + b"\r\n")
     parts.append(f"--{b}--\r\n".encode())
-    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/speech-to-speech/{voice_id}?output_format=pcm_44100", data=b"".join(parts),
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/speech-to-speech/{voice_id}?output_format=mp3_44100_128", data=b"".join(parts),
                                  method="POST", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"],
                                                          "Content-Type": f"multipart/form-data; boundary={b}", "User-Agent": "pit-boss-studio"})
-    pcm = urllib.request.urlopen(req, timeout=300).read()
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", "44100", "-ac", "1", "-i", "-", wav_out], input=pcm, check=True)
+    try:
+        mp3 = urllib.request.urlopen(req, timeout=300).read()  # pcm_44100 needs the Pro plan; mp3 works on Starter
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"ElevenLabs HTTP {e.code}: {e.read()[:400].decode('utf-8', 'replace')}")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "mp3", "-i", "-", wav_out], input=mp3, check=True)
 
 
 def voice(sc, out, only):
