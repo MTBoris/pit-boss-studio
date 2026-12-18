@@ -48,11 +48,19 @@ def clips(sc, out, only):
     todo = [s for s in sc["shots"] if (not only or s["id"] in only) and os.path.exists(os.path.join(out, s["id"] + ".png"))
             and not os.path.exists(os.path.join(out, s["id"] + ".mp4"))]
     budget.check(len(todo) * SECONDS * rate, f"{len(todo)} scene clips")
+    failed = []
     for s in todo:
-        omni_talk.make_clip(os.path.join(out, s["id"] + ".png"), os.path.join(out, s["id"] + ".mp4"), clip_prompt(s, cast, st), SECONDS, "720p", s["id"])
+        try:
+            omni_talk.make_clip(os.path.join(out, s["id"] + ".png"), os.path.join(out, s["id"] + ".mp4"), clip_prompt(s, cast, st), SECONDS, "720p", s["id"])
+        except SystemExit as e:  # one refused shot (refunded) must not stop the others
+            if "BUDGET" in str(e) or "402" in str(e) or e.code == 3:
+                raise
+            print("SHOT FAILED", s["id"], e, flush=True); failed.append(s["id"]); continue
         keep = os.environ.get("KEEP_CMD")  # the workflow uploads each paid clip at once
         if keep:
             subprocess.run(keep.replace("{f}", os.path.join(out, s["id"] + ".mp4")), shell=True)
+    if failed:
+        raise SystemExit(f"failed shots (not billed): {failed}")
 
 
 def sts(wav_in, wav_out, voice_id, model):

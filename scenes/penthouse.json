@@ -60,15 +60,16 @@
    "action": "Emily asks quietly, watching him closely."
   },
   {
-   "id": "s6",
+   "id": "s6b",
    "cast": [
     "kevin"
    ],
-   "frame": "Close-up of Kevin with an easy relaxed smile, eyes sliding slightly away",
+   "frame": "Medium close-up of Kevin in three-quarter view at the stone kitchen island, an easy relaxed smile, eyes sliding slightly away from his sister, skyline softly blurred behind",
    "move": "Static camera.",
    "who": "kevin",
    "line": "Home, mostly. He liked his shows.",
-   "action": "Kevin answers casually and glances away for a moment."
+   "action": "Kevin answers casually and glances away for a moment.",
+   "_why": "s6 was refused by the video model (looked like a real person's likeness)"
   },
   {
    "id": "s7",
