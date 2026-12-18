@@ -32,25 +32,40 @@ def find_video(obj):
 
 def make_clip(frame, out, prompt, seconds, resolution="720p", tag="omni"):
     """Start frame + prompt -> mp4 with native sound. Reserves rate x seconds; refunds a 4xx refusal; corrects by real length."""
-    rate = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"]["720p_per_second"]
-    if resolution != "720p":
-        raise SystemExit("only 720p is priced in config/budget.json")
+    prices = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"]
+    if f"{resolution}_per_second" not in prices:
+        raise SystemExit(f"{resolution} is not priced in config/budget.json")
+    rate = prices[f"{resolution}_per_second"]
     budget.reserve(rate * seconds, f"{tag} {os.path.basename(out)}", seconds=seconds)
     img = base64.b64encode(open(frame, "rb").read()).decode()
     mime = "image/png" if frame.lower().endswith(".png") else "image/jpeg"
     body = {"model": MODEL, "input": [{"type": "image", "mime_type": mime, "data": img}, {"type": "text", "text": prompt}],
             "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": resolution, "duration": f"{seconds}s"}}
+    resp = post(body, rate * seconds, tag)
+    global LAST_ID
+    LAST_ID = resp.get("id")
+    save_video(resp, out)
+    return correct(out, rate, seconds, tag, resp)
+
+
+LAST_ID = None  # id of the last generated interaction (an upscale can continue from it)
+
+
+def post(body, reserved, tag):
     req = urllib.request.Request(f"{API}/interactions", data=json.dumps(body).encode(), method="POST",
                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
     try:
-        resp = json.load(urllib.request.urlopen(req, timeout=900))
+        return json.load(urllib.request.urlopen(req, timeout=900))
     except urllib.error.HTTPError as e:
         msg = e.read()[:600].decode("utf-8", "replace")
         if 400 <= e.code < 500:  # refused before any work, 429 (rate limit) included: not billed
-            budget.refund(rate * seconds, f"{tag} (HTTP {e.code}, not billed)")
+            budget.refund(reserved, f"{tag} (HTTP {e.code}, not billed)")
         if e.code == 429 and "per day" in msg:
             raise SystemExit(3)  # daily request limit: stop the whole run, the rest would only fail too
         raise SystemExit(f"Omni refused: HTTP {e.code} {msg}")
+
+
+def save_video(resp, out):
     v = find_video(resp)
     if not v:
         raise SystemExit("no video in response: " + json.dumps(resp)[:600])
@@ -65,13 +80,32 @@ def make_clip(frame, out, prompt, seconds, resolution="720p", tag="omni"):
                 open(out, "wb").write(r.read()); break
             except urllib.error.HTTPError:
                 time.sleep(10)
+
+
+def correct(out, rate, seconds, tag, resp=None):
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
                                capture_output=True, text=True).stdout.strip() or 0)
     diff = rate * dur - rate * seconds
     if abs(diff) > 0.001:
         budget.record(diff, f"{tag} length correction ({dur:.1f}s actual)")
-    print(f"ok {out} {dur:.1f}s ${rate * dur:.2f}", flush=True)
+    print(f"ok {out} {dur:.1f}s ${rate * dur:.2f}" + (f" usage={json.dumps(resp.get('usage'))}" if resp and resp.get("usage") else ""), flush=True)
     return dur
+
+
+def upscale(src, out, seconds, interaction_id=None, target="720p", tag="upscale"):
+    """360p Omni clip -> 720p (task "upscale"). Uses the previous turn when its id is known, else sends the file inline."""
+    rate = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"][f"upscale_360p_to_{target}_per_second"]
+    budget.reserve(rate * seconds, f"{tag} {os.path.basename(out)}", seconds=seconds)
+    body = {"model": MODEL, "generation_config": {"video_config": {"task": "upscale"}},
+            "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": target}}
+    if interaction_id:
+        body["previous_interaction_id"] = interaction_id
+        body["input"] = [{"type": "text", "text": "Upscale this video. Keep everything exactly the same."}]
+    else:
+        body["input"] = [{"type": "video", "mime_type": "video/mp4", "data": base64.b64encode(open(src, "rb").read()).decode()}]
+    resp = post(body, rate * seconds, tag)
+    save_video(resp, out)
+    return correct(out, rate, seconds, tag, resp)
 
 
 def main():

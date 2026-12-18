@@ -80,6 +80,49 @@ def clips(sc, out, only):
         raise SystemExit(f"failed shots (not billed): {failed}")
 
 
+def restest(sc, out, only):
+    """Blind test, cheaper way: the same frame and prompt as the existing 720p clip, made at 360p and upscaled to 720p.
+    Writes ID-360.mp4, ID-up.mp4 and compare.mp4 (each shot twice, A then B, order random; the key is in compare-key.json)."""
+    import random, gemini_image, omni_talk
+    st = gemini_image.style(); cast = load(os.path.join(budget.CHARS, "cast.json"))
+    p = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"]
+    shots = [s for s in flat(sc) if s["id"] in only]
+    assert shots and all(os.path.exists(os.path.join(out, s["id"] + ".mp4")) for s in shots), "needs the existing 720p clips"
+    budget.check(sum(s["seconds"] for s in shots) * (p["360p_per_second"] + p["upscale_360p_to_720p_per_second"]), "360p+upscale test")
+    keep = os.environ.get("KEEP_CMD")
+    for s in shots:
+        low, up = os.path.join(out, s["id"] + "-360.mp4"), os.path.join(out, s["id"] + "-up.mp4")
+        if not os.path.exists(low):
+            omni_talk.make_clip(os.path.join(out, s["id"] + ".png"), low, clip_prompt(s, cast, st), s["seconds"], "360p", s["id"] + " 360p")
+            if keep: subprocess.run(keep.replace("{f}", low), shell=True)
+        if not os.path.exists(up):
+            try:
+                omni_talk.upscale(low, up, s["seconds"], omni_talk.LAST_ID, tag=s["id"] + " upscale")
+            except SystemExit as e:
+                if e.code == 3 or "BUDGET" in str(e):
+                    raise
+                print("upscale by previous turn refused, sending the file:", e, flush=True)
+                omni_talk.upscale(low, up, s["seconds"], None, tag=s["id"] + " upscale inline")
+            if keep: subprocess.run(keep.replace("{f}", up), shell=True)
+    # blind comparison: for each shot, A then B (720p as now vs 360p+upscale, order random), label burned in
+    key, parts = {}, []
+    font = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    for i, s in enumerate(shots, 1):
+        pair = [("now_720p", os.path.join(out, s["id"] + ".mp4")), ("360p_upscaled", os.path.join(out, s["id"] + "-up.mp4"))]
+        random.shuffle(pair); key[f"shot {i} ({s['id']})"] = {"A": pair[0][0], "B": pair[1][0]}
+        for label, (_, f) in zip("AB", pair):
+            n = os.path.join(out, f"cmp{i}{label}.mp4")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vf",
+                            f"scale=1920:1080:flags=lanczos,fps=24,format=yuv420p,drawtext=fontfile={font}:text='{i}{label}':x=40:y=40:fontsize=64:fontcolor=white:box=1:boxcolor=black@0.5",
+                            "-af", "aresample=48000,aformat=channel_layouts=stereo", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-b:a", "192k", n], check=True)
+            parts.append(n)
+    lst = os.path.join(out, "cmp.txt")
+    open(lst, "w").write("".join(f"file '{os.path.abspath(n)}'\n" for n in parts))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", os.path.join(out, "compare.mp4")], check=True)
+    json.dump(key, open(os.path.join(out, "compare-key.json"), "w"), indent=1)
+    print("compare", os.path.join(out, "compare.mp4"), "(key in compare-key.json, do not show before the answer)")
+
+
 def sts(wav_in, wav_out, voice_id, model):
     """ElevenLabs speech-to-speech: same timing and emotion, the character's fixed voice."""
     b = "----" + uuid.uuid4().hex
@@ -133,4 +176,4 @@ if __name__ == "__main__":
     sc = load(sys.argv[1]); out = sys.argv[2]; phase = sys.argv[3]
     only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else set()
     os.makedirs(out, exist_ok=True)
-    {"frames": frames, "clips": clips, "voice": voice}[phase](sc, out, only)
+    {"frames": frames, "clips": clips, "voice": voice, "restest": restest}[phase](sc, out, only)

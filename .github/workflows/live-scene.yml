@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       scene: {description: "Scene file", default: "scenes/penthouse.json"}
-      phase: {description: "passports (draw the ids in only), frames, clips, voice or extras (calls to subscribe + music)", default: "frames"}
+      phase: {description: "passports (draw the ids in only), frames, clips, voice, extras (calls to subscribe + music) or restest (360p+upscale blind test of the shots in only)", default: "frames"}
       only: {description: "Only these shots, e.g. s3,s5 (empty = all)", default: ""}
 permissions: {contents: write}
 concurrency: {group: paid-gemini, cancel-in-progress: false}
@@ -43,10 +43,10 @@ jobs:
       - name: Keep everything (release + review images in git)
         if: always()
         run: |
-          for f in work/scene/*.png work/scene/*.mp4 work/scene/*-voice.wav work/scene/cta*.mp3; do case "$f" in */n[0-9]*.mp4) continue;; esac; [ -f "$f" ] && gh release upload "$TAG" "$f" --clobber; done || true
+          for f in work/scene/*.png work/scene/*.mp4 work/scene/*-voice.wav work/scene/cta*.mp3 work/scene/compare-key.json; do case "$f" in */n[0-9]*.mp4|*/cmp[0-9]*.mp4) continue;; esac; [ -f "$f" ] && gh release upload "$TAG" "$f" --clobber; done || true
           mkdir -p $MEDIA
           for f in work/scene/*.png; do [ -f "$f" ] && python -c "from PIL import Image;import sys;Image.open(sys.argv[1]).convert('RGB').resize((960,540)).save(sys.argv[2],quality=85)" "$f" "$MEDIA/$(basename ${f%.png}).jpg"; done || true
-          for f in work/scene/*.mp4; do case "$f" in *-voiced.mp4|*/n[0-9]*.mp4|*/scene.mp4) continue;; esac; [ -f "$f" ] && ffmpeg -v error -y -i "$f" -vf "fps=2,scale=320:-1,tile=12x1" -frames:v 1 "$MEDIA/$(basename ${f%.mp4})-strip.jpg"; done || true
+          for f in work/scene/*.mp4; do case "$f" in *-voiced.mp4|*/n[0-9]*.mp4|*/cmp[0-9]*.mp4|*/scene.mp4|*/compare.mp4) continue;; esac; [ -f "$f" ] && ffmpeg -v error -y -i "$f" -vf "fps=2,scale=320:-1,tile=12x1" -frames:v 1 "$MEDIA/$(basename ${f%.mp4})-strip.jpg"; done || true
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: scene, if-no-files-found: ignore, retention-days: 30, path: work/scene}
