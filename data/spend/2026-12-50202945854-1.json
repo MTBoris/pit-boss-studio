@@ -1,0 +1,50 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-18T01:44:34+00:00",
+    "usd": 0.42,
+    "what": "s6b s6b.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-18T01:45:00+00:00",
+    "usd": 0.0026,
+    "what": "s6b length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-18T01:45:01+00:00",
+    "usd": 0.42,
+    "what": "s7 s7.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-18T01:45:27+00:00",
+    "usd": 0.0026,
+    "what": "s7 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-18T01:45:29+00:00",
+    "usd": 0.42,
+    "what": "s8 s8.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-18T01:45:56+00:00",
+    "usd": 0.0026,
+    "what": "s8 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-18T01:45:58+00:00",
+    "usd": 0.42,
+    "what": "s9b s9b.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-18T01:46:25+00:00",
+    "usd": 0.0026,
+    "what": "s9b length correction (6.0s actual)"
+   }
+  ]
+ }
+}
