@@ -1,0 +1,270 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-18T20:54:17+00:00",
+    "usd": 0.28,
+    "what": "k1 k1.mp4",
+    "seconds": 4
+   },
+   {
+    "t": "2026-12-18T20:54:42+00:00",
+    "usd": 0.0022,
+    "what": "k1 length correction (4.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:54:44+00:00",
+    "usd": 0.42,
+    "what": "k2 k2.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-18T20:56:12+00:00",
+    "usd": 0.0026,
+    "what": "k2 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:56:14+00:00",
+    "usd": 0.49,
+    "what": "k3 k3.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-18T20:56:38+00:00",
+    "usd": 0.0028,
+    "what": "k3 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:56:40+00:00",
+    "usd": 0.35,
+    "what": "k4 k4.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-18T20:57:08+00:00",
+    "usd": 0.0024,
+    "what": "k4 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:57:10+00:00",
+    "usd": 0.56,
+    "what": "k5 k5.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-18T20:57:36+00:00",
+    "usd": 0.003,
+    "what": "k5 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:57:37+00:00",
+    "usd": 0.49,
+    "what": "k6 k6.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-18T20:58:02+00:00",
+    "usd": 0.0028,
+    "what": "k6 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:58:03+00:00",
+    "usd": 0.21,
+    "what": "k7 k7.mp4",
+    "seconds": 3
+   },
+   {
+    "t": "2026-12-18T20:58:24+00:00",
+    "usd": 0.0021,
+    "what": "k7 length correction (3.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:58:25+00:00",
+    "usd": 0.28,
+    "what": "h1 h1.mp4",
+    "seconds": 4
+   },
+   {
+    "t": "2026-12-18T20:58:51+00:00",
+    "usd": 0.0022,
+    "what": "h1 length correction (4.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:58:52+00:00",
+    "usd": 0.35,
+    "what": "h1b h1b.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-18T20:59:12+00:00",
+    "usd": 0.0024,
+    "what": "h1b length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:59:13+00:00",
+    "usd": 0.35,
+    "what": "h2 h2.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-18T20:59:42+00:00",
+    "usd": 0.0024,
+    "what": "h2 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-18T20:59:43+00:00",
+    "usd": 0.42,
+    "what": "h2b h2b.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-18T21:00:07+00:00",
+    "usd": 0.0026,
+    "what": "h2b length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:00:09+00:00",
+    "usd": 0.35,
+    "what": "h2c h2c.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-18T21:00:30+00:00",
+    "usd": 0.0024,
+    "what": "h2c length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:00:31+00:00",
+    "usd": 0.56,
+    "what": "h3 h3.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-18T21:01:05+00:00",
+    "usd": 0.003,
+    "what": "h3 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:01:07+00:00",
+    "usd": 0.49,
+    "what": "h4 h4.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-18T21:01:38+00:00",
+    "usd": 0.0028,
+    "what": "h4 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:01:40+00:00",
+    "usd": 0.28,
+    "what": "h5 h5.mp4",
+    "seconds": 4
+   },
+   {
+    "t": "2026-12-18T21:02:02+00:00",
+    "usd": 0.0022,
+    "what": "h5 length correction (4.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:02:03+00:00",
+    "usd": 0.49,
+    "what": "h6 h6.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-18T21:02:26+00:00",
+    "usd": 0.0028,
+    "what": "h6 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:02:28+00:00",
+    "usd": 0.56,
+    "what": "h7 h7.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-18T21:02:52+00:00",
+    "usd": 0.003,
+    "what": "h7 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:02:54+00:00",
+    "usd": 0.35,
+    "what": "h8 h8.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-18T21:03:23+00:00",
+    "usd": 0.0024,
+    "what": "h8 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:03:25+00:00",
+    "usd": 0.35,
+    "what": "d1 d1.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-18T21:03:49+00:00",
+    "usd": 0.0024,
+    "what": "d1 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:03:51+00:00",
+    "usd": 0.56,
+    "what": "d2 d2.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-18T21:04:22+00:00",
+    "usd": 0.003,
+    "what": "d2 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:04:24+00:00",
+    "usd": 0.35,
+    "what": "d3 d3.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-18T21:04:46+00:00",
+    "usd": 0.0024,
+    "what": "d3 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:04:48+00:00",
+    "usd": 0.63,
+    "what": "d4 d4.mp4",
+    "seconds": 9
+   },
+   {
+    "t": "2026-12-18T21:05:17+00:00",
+    "usd": 0.0017,
+    "what": "d4 length correction (9.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:05:19+00:00",
+    "usd": 0.56,
+    "what": "d5 d5.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-18T21:05:45+00:00",
+    "usd": 0.003,
+    "what": "d5 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-18T21:05:46+00:00",
+    "usd": 0.56,
+    "what": "d6 d6.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-18T21:05:47+00:00",
+    "usd": -0.56,
+    "what": "refund d6 (HTTP 429, not billed)"
+   }
+  ]
+ }
+}
