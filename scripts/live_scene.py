@@ -18,13 +18,30 @@ def load(path):
     return json.load(open(path, encoding="utf-8"))
 
 
+def flat(sc):
+    """A scene file has one place ("shots"), or a film file has several scenes ("scenes": [{place, light, wardrobe, shots}]).
+    Every shot gets its place, light, clothing and length; a shot may override place/light."""
+    groups = sc["scenes"] if "scenes" in sc else [sc]
+    out = []
+    for g in groups:
+        for s in g["shots"]:
+            s = dict(s)
+            s["place"] = s.get("place", g.get("place")); s["light"] = s.get("light", g.get("light", ""))
+            s["wardrobe"] = {**g.get("wardrobe", {}), **s.get("wardrobe", {})}
+            s["seconds"] = s.get("seconds", g.get("seconds", SECONDS)); s["scene"] = g.get("id", "")
+            out.append(s)
+    ids = [s["id"] for s in out]
+    assert len(ids) == len(set(ids)), "shot ids must be unique"
+    return out
+
+
 def frames(sc, out, only):
     import gemini_image, images
     st = gemini_image.style(); cast = load(os.path.join(budget.CHARS, "cast.json"))
-    todo = [s for s in sc["shots"] if (not only or s["id"] in only) and not os.path.exists(os.path.join(out, s["id"] + ".png"))]
+    todo = [s for s in flat(sc) if (not only or s["id"] in only) and not os.path.exists(os.path.join(out, s["id"] + ".png"))]
     budget.check(len(todo) * budget.image_price(st["image_model"], st["image_size"], "standard"), f"{len(todo)} scene frames")
     for s in todo:
-        spec = {"prompt": f"{s['frame']}. Light: {sc['light']}.", "cast": s["cast"], "place": sc["place"]}
+        spec = {"prompt": f"{s['frame']}. Light: {s['light']}.", "cast": s["cast"], "place": s["place"], "wardrobe": s["wardrobe"]}
         refs, names = images.refs_for(spec, cast)
         gemini_image.generate(os.path.join(out, s["id"] + ".png"), images.prompt_for(spec, cast, st, names), refs, tag=s["id"])
 
@@ -37,7 +54,7 @@ def clip_prompt(s, cast, st):
     else:
         p += "Nobody speaks. "
     p += (f"{st['animate_lead']} Natural subtle movement, realistic hands and faces, no morphing. "
-          f"No music, no narration, only quiet room sound ({s.get('sound', 'quiet penthouse room tone')}). No text on screen.")
+          f"No music, no narration, only natural sound ({s.get('sound', 'quiet room tone')}). No text on screen.")
     return p
 
 
@@ -45,13 +62,13 @@ def clips(sc, out, only):
     import gemini_image, omni_talk
     st = gemini_image.style(); cast = load(os.path.join(budget.CHARS, "cast.json"))
     rate = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"]["720p_per_second"]
-    todo = [s for s in sc["shots"] if (not only or s["id"] in only) and os.path.exists(os.path.join(out, s["id"] + ".png"))
+    todo = [s for s in flat(sc) if (not only or s["id"] in only) and os.path.exists(os.path.join(out, s["id"] + ".png"))
             and not os.path.exists(os.path.join(out, s["id"] + ".mp4"))]
-    budget.check(len(todo) * SECONDS * rate, f"{len(todo)} scene clips")
+    budget.check(sum(s["seconds"] for s in todo) * rate, f"{len(todo)} scene clips")
     failed = []
     for s in todo:
         try:
-            omni_talk.make_clip(os.path.join(out, s["id"] + ".png"), os.path.join(out, s["id"] + ".mp4"), clip_prompt(s, cast, st), SECONDS, "720p", s["id"])
+            omni_talk.make_clip(os.path.join(out, s["id"] + ".png"), os.path.join(out, s["id"] + ".mp4"), clip_prompt(s, cast, st), s["seconds"], "720p", s["id"])
         except SystemExit as e:  # one refused shot (refunded) must not stop the others
             if "BUDGET" in str(e) or "402" in str(e) or e.code == 3:
                 raise
@@ -85,7 +102,9 @@ def sts(wav_in, wav_out, voice_id, model):
 def voice(sc, out, only):
     cfg = load(os.path.join(budget.ROOT, "config", "voices.json"))["elevenlabs"]
     parts = []
-    for s in sc["shots"]:
+    for s in flat(sc):
+        if only and s["id"] not in only:
+            continue
         v = os.path.join(out, s["id"] + ".mp4")
         if not os.path.exists(v):
             print("missing", v); continue

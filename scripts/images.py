@@ -31,8 +31,13 @@ def refs_for(spec, cast):
 def prompt_for(spec, cast, st, names):
     who = "; ".join(f"{cast['characters'][c]['name']}: {cast['characters'][c]['look']}" for c in names)
     p = [st["style"], "", "SCENE: " + spec["prompt"]]
+    wear = spec.get("wardrobe") or {}
     if names:
-        p.append("CHARACTERS (match the reference portraits exactly: same face, hair, age, outfit): " + who)
+        what = "same face, hair and age" if wear else "same face, hair, age, outfit"
+        p.append(f"CHARACTERS (match the reference portraits exactly: {what}): " + who)
+        worn = "; ".join(f"{cast['characters'][c]['name']}: {wear[c]}" for c in names if c in wear)
+        if worn:
+            p.append("CLOTHING IN THIS SCENE (use this instead of the clothing in the portraits): " + worn)
         p.append("Only these characters have visible faces; anyone else is out of focus, from behind or out of frame.")
     if spec.get("place"):
         p.append("LOCATION (match the last reference image): " + cast["places"][spec["place"]])

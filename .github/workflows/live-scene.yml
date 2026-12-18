@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       scene: {description: "Scene file", default: "scenes/penthouse.json"}
-      phase: {description: "kevin (redraw Kevin passport), frames, clips or voice", default: "frames"}
+      phase: {description: "passports (draw the ids in only), frames, clips or voice", default: "frames"}
       only: {description: "Only these shots, e.g. s3,s5 (empty = all)", default: ""}
 permissions: {contents: write}
 concurrency: {group: paid-gemini, cancel-in-progress: false}
@@ -22,17 +22,17 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install --quiet pillow
       - name: Release storage for this scene (paid files are never lost)
         run: |
-          TAG="store-scene-$(basename ${{ inputs.scene }} .json)"; echo "TAG=$TAG" >> $GITHUB_ENV
+          NAME="$(basename ${{ inputs.scene }} .json)"; TAG="store-scene-$NAME"; echo "TAG=$TAG" >> $GITHUB_ENV; echo "MEDIA=tests_media/$NAME" >> $GITHUB_ENV
           echo "OUT=work/scene" >> $GITHUB_ENV; mkdir -p work/scene
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Scene files $TAG" --notes "Paid frames and clips." --prerelease
           gh release download "$TAG" -D work/scene --pattern "*" 2>/dev/null || echo "nothing stored yet"
           ls -la work/scene
       - run: python scripts/budget.py status
-      - name: Redraw Kevin passport (scar)
-        if: inputs.phase == 'kevin'
-        run: python scripts/passports.py kevin
+      - name: Draw passports (ids from "only")
+        if: inputs.phase == 'passports'
+        run: python scripts/passports.py $(echo "${{ inputs.only }}" | tr ',' ' ')
       - name: Run phase
-        if: inputs.phase != 'kevin'
+        if: inputs.phase != 'passports'
         env: {KEEP_CMD: "gh release upload ${{ env.TAG }} {f} --clobber"}
         run: |
           O=""; [ -n "${{ inputs.only }}" ] && O="--only ${{ inputs.only }}"
@@ -40,14 +40,14 @@ jobs:
       - name: Keep everything (release + review images in git)
         if: always()
         run: |
-          for f in work/scene/s*.png work/scene/s*.mp4 work/scene/scene.mp4 work/scene/*-voice.wav; do [ -f "$f" ] && gh release upload "$TAG" "$f" --clobber; done || true
-          mkdir -p tests_media/scene
-          for f in work/scene/s*.png; do [ -f "$f" ] && python -c "from PIL import Image;import sys;Image.open(sys.argv[1]).convert('RGB').resize((960,540)).save(sys.argv[2],quality=85)" "$f" "tests_media/scene/$(basename ${f%.png}).jpg"; done || true
-          for f in work/scene/s*.mp4; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -vf "fps=2,scale=320:-1,tile=12x1" -frames:v 1 "tests_media/scene/$(basename ${f%.mp4})-strip.jpg"; done || true
+          for f in work/scene/*.png work/scene/*.mp4 work/scene/*-voice.wav; do case "$f" in */n[0-9]*.mp4) continue;; esac; [ -f "$f" ] && gh release upload "$TAG" "$f" --clobber; done || true
+          mkdir -p $MEDIA
+          for f in work/scene/*.png; do [ -f "$f" ] && python -c "from PIL import Image;import sys;Image.open(sys.argv[1]).convert('RGB').resize((960,540)).save(sys.argv[2],quality=85)" "$f" "$MEDIA/$(basename ${f%.png}).jpg"; done || true
+          for f in work/scene/*.mp4; do case "$f" in *-voiced.mp4|*/n[0-9]*.mp4|*/scene.mp4) continue;; esac; [ -f "$f" ] && ffmpeg -v error -y -i "$f" -vf "fps=2,scale=320:-1,tile=12x1" -frames:v 1 "$MEDIA/$(basename ${f%.mp4})-strip.jpg"; done || true
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: scene, if-no-files-found: ignore, retention-days: 30, path: work/scene}
       - if: always()
-        run: bash scripts/git_save.sh "Scene ${{ inputs.phase }}" tests_media/scene characters_photo data/spend
+        run: bash scripts/git_save.sh "Scene ${{ inputs.phase }}" $MEDIA characters_photo data/spend
       - run: python scripts/budget.py status
         if: always()

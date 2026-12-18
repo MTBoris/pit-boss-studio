@@ -55,12 +55,17 @@
   "lawyer": {
    "name": "Mr. Whitmore",
    "role": "Richard Carver's senior family attorney, 64",
-   "look": "white American man, 64, about 183 cm, lean; long narrow face, sharp nose, light blue eyes; silver thinning hair with a receding hairline; thin metal-rimmed glasses; impeccable dark navy suit, white shirt, restrained silk tie, a leather briefcase; methodical, professionally reserved expression"
+   "look": "white American man, 64, about 183 cm, very lean; a long narrow face with hollow cheeks and thin lips, a sharp slightly hooked nose, small light blue eyes; a high bald forehead with a strongly receding hairline, the remaining silver hair cut very short at the sides; thin rectangular metal-rimmed glasses always on; clean-shaven; impeccable dark navy suit, white shirt, restrained silk tie, a leather briefcase; methodical, professionally reserved expression. He must NOT look like Richard Carver: different face shape, nose, hair and eyes"
   },
   "doctor": {
    "name": "Dr. Alan Marsh",
    "role": "Richard's personal physician, 59, male",
    "look": "white American man, 59, about 177 cm, average build, slightly stooped; broad kind face with pronounced wrinkles, visible bags under the eyes and lines between the brows; attentive dark brown eyes; short graying hair; short gray beard; white or light-blue doctor's coat over a calm shirt, dark trousers, no name tag text; calm, compassionate, careful expression"
+  },
+  "judge": {
+   "name": "Judge Eleanor Hayes",
+   "role": "probate judge of the county court, 63",
+   "look": "white American woman, 63, about 168 cm, slim; an oval face with fine wrinkles, calm intelligent hazel eyes, a straight nose; short silver-gray hair in a neat chin-length bob; small pearl earrings; black judicial robe over a white collar; composed, fair, attentive expression"
   }
  },
  "places": {
@@ -91,6 +96,7 @@
   "henry",
   "dale",
   "lawyer",
-  "doctor"
+  "doctor",
+  "judge"
  ]
 }

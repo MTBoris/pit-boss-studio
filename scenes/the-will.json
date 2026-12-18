@@ -1,0 +1,95 @@
+{
+ "_note": "THE WILL, dialogue film v2 (Boris 'да' 2026-12-18, ~$24). Script: /mnt/project-files/pit-boss/photo-version/the-will-film-v2.md. The penthouse scene is reused from scenes/penthouse.json. Every speaking shot: the speaker faces the camera at least three-quarter, medium or medium close-up (Omni refused a tight close-up of Kevin as a real-person likeness).",
+ "scenes": [
+  {"id": "A", "place": "law_firm", "light": "soft overcast October daylight from the tall city windows",
+   "wardrobe": {"emily": "soft camel cashmere coat open over a cream knit sweater, small delicate silver necklace, hair loose",
+                "kevin": "charcoal suit, white shirt, dark navy tie, gold mechanical watch",
+                "josh": "brown wool jacket over a navy sweater, open-collar shirt",
+                "lawyer": "dark gray suit, white shirt, silver silk tie, thin metal glasses"},
+   "shots": [
+    {"id": "a1", "seconds": 4, "cast": ["lawyer", "emily", "josh", "kevin"], "frame": "Wide shot of the long walnut conference table: Mr. Whitmore at the head opening a leather folder, Emily and Josh seated together on one side, Kevin seated alone on the other side; through the glass wall an assistant walks past", "move": "Slow push in.", "action": "Whitmore opens the folder and takes out the document; the others wait in silence; the assistant walks by behind the glass.", "sound": "quiet office, paper rustle"},
+    {"id": "a2", "cast": ["lawyer"], "frame": "Medium close-up of Mr. Whitmore at the head of the table holding a signed document, facing the camera slightly three-quarter, city windows behind him", "move": "Static camera, very slight drift.", "who": "lawyer", "line": "Richard signed this will on Wednesday, June tenth. At two-thirty.", "action": "Whitmore reads from the document, then looks up over his glasses."},
+    {"id": "a3", "cast": ["lawyer"], "frame": "Medium shot of Mr. Whitmore lowering the document onto the table, facing the camera three-quarter", "move": "Slow push in.", "who": "lawyer", "line": "Everything goes to Kevin. The company. The house. All of it.", "action": "Whitmore puts the paper down and folds his hands on it."},
+    {"id": "a4", "cast": ["emily", "josh"], "frame": "Medium close-up of Emily seated at the table, Josh beside her slightly out of focus, she faces the camera three-quarter, stunned", "move": "Static camera, slight handheld.", "who": "emily", "line": "That's not possible. The old will split it equally.", "action": "Emily leans forward in disbelief; Josh puts a hand on her arm."},
+    {"id": "a5", "cast": ["kevin"], "frame": "Medium shot of Kevin seated across the table, leaning back calmly, facing the camera three-quarter, city windows behind", "move": "Static camera.", "who": "kevin", "line": "Dad made his choice, Em. Don't make this ugly.", "action": "Kevin speaks calmly with a formal smile and adjusts his cufflink."},
+    {"id": "a6", "seconds": 4, "cast": ["emily"], "frame": "Medium close-up of Emily, her eyes moving as she realizes something, facing the camera three-quarter", "move": "Very slow push in.", "who": "emily", "line": "Wednesday at two-thirty...", "action": "Emily whispers to herself, almost silently, her eyes narrowing."}
+   ]},
+  {"id": "B", "light": "bright sunny June midday, summer colors", "seconds": 6,
+   "wardrobe": {"emily": "cream silk blouse and a soft sage cardigan, hair loose",
+                "richard": "navy cashmere cardigan over an open-collar light-blue shirt, an old steel mechanical wristwatch"},
+   "shots": [
+    {"id": "b1", "seconds": 4, "place": "coastal_road", "cast": [], "frame": "Wide shot of a dark luxury SUV without any badges driving along the two-lane coastal road, stone walls, mature trees and sparkling sea beside it", "move": "Slow pan following the car.", "action": "The car drives past along the coast; leaves move in the wind.", "sound": "car passing, sea breeze"},
+    {"id": "b2", "place": "coastal_road", "cast": ["emily", "richard"], "frame": "Inside the car, front two-shot through the windshield: Emily driving, her father Richard in the passenger seat, the sunny coast passing in the side windows", "move": "Static camera mounted on the car hood.", "who": "richard", "line": "Two-thirty sharp. Marsh hates it when I'm late.", "action": "Richard taps his old wristwatch and smiles at Emily; she smiles at the road.", "sound": "quiet car interior"},
+    {"id": "b3", "place": "bakery", "cast": ["richard", "emily"], "frame": "Medium shot at the bakery's glass display case of pastries: Richard pointing at a tray of small lemon tarts, Emily beside him, a baker behind the counter seen from behind and customers out of focus", "move": "Slow push in.", "who": "richard", "line": "One lemon tart. And don't tell the doctor.", "action": "Richard points at the lemon tarts and winks at Emily; the baker reaches for a tart; customers move in the background.", "sound": "bakery chatter, door bell"},
+    {"id": "b4", "place": "bakery", "cast": ["emily"], "frame": "Medium close-up of Emily in the bakery laughing warmly, facing the camera three-quarter, soft sunny window light", "move": "Static camera, slight handheld.", "who": "emily", "line": "Every Wednesday, Dad. Every single one.", "action": "Emily laughs and shakes her head affectionately.", "sound": "bakery chatter"}
+   ]},
+  {"id": "C", "place": "study", "light": "October evening, warm desk lamps, deep blue dusk over the ocean in the windows",
+   "wardrobe": {"emily": "cream cable-knit sweater, hair tied back loosely",
+                "josh": "navy crew-neck sweater over a collared shirt",
+                "henry": "charcoal suit, white shirt, dark tie, dark waistcoat",
+                "margaret": "dark cardigan over a light blouse, dark trousers"},
+   "shots": [
+    {"id": "c1", "seconds": 4, "cast": ["emily"], "frame": "Wide shot of Richard's dark walnut study in the evening: Emily stepping in through the door, desk lamps on, ocean at dusk beyond the windows", "move": "Slow push in.", "action": "Emily walks slowly to her father's desk and touches the back of his leather chair.", "sound": "quiet house, clock ticking"},
+    {"id": "c2", "seconds": 4, "cast": ["emily"], "frame": "Close insert from above: Emily's hand opening a leather desk diary on the walnut desk next to reading glasses; the handwriting on the page is soft and not readable", "move": "Static camera from above.", "action": "Her fingers turn pages and stop on one page.", "sound": "pages turning, clock ticking"},
+    {"id": "c3", "cast": ["emily"], "frame": "Medium shot of Emily at the desk holding the open diary, looking up toward the camera three-quarter, lamp light on her face", "move": "Very slow push in.", "who": "emily", "line": "June tenth. He was with Dr. Marsh. With me.", "action": "Emily speaks quietly, holding the diary."},
+    {"id": "c4", "cast": ["josh"], "frame": "Medium shot of Josh standing in the study doorway, facing the camera three-quarter", "move": "Static camera.", "who": "josh", "line": "Then Kevin's will is a lie. Who stamped it?", "action": "Josh steps into the room, serious."},
+    {"id": "c5", "cast": ["henry"], "frame": "Medium shot of Henry the butler standing just inside the study door with perfect posture, facing the camera three-quarter", "move": "Static camera.", "who": "henry", "line": "Forgive me. Mr. Kevin was here the night of the funeral.", "action": "Henry speaks quietly and formally, hands behind his back."},
+    {"id": "c6", "cast": ["margaret", "henry"], "frame": "Medium shot of Margaret the housekeeper beside Henry in the doorway, she faces the camera three-quarter, worried", "move": "Static camera, slight handheld.", "who": "margaret", "line": "He asked me where your father kept his signed letters.", "action": "Margaret twists her hands nervously while she speaks; Henry stays still."}
+   ]},
+  {"id": "D", "place": "notary_office", "light": "flat fluorescent office light mixed with gray daylight from the street window",
+   "wardrobe": {"emily": "powder-blue fine sweater under an ivory cashmere coat, hair loose",
+                "dale": "conservative dark suit, light shirt, plain tie, small rectangular reading glasses"},
+   "shots": [
+    {"id": "d1", "seconds": 4, "cast": ["dale", "emily"], "frame": "Wide shot of the small notary office: Dale standing up behind his wooden desk as Emily walks in from the door", "move": "Slow push in.", "action": "Dale stands up quickly and adjusts his glasses; Emily walks in.", "sound": "street traffic outside, fluorescent hum"},
+    {"id": "d2", "cast": ["emily"], "frame": "Medium shot of Emily standing in front of the desk, facing the camera three-quarter, calm and firm", "move": "Static camera.", "who": "emily", "line": "You notarized my father's will. June tenth. Two-thirty.", "action": "Emily speaks evenly, looking straight at Dale."},
+    {"id": "d3", "cast": ["dale"], "frame": "Medium shot of Dale behind his desk with a thick ledger in front of him, facing the camera three-quarter, nervous", "move": "Static camera, slight handheld.", "who": "dale", "line": "Everything's in order, Ms. Carver. Always in order here.", "action": "Dale talks too fast and pats the closed ledger."},
+    {"id": "d4", "seconds": 4, "cast": ["kevin", "dale"], "frame": "Close shot of a framed old high-school football team photo hanging on the office wall: two teenage boys in the front row in jerseys, young versions of Dale and Kevin, faded colors", "move": "Slow push in toward the photo.", "action": "The camera moves closer to the framed photo.", "sound": "fluorescent hum"},
+    {"id": "d5", "cast": ["emily"], "frame": "Medium close-up of Emily glancing from the wall back to Dale, facing the camera three-quarter", "move": "Static camera.", "who": "emily", "line": "You played football with my brother.", "action": "Emily turns her eyes from the photo to Dale."},
+    {"id": "d6", "cast": ["dale"], "frame": "Medium shot of Dale rubbing his hands and looking away from the camera, sweating slightly", "move": "Very slow push in.", "who": "dale", "line": "That... was a long time ago.", "action": "Dale rubs his hands and avoids her eyes."}
+   ]},
+  {"id": "G", "light": "clean soft daylight, pale walls",
+   "wardrobe": {"emily": "ivory cashmere coat over a soft sage sweater, hair loose",
+                "doctor": "light-blue medical coat over a calm checked shirt"},
+   "shots": [
+    {"id": "g1", "seconds": 4, "place": "clinic", "cast": [], "frame": "Wide shot of the quiet private clinic reception: light wood, glass partitions, a nurse in scrubs crossing with a folder, a receptionist at the desk", "move": "Slow lateral dolly.", "action": "The nurse crosses the frame; the receptionist answers a phone.", "sound": "quiet clinic, soft phone ring"},
+    {"id": "g2", "place": "clinic_room", "cast": ["doctor"], "frame": "Medium shot of Dr. Marsh at his desk in his consultation room, facing the camera three-quarter, a medical record folder open", "move": "Static camera.", "who": "doctor", "line": "Your father never missed a Wednesday. Not in three years.", "action": "Dr. Marsh closes the folder gently and looks up with warmth."},
+    {"id": "g3", "place": "clinic_room", "cast": ["emily"], "frame": "Medium close-up of Emily seated across the doctor's desk, facing the camera three-quarter, hopeful", "move": "Static camera, slight handheld.", "who": "emily", "line": "Will you say that in court?", "action": "Emily leans forward a little."},
+    {"id": "g4", "place": "clinic_room", "cast": ["doctor"], "frame": "Medium close-up of Dr. Marsh, facing the camera three-quarter, calm and certain", "move": "Very slow push in.", "who": "doctor", "line": "I keep records, Emily. To the minute.", "action": "Dr. Marsh nods slowly."}
+   ]},
+  {"id": "H", "place": "shipyard", "light": "cold industrial hall lighting with gray November daylight from the open water side",
+   "wardrobe": {"kevin": "midnight-blue suit, white shirt with open collar, no tie, gold mechanical watch, a white hard hat held in one hand"},
+   "shots": [
+    {"id": "h1", "seconds": 4, "cast": [], "frame": "Wide shot of the vast shipbuilding hall: a 70-meter superyacht under construction on scaffolding, overhead cranes, technicians working, sparks of welding", "move": "Slow crane up.", "action": "Workers move along the scaffolding; a crane hook travels across the hall; welding sparks.", "sound": "industrial hall, distant welding and machinery"},
+    {"id": "h2", "cast": ["kevin"], "frame": "Medium shot of Kevin walking along the hall floor with the yacht hull behind him, phone to his ear, facing the camera three-quarter", "move": "Tracking shot moving backward in front of him.", "who": "kevin", "line": "Relax, Dale. It's my word against hers.", "action": "Kevin walks and talks into the phone, irritated but controlled; workers pass behind him.", "sound": "industrial hall"}
+   ]},
+  {"id": "I", "place": "courtroom", "light": "ordinary November daylight through tall courtroom windows, subdued colors",
+   "wardrobe": {"emily": "ivory dress under a soft camel coat, small silver necklace, hair loose",
+                "kevin": "dark gray suit, white shirt, dark tie, gold mechanical watch",
+                "josh": "gray wool jacket over a navy sweater",
+                "lawyer": "navy suit, white shirt, restrained tie, thin metal glasses",
+                "doctor": "charcoal jacket over a light shirt, no tie",
+                "dale": "conservative dark suit, light shirt, plain tie, small rectangular reading glasses",
+                "judge": "black judicial robe over a white collar, small pearl earrings"},
+   "shots": [
+    {"id": "i1", "seconds": 4, "place": "courthouse", "cast": [], "frame": "Wide shot of the pale stone county courthouse with broad entrance steps, people in coats going up the steps", "move": "Slow tilt up.", "action": "People walk up the steps and in through the doors; a flag moves in the wind.", "sound": "street, wind"},
+    {"id": "i2", "seconds": 4, "cast": ["judge"], "frame": "Wide shot of the courtroom: the judge at the elevated bench, wooden benches full of people, the witness stand empty", "move": "Slow push in toward the bench.", "action": "People settle on the benches; the judge puts on her glasses.", "sound": "courtroom murmur"},
+    {"id": "i3", "cast": ["lawyer"], "frame": "Medium shot of Mr. Whitmore standing near the witness stand, facing the camera three-quarter", "move": "Static camera.", "who": "lawyer", "line": "Dr. Marsh, where was Richard Carver on June tenth, at two-thirty?", "action": "Whitmore asks the question precisely, holding a folder."},
+    {"id": "i4", "cast": ["doctor"], "frame": "Medium close-up of Dr. Marsh seated at the witness stand, facing the camera three-quarter", "move": "Very slow push in.", "who": "doctor", "line": "In my examination room. Until three-fifteen.", "action": "Dr. Marsh answers calmly, a printed record in his hand."},
+    {"id": "i5", "cast": ["doctor"], "frame": "Medium shot of Dr. Marsh at the witness stand, glancing toward the benches, facing the camera three-quarter", "move": "Static camera.", "who": "doctor", "line": "His daughter drove him. She always did.", "action": "Dr. Marsh looks warmly toward Emily on the benches."},
+    {"id": "i6", "seconds": 4, "cast": ["kevin"], "frame": "Medium shot of Kevin seated at the respondent's table, facing the camera three-quarter, tense", "move": "Static camera.", "action": "Kevin's right hand goes up and tugs at his shirt collar; he swallows. Nobody speaks.", "sound": "courtroom murmur"},
+    {"id": "i7", "cast": ["lawyer"], "frame": "Medium shot of Mr. Whitmore turning toward the witness stand, facing the camera three-quarter", "move": "Static camera.", "who": "lawyer", "line": "Mr. Pruitt. Who brought you the signed papers?", "action": "Whitmore asks firmly, holding up a document."},
+    {"id": "i8", "cast": ["dale"], "frame": "Medium close-up of Dale at the witness stand, facing the camera three-quarter, pale and breaking", "move": "Very slow push in.", "who": "dale", "line": "Kevin did. He said Richard was too sick to come.", "action": "Dale takes off his glasses and confesses, his voice shaking."},
+    {"id": "i9", "cast": ["judge"], "frame": "Medium shot of the judge at the elevated bench, facing the camera three-quarter", "move": "Static camera, low angle.", "who": "judge", "line": "This will is set aside. The twenty-nineteen will stands.", "action": "The judge speaks firmly and closes the file."},
+    {"id": "i10", "cast": ["kevin", "emily"], "frame": "Medium two-shot in the emptying courtroom after the hearing: Kevin standing in front of Emily by the benches, Kevin facing the camera three-quarter, Emily in profile", "move": "Static camera, slight handheld.", "who": "kevin", "line": "Em... I'm sorry.", "action": "Kevin speaks quietly, unable to hold her eyes; people leave in the background."},
+    {"id": "i11", "cast": ["emily", "kevin"], "frame": "Medium close-up of Emily over Kevin's shoulder, Emily facing the camera three-quarter, eyes wet but steady", "move": "Very slow push in.", "who": "emily", "line": "Dad forgave you a hundred times. I'm not Dad.", "action": "Emily speaks calmly, then turns and walks away."}
+   ]},
+  {"id": "J", "place": "bakery", "light": "warm late-afternoon November light through the big front windows",
+   "wardrobe": {"emily": "soft sage sweater under the camel coat, hair loose",
+                "josh": "navy sweater, brown wool jacket"},
+   "shots": [
+    {"id": "j1", "seconds": 4, "cast": ["emily", "josh"], "frame": "Wide shot of the cozy bakery: Emily and Josh coming in through the front door, the bell above it, customers at tables", "move": "Slow push in.", "action": "Emily and Josh walk in holding hands; customers chat at the tables.", "sound": "door bell, bakery chatter"},
+    {"id": "j2", "cast": ["emily"], "frame": "Medium shot of Emily at the glass display case with lemon tarts, facing the camera three-quarter, smiling through tears", "move": "Static camera, slight handheld.", "who": "emily", "line": "One lemon tart. And don't tell the doctor.", "action": "Emily smiles warmly and points at the lemon tarts.", "sound": "bakery chatter"},
+    {"id": "j3", "seconds": 4, "cast": ["emily", "josh"], "frame": "Medium two-shot of Emily and Josh at a window table with a lemon tart between them, the sea visible down the street", "move": "Slow push out.", "action": "Emily takes a bite and smiles at Josh; he squeezes her hand. Nobody speaks.", "sound": "bakery chatter"}
+   ]}
+ ]
+}
