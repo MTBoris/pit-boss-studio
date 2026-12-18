@@ -46,8 +46,10 @@ def make_clip(frame, out, prompt, seconds, resolution="720p", tag="omni"):
         resp = json.load(urllib.request.urlopen(req, timeout=900))
     except urllib.error.HTTPError as e:
         msg = e.read()[:600].decode("utf-8", "replace")
-        if 400 <= e.code < 500 and e.code != 429:
+        if 400 <= e.code < 500:  # refused before any work, 429 (rate limit) included: not billed
             budget.refund(rate * seconds, f"{tag} (HTTP {e.code}, not billed)")
+        if e.code == 429 and "per day" in msg:
+            raise SystemExit(3)  # daily request limit: stop the whole run, the rest would only fail too
         raise SystemExit(f"Omni refused: HTTP {e.code} {msg}")
     v = find_video(resp)
     if not v:
