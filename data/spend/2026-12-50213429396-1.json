@@ -1,0 +1,342 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-18T02:59:34+00:00",
+    "usd": 0.0504,
+    "what": "image a1",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:00:15+00:00",
+    "usd": 0.0504,
+    "what": "image a2",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:00:48+00:00",
+    "usd": 0.0504,
+    "what": "image a3",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:01:16+00:00",
+    "usd": 0.0504,
+    "what": "image a4",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:01:54+00:00",
+    "usd": 0.0504,
+    "what": "image a5",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:02:25+00:00",
+    "usd": 0.0504,
+    "what": "image a6",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:02:56+00:00",
+    "usd": 0.0504,
+    "what": "image b1",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:03:23+00:00",
+    "usd": 0.0504,
+    "what": "image b2",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:03:59+00:00",
+    "usd": 0.0504,
+    "what": "image b3",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:04:32+00:00",
+    "usd": 0.0504,
+    "what": "image b4",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:05:05+00:00",
+    "usd": 0.0504,
+    "what": "image c1",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:05:33+00:00",
+    "usd": 0.0504,
+    "what": "image c2",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:06:04+00:00",
+    "usd": 0.0504,
+    "what": "image c3",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:06:34+00:00",
+    "usd": 0.0504,
+    "what": "image c4",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:07:52+00:00",
+    "usd": 0.0504,
+    "what": "image c5",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:08:24+00:00",
+    "usd": 0.0504,
+    "what": "image c6",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:09:03+00:00",
+    "usd": 0.0504,
+    "what": "image d1",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:09:35+00:00",
+    "usd": 0.0504,
+    "what": "image d2",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:10:02+00:00",
+    "usd": 0.0504,
+    "what": "image d3",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:10:36+00:00",
+    "usd": 0.0504,
+    "what": "image d4",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:11:16+00:00",
+    "usd": 0.0504,
+    "what": "image d5",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:11:47+00:00",
+    "usd": 0.0504,
+    "what": "image d6",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:12:15+00:00",
+    "usd": 0.0504,
+    "what": "image g1",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:12:38+00:00",
+    "usd": 0.0504,
+    "what": "image g2",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:13:07+00:00",
+    "usd": 0.0504,
+    "what": "image g3",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:13:32+00:00",
+    "usd": 0.0504,
+    "what": "image g4",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:13:59+00:00",
+    "usd": 0.0504,
+    "what": "image h1",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:14:21+00:00",
+    "usd": 0.0504,
+    "what": "image h2",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:14:47+00:00",
+    "usd": 0.0504,
+    "what": "image i1",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:15:11+00:00",
+    "usd": 0.0504,
+    "what": "image i2",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:15:35+00:00",
+    "usd": 0.0504,
+    "what": "image i3",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:16:02+00:00",
+    "usd": 0.0504,
+    "what": "image i4",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:16:35+00:00",
+    "usd": 0.0504,
+    "what": "image i5",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:17:14+00:00",
+    "usd": 0.0504,
+    "what": "image i6",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:17:42+00:00",
+    "usd": 0.0504,
+    "what": "image i7",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:18:13+00:00",
+    "usd": 0.0504,
+    "what": "image i8",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:18:42+00:00",
+    "usd": 0.0504,
+    "what": "image i9",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:19:16+00:00",
+    "usd": 0.0504,
+    "what": "image i10",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:19:49+00:00",
+    "usd": 0.0504,
+    "what": "image i11",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:20:24+00:00",
+    "usd": 0.0504,
+    "what": "image j1",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:20:59+00:00",
+    "usd": 0.0504,
+    "what": "image j2",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   },
+   {
+    "t": "2026-12-18T03:21:24+00:00",
+    "usd": 0.0504,
+    "what": "image j3",
+    "model": "gemini-nano-banana-2.1",
+    "size": "2K",
+    "mode": "standard"
+   }
+  ]
+ }
+}
