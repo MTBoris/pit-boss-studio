@@ -1,6 +1,6 @@
 {
   "_note": "Hard monthly cap for everything paid (Gemini images + Azure voice). Raise only with Boris's explicit '\u0434\u0430'.",
-  "monthly_cap_usd": 50.0,
+  "monthly_cap_usd": 100,
   "prices_usd": {
     "_source": "ai.google.dev/gemini-api/docs/pricing (copy of 2026-10-27); re-check before each change",
     "gemini-nano-banana-2.1": {
