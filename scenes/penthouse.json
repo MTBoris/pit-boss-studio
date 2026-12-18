@@ -3,23 +3,105 @@
  "place": "penthouse",
  "light": "bright late-afternoon daylight from the floor-to-ceiling windows, Manhattan skyline behind",
  "shots": [
-  {"id": "s1", "cast": ["kevin", "emily"], "frame": "Wide shot from inside the penthouse toward the front door: Kevin holding the door open with a polite formal smile, Emily stepping in wearing her ivory coat",
-   "move": "Slow push in.", "action": "Emily walks in past Kevin; Kevin closes the door behind her.", "sound": "door closing, quiet city hum"},
-  {"id": "s2", "cast": ["kevin", "emily"], "frame": "Medium two-shot in the living area: Kevin at the stone kitchen island holding a coffee pot, Emily standing a few steps away, both in profile to the camera",
-   "move": "Static camera, slight handheld.", "who": "kevin", "line": "Coffee? Dad always said you take it black.", "action": "Kevin lifts the coffee pot and looks at Emily with a polished smile."},
-  {"id": "s3", "cast": ["emily"], "frame": "Close-up of Emily in the living area, the window and skyline softly blurred behind her, calm and serious",
-   "move": "Very slow push in.", "who": "emily", "line": "I didn't come for coffee, Kevin.", "action": "Emily looks straight at her brother, calm."},
-  {"id": "s4", "cast": ["kevin"], "frame": "Close-up of Kevin at the kitchen island, skyline blurred behind him, the small scar under his lower lip visible",
-   "move": "Static camera.", "who": "kevin", "line": "Then why are you here, Em?", "action": "Kevin puts the coffee pot down slowly, his smile cooling."},
-  {"id": "s5", "cast": ["emily"], "frame": "Close-up of Emily, slightly closer than before, eyes fixed on her brother",
-   "move": "Very slow push in.", "who": "emily", "line": "Where was Dad on Wednesday afternoons?", "action": "Emily asks quietly, watching him closely."},
-  {"id": "s6", "cast": ["kevin"], "frame": "Close-up of Kevin with an easy relaxed smile, eyes sliding slightly away",
-   "move": "Static camera.", "who": "kevin", "line": "Home, mostly. He liked his shows.", "action": "Kevin answers casually and glances away for a moment."},
-  {"id": "s7", "cast": ["kevin"], "frame": "Tight close-up of Kevin's neck and chest: his right hand rising to his white shirt collar, the gold watch on the other wrist, face cut off above the mouth",
-   "move": "Static camera.", "action": "His right hand tugs at his shirt collar once, then drops.", "sound": "quiet room tone"},
-  {"id": "s8", "cast": ["emily"], "frame": "Close-up of Emily, her expression changing from doubt to quiet certainty, eyes glistening",
-   "move": "Very slow push in.", "who": "emily", "line": "Dad did that too. Every time he lied.", "action": "Emily says it softly, almost sadly."},
-  {"id": "s9", "cast": ["kevin", "emily"], "frame": "Medium two-shot from the side: Kevin frozen at the kitchen island, Emily facing him across it, skyline behind",
-   "move": "Slow push in.", "who": "kevin", "line": "I think you should go.", "action": "Kevin's face hardens; he speaks coldly without moving."}
+  {
+   "id": "s1",
+   "cast": [
+    "kevin",
+    "emily"
+   ],
+   "frame": "Wide shot from inside the penthouse toward the front door: Kevin holding the door open with a polite formal smile, Emily stepping in wearing her ivory coat",
+   "move": "Slow push in.",
+   "action": "Emily walks in past Kevin; Kevin closes the door behind her.",
+   "sound": "door closing, quiet city hum"
+  },
+  {
+   "id": "s2",
+   "cast": [
+    "kevin",
+    "emily"
+   ],
+   "frame": "Medium two-shot in the living area: Kevin at the stone kitchen island holding a coffee pot, Emily standing a few steps away, both in profile to the camera",
+   "move": "Static camera, slight handheld.",
+   "who": "kevin",
+   "line": "Coffee? Dad always said you take it black.",
+   "action": "Kevin lifts the coffee pot and looks at Emily with a polished smile."
+  },
+  {
+   "id": "s3",
+   "cast": [
+    "emily"
+   ],
+   "frame": "Close-up of Emily in the living area, the window and skyline softly blurred behind her, calm and serious",
+   "move": "Very slow push in.",
+   "who": "emily",
+   "line": "I didn't come for coffee, Kevin.",
+   "action": "Emily looks straight at her brother, calm."
+  },
+  {
+   "id": "s4",
+   "cast": [
+    "kevin"
+   ],
+   "frame": "Close-up of Kevin at the kitchen island, skyline blurred behind him, the small scar under his lower lip visible",
+   "move": "Static camera.",
+   "who": "kevin",
+   "line": "Then why are you here, Em?",
+   "action": "Kevin puts the coffee pot down slowly, his smile cooling."
+  },
+  {
+   "id": "s5",
+   "cast": [
+    "emily"
+   ],
+   "frame": "Close-up of Emily, slightly closer than before, eyes fixed on her brother",
+   "move": "Very slow push in.",
+   "who": "emily",
+   "line": "Where was Dad on Wednesday afternoons?",
+   "action": "Emily asks quietly, watching him closely."
+  },
+  {
+   "id": "s6",
+   "cast": [
+    "kevin"
+   ],
+   "frame": "Close-up of Kevin with an easy relaxed smile, eyes sliding slightly away",
+   "move": "Static camera.",
+   "who": "kevin",
+   "line": "Home, mostly. He liked his shows.",
+   "action": "Kevin answers casually and glances away for a moment."
+  },
+  {
+   "id": "s7",
+   "cast": [
+    "kevin"
+   ],
+   "frame": "Tight close-up of Kevin's neck and chest: his right hand rising to his white shirt collar, the gold watch on the other wrist, face cut off above the mouth",
+   "move": "Static camera.",
+   "action": "His right hand tugs at his shirt collar once, then drops.",
+   "sound": "quiet room tone"
+  },
+  {
+   "id": "s8",
+   "cast": [
+    "emily"
+   ],
+   "frame": "Close-up of Emily, her expression changing from doubt to quiet certainty, eyes glistening",
+   "move": "Very slow push in.",
+   "who": "emily",
+   "line": "Dad did that too. Every time he lied.",
+   "action": "Emily says it softly, almost sadly."
+  },
+  {
+   "id": "s9b",
+   "cast": [
+    "kevin",
+    "emily"
+   ],
+   "frame": "Medium two-shot from the side: Kevin standing frozen behind the stone kitchen island, his face hard and cold; Emily standing facing him across the island, serious and hurt, not smiling; skyline behind",
+   "move": "Slow push in.",
+   "who": "kevin",
+   "line": "I think you should go.",
+   "action": "Kevin's face hardens; he speaks coldly without moving."
+  }
  ]
 }

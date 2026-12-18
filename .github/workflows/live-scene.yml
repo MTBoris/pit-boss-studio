@@ -43,7 +43,7 @@ jobs:
           for f in work/scene/s*.png work/scene/s*.mp4 work/scene/scene.mp4 work/scene/*-voice.wav; do [ -f "$f" ] && gh release upload "$TAG" "$f" --clobber; done || true
           mkdir -p tests_media/scene
           for f in work/scene/s*.png; do [ -f "$f" ] && python -c "from PIL import Image;import sys;Image.open(sys.argv[1]).convert('RGB').resize((960,540)).save(sys.argv[2],quality=85)" "$f" "tests_media/scene/$(basename ${f%.png}).jpg"; done || true
-          for f in work/scene/s?.mp4; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -vf "fps=2,scale=320:-1,tile=12x1" -frames:v 1 "tests_media/scene/$(basename ${f%.mp4})-strip.jpg"; done || true
+          for f in work/scene/s?.mp4 work/scene/s?b.mp4; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -vf "fps=2,scale=320:-1,tile=12x1" -frames:v 1 "tests_media/scene/$(basename ${f%.mp4})-strip.jpg"; done || true
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: scene, if-no-files-found: ignore, retention-days: 30, path: work/scene}
