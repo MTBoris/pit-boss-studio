@@ -82,5 +82,11 @@
    "voice": "Iapetus",
    "style": "a dignified elderly butler, quiet and precise"
   }
+ },
+ "elevenlabs": {
+  "_note": "Fixed film voices (ElevenLabs premade, speech-to-speech over the video model's own voice). Change only with Boris's approval.",
+  "model": "eleven_multilingual_sts_v2",
+  "emily": "hpp4J3VqNfWAUOO0d1Us",
+  "kevin": "cjVigY5qzO86Huf0OWal"
  }
 }
