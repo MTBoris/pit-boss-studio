@@ -102,7 +102,8 @@
      "frame": "Wide shot of a dark luxury SUV without any badges driving along the two-lane coastal road, stone walls, mature trees and sparkling sea beside it",
      "move": "Slow pan following the car.",
      "action": "The car drives past along the coast; leaves move in the wind.",
-     "sound": "car passing, sea breeze"
+     "sound": "car passing, sea breeze",
+     "caption": "Four months earlier"
     },
     {
      "id": "b2",
@@ -145,7 +146,8 @@
      "action": "Emily laughs and shakes her head affectionately.",
      "sound": "bakery chatter"
     }
-   ]
+   ],
+   "music": "warm"
   },
   {
    "id": "C",
@@ -573,7 +575,8 @@
      "action": "Emily takes a bite and smiles at Josh; he squeezes her hand. Nobody speaks.",
      "sound": "bakery chatter"
     }
-   ]
+   ],
+   "music": "warm"
   }
  ]
 }
