@@ -1,0 +1,16 @@
+name: Halim voice samples - save artifact to branch (free)
+on:
+  push:
+    branches: [claude/project-thread-ny48xd]
+    paths: [.github/workflows/halim-voices-save.yml]
+permissions: {contents: write, actions: read}
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: halim-voices, path: halim/voices, run-id: "50450927703", github-token: "${{ github.token }}"}
+      - run: |
+          git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
+          git add halim/voices && git commit -m "Halim voice samples (from run 50450927703)" && git push
