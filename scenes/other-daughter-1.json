@@ -370,16 +370,17 @@
      "action": "Kevin looks at his plate, then at Margaret, surprised and touched."
     },
     {
-     "id": "d10",
+     "id": "d10p",
      "seconds": 7,
      "cast": [
-      "margaret"
+      "margaret",
+      "kevin"
      ],
-     "frame": "Medium close-up of Margaret, facing the camera three-quarter, calm and meaningful",
-     "move": "Very slow push in.",
+     "frame": "Medium shot in the dining room: Margaret standing beside the table, facing the camera three-quarter, calm and meaningful; Kevin seated at the right edge of the frame in three-quarter profile, looking up at her",
+     "move": "Camera starts on Margaret, then while she is still speaking slowly pans right and settles on Kevin's face.",
      "who": "margaret",
      "line": "I remember everything that ever happened in this house, Mr. Kevin.",
-     "action": "Margaret answers quietly and holds his gaze a moment too long."
+     "action": "Margaret answers quietly and holds his gaze a moment too long; Kevin's smile freezes for a split second, then he looks down at his plate."
     },
     {
      "id": "d11",
@@ -436,10 +437,10 @@
       "josh"
      ],
      "frame": "Medium shot of Emily, touched, facing the camera three-quarter; Josh beside her looking at Kevin with suspicion",
-     "move": "Static camera.",
+     "move": "Camera starts on Emily, then while she is still speaking slowly drifts right and settles on Josh's face.",
      "who": "emily",
      "line": "You'd really do that?",
-     "action": "Emily asks, touched; Josh narrows his eyes at Kevin."
+     "action": "Emily asks, touched; Josh narrows his eyes, looking across the table at Kevin."
     },
     {
      "id": "d16",
@@ -702,16 +703,17 @@
      "sound": "silence, clock ticking"
     },
     {
-     "id": "c14",
+     "id": "c14p",
      "seconds": 9,
      "cast": [
-      "kevin"
+      "kevin",
+      "claire"
      ],
-     "frame": "Medium shot of Kevin stepping forward, calm and polite like at a board meeting, facing the camera three-quarter",
-     "move": "Static camera.",
+     "frame": "Medium shot in the hall: Kevin stepping forward, calm and polite like at a board meeting, facing the camera three-quarter; Claire in her green coat at the left edge of the frame in three-quarter profile, holding the envelope",
+     "move": "Camera starts on Kevin, then while he is still speaking slowly pans left and settles on Claire's face.",
      "who": "kevin",
      "line": "Miss, it's a family holiday. Leave your number with Henry. Our lawyer will call you.",
-     "action": "Kevin speaks calmly and coolly."
+     "action": "Kevin speaks calmly and coolly; Claire grips the envelope tighter and does not move."
     },
     {
      "id": "c15",
@@ -726,16 +728,17 @@
      "action": "Claire ignores Kevin and speaks to Emily."
     },
     {
-     "id": "c16",
+     "id": "c16p",
      "seconds": 7,
      "cast": [
-      "emily"
+      "emily",
+      "henry"
      ],
-     "frame": "Medium close-up of Emily narrowing her eyes, facing the camera three-quarter",
-     "move": "Very slow push in.",
+     "frame": "Medium shot in the hall: Emily narrowing her eyes, facing the camera three-quarter; Henry the butler at the right edge of the frame in three-quarter profile, beside the front door",
+     "move": "Camera starts on Emily, then while she is still speaking slowly pans right and settles on Henry's face.",
      "who": "emily",
      "line": "Wait. You called him Henry. Nobody told you his name.",
-     "action": "Emily notices something and speaks slowly."
+     "action": "Emily notices something and speaks slowly; Henry keeps a perfectly still face, but his eyes drop to the floor."
     },
     {
      "id": "c17",
@@ -745,10 +748,10 @@
       "kevin"
      ],
      "frame": "Medium close-up of Claire, Kevin out of focus at the edge of frame; Claire facing the camera three-quarter",
-     "move": "Static camera.",
+     "move": "Camera starts on Claire, then while she is still speaking slowly pans right and pulls focus to Kevin's face.",
      "who": "claire",
      "line": "My mom... told me everything about this house.",
-     "action": "Claire's eyes flick to Kevin for a split second, then back to Emily."
+     "action": "Claire's eyes flick to Kevin for a split second; Kevin's jaw tightens and he swallows."
     },
     {
      "id": "c18",
