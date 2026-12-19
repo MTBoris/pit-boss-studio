@@ -1,0 +1,29 @@
+name: Halim - fetch Drive folder to release store-halim-source (free)
+on:
+  push:
+    branches: [claude/project-thread-ny48xd]
+    paths: [halim/drive_files.json, halim/fetch_drive.py, .github/workflows/halim-fetch.yml]
+permissions: {contents: write}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick libheif-examples libimage-exiftool-perl >/dev/null
+      - run: python halim/fetch_drive.py light
+      - name: Contact sheet + pack
+        run: |
+          ls light | head; du -sh light
+          mkdir -p sheets
+          for p in light/*.jpg; do convert "$p" -resize 200x200 "sheets/$(basename "$p")"; done
+          for v in light/*.mp4; do ffmpeg -v error -y -ss 1 -i "$v" -frames:v 1 -vf scale=200:-2 "sheets/$(basename "$v" .mp4).jpg"; done
+          montage sheets/*.jpg -tile 10x -geometry 200x200+2+2 -label '%t' sheets/all.jpg || true
+          tar cf halim-photos.tar -C light $(cd light && ls *.jpg index.json)
+          tar cf halim-videos.tar -C light $(cd light && ls *.mp4)
+          ls -la *.tar sheets/all.jpg
+      - name: Upload to release
+        run: |
+          gh release view store-halim-source >/dev/null 2>&1 || gh release create store-halim-source --title "Halim source (light copies)" --notes "Light copies of Boris's Drive folder HALIM. Originals stay on Drive." --prerelease
+          gh release upload store-halim-source halim-photos.tar halim-videos.tar sheets/all.jpg light/index.json --clobber
