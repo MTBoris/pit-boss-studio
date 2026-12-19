@@ -78,6 +78,7 @@ def main():
     ap.add_argument("--intro"); ap.add_argument("--insert", action="append", default=[], help="SCENE_ID:file.mp4, played after that scene")
     ap.add_argument("--title", default="THE WILL"); ap.add_argument("--mid-cta-shot", default="g1")
     ap.add_argument("--subtitle", default="a Rainkeep Films movie"); ap.add_argument("--teaser", help="shot id played before the intro")
+    ap.add_argument("--skip-missing", action="store_true", help="preview cut: leave out shots whose clip is not made yet")
     a = ap.parse_args()
     film = json.load(open(a.film, encoding="utf-8"))
     inserts = dict(x.split(":", 1) for x in a.insert)
@@ -93,6 +94,8 @@ def main():
         shots = g["shots"]
         for si, s in enumerate(shots):
             src = os.path.join(a.clips, s["id"] + ("-voiced.mp4" if s.get("who") else ".mp4"))
+            if not os.path.exists(src) and a.skip_missing:
+                print("preview: no clip for", s["id"]); continue
             if not os.path.exists(src):
                 raise SystemExit(f"missing clip {src}")
             label = s.get("caption")
