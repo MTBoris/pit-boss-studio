@@ -795,7 +795,8 @@
      "frame": "Close insert of the back of the old photograph in a woman's fingers: faded handwriting in blue ink, unreadable, and the year 1998 written clearly",
      "move": "Very slow push in.",
      "action": "The photo is turned over in her fingers. Nobody speaks.",
-     "sound": "silence"
+     "sound": "silence",
+     "use": 1.2
     },
     {
      "id": "c22",

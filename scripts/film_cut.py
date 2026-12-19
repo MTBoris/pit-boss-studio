@@ -23,8 +23,11 @@ def dur(p):
                                 capture_output=True, text=True, check=True).stdout)
 
 
-def norm(src, out, fade_in=False, fade_out=False, text=None):
-    d = dur(src); vf = NORM; af = "aresample=48000,aformat=channel_layouts=stereo"
+def norm(src, out, fade_in=False, fade_out=False, text=None, use=None):
+    d = dur(src); cut = []
+    if use and use < d:  # keep only the first `use` seconds (a clip that goes wrong at the end)
+        d = use; cut = ["-t", f"{use:.2f}"]
+    vf = NORM; af = "aresample=48000,aformat=channel_layouts=stereo"
     if fade_in:
         vf += ",fade=t=in:st=0:d=0.4"; af += ",afade=t=in:st=0:d=0.3"
     if fade_out:
@@ -38,10 +41,10 @@ def norm(src, out, fade_in=False, fade_out=False, text=None):
     has_a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", src],
                            capture_output=True, text=True).stdout.strip()
     if has_a:
-        run(["ffmpeg", "-v", "error", "-y", "-i", src, "-vf", vf, "-af", af, *V, *A, out])
+        run(["ffmpeg", "-v", "error", "-y", "-i", src, *cut, "-vf", vf, "-af", af, *V, *A, out])
     else:
         run(["ffmpeg", "-v", "error", "-y", "-i", src, "-f", "lavfi", "-t", f"{d:.3f}", "-i", "anullsrc=r=48000:cl=stereo",
-             "-vf", vf, "-map", "0:v", "-map", "1:a", *V, *A, "-shortest", out])
+             *cut, "-vf", vf, "-map", "0:v", "-map", "1:a", *V, *A, "-shortest", out])
     return out
 
 
@@ -93,7 +96,7 @@ def main():
             if not os.path.exists(src):
                 raise SystemExit(f"missing clip {src}")
             label = s.get("caption")
-            p = norm(src, t(s["id"]), fade_in=si == 0, fade_out=si == len(shots) - 1, text=label)
+            p = norm(src, t(s["id"]), fade_in=si == 0, fade_out=si == len(shots) - 1, text=label, use=s.get("use"))
             if s["id"] == a.mid_cta_shot and os.path.exists(os.path.join(a.clips, "cta2.mp3")):
                 p = with_voice(p, os.path.join(a.clips, "cta2.mp3"), t(s["id"] + "-cta"))
             if g.get("music") == "warm":
