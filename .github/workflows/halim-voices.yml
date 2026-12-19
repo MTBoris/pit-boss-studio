@@ -1,0 +1,15 @@
+name: Halim voice samples (ElevenLabs subscription credits, ~330 chars)
+on:
+  push:
+    branches: [claude/project-thread-ny48xd]
+    paths: [halim/voice_samples.py]
+permissions: {contents: read}
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    env: {ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python halim/voice_samples.py out
+      - uses: actions/upload-artifact@v4
+        with: {name: halim-voices, path: out}
