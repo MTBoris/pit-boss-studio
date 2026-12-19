@@ -1,0 +1,435 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-19T08:17:09+00:00",
+    "usd": 0.56,
+    "what": "d6 d6.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-19T08:17:35+00:00",
+    "usd": 0.003,
+    "what": "d6 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:17:37+00:00",
+    "usd": 0.49,
+    "what": "d7 d7.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:18:01+00:00",
+    "usd": 0.0028,
+    "what": "d7 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:18:02+00:00",
+    "usd": 0.35,
+    "what": "d8 d8.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:18:26+00:00",
+    "usd": 0.0024,
+    "what": "d8 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:18:27+00:00",
+    "usd": 0.56,
+    "what": "d9 d9.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-19T08:19:00+00:00",
+    "usd": 0.003,
+    "what": "d9 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:19:02+00:00",
+    "usd": 0.49,
+    "what": "d10p d10p.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:19:26+00:00",
+    "usd": 0.0028,
+    "what": "d10p length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:19:28+00:00",
+    "usd": 0.56,
+    "what": "d11 d11.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-19T08:19:54+00:00",
+    "usd": 0.003,
+    "what": "d11 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:19:55+00:00",
+    "usd": 0.63,
+    "what": "d12 d12.mp4",
+    "seconds": 9
+   },
+   {
+    "t": "2026-12-19T08:20:21+00:00",
+    "usd": 0.0017,
+    "what": "d12 length correction (9.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:20:22+00:00",
+    "usd": 0.49,
+    "what": "d13 d13.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:20:47+00:00",
+    "usd": 0.0028,
+    "what": "d13 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:20:49+00:00",
+    "usd": 0.35,
+    "what": "d14 d14.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:21:17+00:00",
+    "usd": 0.0024,
+    "what": "d14 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:21:18+00:00",
+    "usd": 0.49,
+    "what": "d15 d15.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:21:55+00:00",
+    "usd": 0.0028,
+    "what": "d15 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:21:57+00:00",
+    "usd": 0.56,
+    "what": "d16 d16.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-19T08:22:29+00:00",
+    "usd": 0.003,
+    "what": "d16 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:22:30+00:00",
+    "usd": 0.49,
+    "what": "d17 d17.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:22:53+00:00",
+    "usd": 0.0028,
+    "what": "d17 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:22:55+00:00",
+    "usd": 0.42,
+    "what": "d18 d18.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-19T08:23:18+00:00",
+    "usd": 0.0026,
+    "what": "d18 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:23:19+00:00",
+    "usd": 0.35,
+    "what": "d19 d19.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:23:42+00:00",
+    "usd": 0.0024,
+    "what": "d19 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:23:43+00:00",
+    "usd": 0.56,
+    "what": "c0 c0.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-19T08:24:09+00:00",
+    "usd": 0.003,
+    "what": "c0 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:24:10+00:00",
+    "usd": 0.35,
+    "what": "d20 d20.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:24:35+00:00",
+    "usd": 0.0024,
+    "what": "d20 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:24:37+00:00",
+    "usd": 0.28,
+    "what": "c1 c1.mp4",
+    "seconds": 4
+   },
+   {
+    "t": "2026-12-19T08:25:03+00:00",
+    "usd": 0.0022,
+    "what": "c1 length correction (4.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:25:05+00:00",
+    "usd": 0.35,
+    "what": "c2 c2.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:25:28+00:00",
+    "usd": 0.0024,
+    "what": "c2 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:25:30+00:00",
+    "usd": 0.56,
+    "what": "c3 c3.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-19T08:25:55+00:00",
+    "usd": 0.003,
+    "what": "c3 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:25:56+00:00",
+    "usd": 0.35,
+    "what": "c4 c4.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:26:18+00:00",
+    "usd": 0.0024,
+    "what": "c4 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:26:20+00:00",
+    "usd": 0.42,
+    "what": "c5 c5.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-19T08:26:41+00:00",
+    "usd": 0.0026,
+    "what": "c5 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:26:43+00:00",
+    "usd": 0.49,
+    "what": "c6 c6.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:27:16+00:00",
+    "usd": 0.0028,
+    "what": "c6 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:27:18+00:00",
+    "usd": 0.28,
+    "what": "c7 c7.mp4",
+    "seconds": 4
+   },
+   {
+    "t": "2026-12-19T08:27:19+00:00",
+    "usd": -0.28,
+    "what": "refund c7 (HTTP 429, not billed)"
+   },
+   {
+    "t": "2026-12-19T08:27:19+00:00",
+    "usd": 0.35,
+    "what": "c8 c8.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:27:55+00:00",
+    "usd": 0.0024,
+    "what": "c8 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:27:56+00:00",
+    "usd": 0.42,
+    "what": "c9 c9.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-19T08:28:26+00:00",
+    "usd": 0.0026,
+    "what": "c9 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:28:28+00:00",
+    "usd": 0.42,
+    "what": "c10 c10.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-19T08:28:50+00:00",
+    "usd": 0.0026,
+    "what": "c10 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:28:52+00:00",
+    "usd": 0.42,
+    "what": "c11 c11.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-19T08:29:15+00:00",
+    "usd": 0.0026,
+    "what": "c11 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:29:17+00:00",
+    "usd": 0.63,
+    "what": "c12 c12.mp4",
+    "seconds": 9
+   },
+   {
+    "t": "2026-12-19T08:29:43+00:00",
+    "usd": 0.0017,
+    "what": "c12 length correction (9.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:29:46+00:00",
+    "usd": 0.28,
+    "what": "c13 c13.mp4",
+    "seconds": 4
+   },
+   {
+    "t": "2026-12-19T08:30:08+00:00",
+    "usd": 0.0022,
+    "what": "c13 length correction (4.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:30:10+00:00",
+    "usd": 0.63,
+    "what": "c14p c14p.mp4",
+    "seconds": 9
+   },
+   {
+    "t": "2026-12-19T08:30:35+00:00",
+    "usd": 0.0017,
+    "what": "c14p length correction (9.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:30:37+00:00",
+    "usd": 0.63,
+    "what": "c15 c15.mp4",
+    "seconds": 9
+   },
+   {
+    "t": "2026-12-19T08:31:04+00:00",
+    "usd": 0.0017,
+    "what": "c15 length correction (9.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:31:06+00:00",
+    "usd": 0.49,
+    "what": "c16p c16p.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:31:38+00:00",
+    "usd": 0.0028,
+    "what": "c16p length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:31:40+00:00",
+    "usd": 0.49,
+    "what": "c17 c17.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:32:06+00:00",
+    "usd": 0.0028,
+    "what": "c17 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:32:07+00:00",
+    "usd": 0.49,
+    "what": "c18 c18.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-19T08:32:29+00:00",
+    "usd": 0.0028,
+    "what": "c18 length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:32:30+00:00",
+    "usd": 0.56,
+    "what": "c19 c19.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-19T08:32:54+00:00",
+    "usd": 0.003,
+    "what": "c19 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:32:55+00:00",
+    "usd": 0.42,
+    "what": "c20 c20.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-19T08:33:21+00:00",
+    "usd": 0.0026,
+    "what": "c20 length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:33:22+00:00",
+    "usd": 0.35,
+    "what": "c21 c21.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:33:44+00:00",
+    "usd": 0.0024,
+    "what": "c21 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:33:45+00:00",
+    "usd": 0.35,
+    "what": "c22 c22.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:34:07+00:00",
+    "usd": 0.0024,
+    "what": "c22 length correction (5.0s actual)"
+   },
+   {
+    "t": "2026-12-19T08:34:09+00:00",
+    "usd": 0.35,
+    "what": "c23 c23.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-19T08:34:09+00:00",
+    "usd": -0.35,
+    "what": "refund c23 (HTTP 429, not billed)"
+   }
+  ]
+ }
+}
