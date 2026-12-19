@@ -20,8 +20,7 @@ jobs:
           for p in light/*.jpg; do convert "$p" -resize 200x200 "sheets/$(basename "$p")"; done
           for v in light/*.mp4; do ffmpeg -v error -y -ss 1 -i "$v" -frames:v 1 -vf scale=200:-2 "sheets/$(basename "$v" .mp4).jpg"; done
           montage sheets/*.jpg -tile 10x -geometry 200x200+2+2 -label '%t' sheets/all.jpg || true
-          tar cf halim-photos.tar -C light $(cd light && ls *.jpg index.json)
-          tar cf halim-videos.tar -C light $(cd light && ls *.mp4)
+          (cd light && tar cf ../halim-photos.tar *.jpg index.json && tar cf ../halim-videos.tar *.mp4)
           ls -la *.tar sheets/all.jpg
       - name: Upload to release
         run: |
