@@ -1,5 +1,5 @@
 import json, re
-exec(open("/tmp/gen_v2.py").read().split("S=[]")[0])  # reuse wardrobe, SET, TABLE, light constants
+exec(open(__import__("os").path.join(__import__("os").path.dirname(__file__),"gen_other_daughter_1_v2.py")).read().split("S=[]")[0])  # reuse wardrobe, SET, TABLE, light constants
 VOICE={
 "emily":"Emily: warm, soft, clear American female voice of a 39-year-old woman, medium pitch, educated and gentle, a little breathy when moved",
 "kevin":"Kevin: smooth, confident, deep-medium American male voice of a 44-year-old executive, measured pace, polished and slightly guarded",
