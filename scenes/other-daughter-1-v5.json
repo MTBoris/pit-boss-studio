@@ -1,0 +1,1660 @@
+{
+ "title": "The Other Daughter, part 1 (v5, chains, after the audit)",
+ "wardrobe": {
+  "emily": "warm coral silk blouse with long sleeves, cream tailored trousers, a small delicate silver necklace, small silver earrings, a thin silver bracelet on her right wrist, long golden blonde hair loose with soft waves",
+  "kevin": "midnight-blue suit, white shirt, dark navy tie, gold mechanical watch on his left wrist, short dark brown hair gray at the temples, small pale vertical scar just below the center of his lower lip",
+  "kevin_coat": "midnight-blue suit, white shirt, dark navy tie, gold mechanical watch on his left wrist, over the suit a long dark charcoal wool overcoat, short dark brown hair gray at the temples, small pale vertical scar just below the center of his lower lip",
+  "josh": "brown wool jacket over a navy crew-neck sweater and a light-blue collared shirt, dark trousers, medium-brown hair slightly thinning at the front, short slightly uneven beard",
+  "henry": "charcoal-gray suit with the jacket buttoned, white shirt, dark tie, bare hands with no gloves, polished black shoes, dark-gray hair neatly combed to the side, very straight posture",
+  "margaret": "dark practical trousers, a light cream blouse, a navy cardigan, a plain white cotton apron tied at the waist, dark blonde hair with gray in a neat low bun, a small mole near the right side of her jaw",
+  "claire": "dark green wool coat buttoned, cream knit sweater at the collar, dark jeans, a worn brown leather bag on a strap across her body (strap over her left shoulder, bag at her right hip), shoulder-length straight reddish dark-blonde hair, an old tan paper envelope in her hands"
+ },
+ "voices": {
+  "emily": "Emily: warm, soft, clear American female voice of a 39-year-old woman, medium pitch, educated and gentle, a little breathy when moved",
+  "kevin": "Kevin: smooth, confident, deep-medium American male voice of a 44-year-old executive, measured pace, polished and slightly guarded",
+  "josh": "Josh: relaxed, friendly, slightly husky American male voice of a 42-year-old man, dry humor, easy unhurried pace",
+  "henry": "Henry: calm, precise, low male voice of a 58-year-old butler with a light refined British accent, unhurried and very polite",
+  "margaret": "Margaret: warm, slightly husky American female voice of a 61-year-old woman, motherly and plain-spoken, a little tired",
+  "claire": "Claire: clear young American female voice of a 28-year-old woman, medium-high pitch, nervous but determined, a slight tremble"
+ },
+ "sets": {
+  "kitchen": "KITCHEN (fixed layout): a large cream-colored mansion kitchen. A long white marble island runs across the middle of the frame. Behind the island on the LEFT: a wide window with white mullions showing a deep-blue dusk garden. Behind the island on the RIGHT: a professional range with copper pots hanging above it and a copper hood. At the far right edge: the open doorway to the hall. Two brass pendant lamps hang over the island. On the island: a finished lemon tart on a wire cooling rack, a wooden cutting board, a white bowl of lemons, a folded white kitchen towel, and a small copper saucepan of gravy on a trivet.",
+  "porch_in": "FRONT DOOR SEEN FROM INSIDE THE HALL (fixed): cream wall paneling; a tall dark-wood front door opened inward on the right; a narrow glass side window on the left with a brass lantern glowing outside; through the open doorway the limestone porch, glass candle lanterns on the steps, autumn shrubs and trees against a deep-blue dusk sky.",
+  "porch_out": "FRONT PORCH OUTSIDE (fixed): pale limestone facade of the mansion, wide limestone steps, a tall dark-wood front door with a narrow glass side window, two brass lanterns glowing warm on either side of the door, glass candle lanterns on the steps, a small round brass doorbell button set in the stone to the right of the door frame, trimmed boxwood and autumn shrubs, deep-blue dusk sky.",
+  "hall": "GRAND HALL (fixed layout, described as seen from the middle of the hall facing the staircase wall): pale marble floor with a dark red Persian runner; cream wall paneling; a crystal chandelier. On the LEFT wall: the tall dark-wood front door (closed) with a narrow glass side window showing blue dusk; beside the door a small round walnut table with a tall crystal vase. In the CENTER background: a wide curved staircase with a white banister and dark wooden handrail. On the wall at the foot of the staircase hangs ONE large oil portrait in a gold frame: the family's late mother, an elegant blonde woman about 55 in a navy dress. On the RIGHT wall: a wide open doorway to the dining room with warm candlelight beyond it.",
+  "dining": "DINING ROOM (fixed layout): a long dark walnut table with white linen, tall white candles in silver candlesticks and low arrangements of orange and cream autumn flowers. KEVIN sits alone on the fireplace side of the table (a white marble fireplace with a low fire and two gold-framed oil landscapes above it behind him). EMILY and JOSH sit side by side opposite him with their backs to tall white French windows showing a deep-blue dusk lawn and the sea; Emily sits directly opposite Kevin, Josh sits to Emily's right. At the head of the table the late father's tall carved chair stands EMPTY and pushed in, with no place setting. Behind the head of the table: a walnut sideboard with crystal decanters, a wine bottle, a silver gravy boat and covered silver serving bowls, next to the open double doorway to the hall. At the opposite end, behind the foot of the table: a tall walnut china cabinet with white porcelain between two brass wall sconces. No mirrors in the room. Only these three places are set; all other chairs are empty."
+ },
+ "table": {
+  "before": "TABLE STATE: before the meal - three clean white plates, polished silver cutlery, crystal glasses with water, white wine being poured, candles lit, no food on the plates yet.",
+  "during": "TABLE STATE: in the middle of the meal - each of the three plates has sliced turkey, mashed potatoes, green beans and gravy, partly eaten; the carved turkey on its silver platter in the middle; bowls of potatoes and green beans; a silver gravy boat; glasses of white wine half full; napkins on laps.",
+  "late": "TABLE STATE: late in the meal - plates mostly eaten with leftovers and used cutlery laid across them, crumbs on the linen, the carved turkey mostly gone, glasses with a little white wine left, one napkin crumpled beside a plate."
+ },
+ "light": {
+  "kitchen": "warm evening light from the brass pendants, deep-blue dusk in the window, a little steam rising from the saucepan",
+  "hall": "early evening: warm chandelier and wall-lamp light, deep-blue dusk in the door glass",
+  "dining": "warm candlelight and soft chandelier light, deep-blue dusk in the French windows",
+  "porch": "dusk: deep-blue sky, warm light from the brass lanterns and the glowing windows, damp stone"
+ },
+ "nobody": "Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+ "frames": {
+  "K1": {
+   "id": "K1",
+   "chain": 1,
+   "place": "kitchen",
+   "set": "KITCHEN (fixed layout): a large cream-colored mansion kitchen. A long white marble island runs across the middle of the frame. Behind the island on the LEFT: a wide window with white mullions showing a deep-blue dusk garden. Behind the island on the RIGHT: a professional range with copper pots hanging above it and a copper hood. At the far right edge: the open doorway to the hall. Two brass pendant lamps hang over the island. On the island: a finished lemon tart on a wire cooling rack, a wooden cutting board, a white bowl of lemons, a folded white kitchen towel, and a small copper saucepan of gravy on a trivet.",
+   "light": "warm evening light from the brass pendants, deep-blue dusk in the window, a little steam rising from the saucepan",
+   "table": "",
+   "people": [
+    "margaret",
+    "henry"
+   ],
+   "composition": "Medium-wide shot at eye level, 35 mm, camera standing in front of the island looking across it. MARGARET stands behind the island, left of center, in three-quarter view facing right, stirring the small copper saucepan of gravy on its trivet on the marble with a wooden spoon in her right hand. HENRY has just come in from the hall doorway on the right and stands at the right end of the island, two steps from Margaret, holding a bottle of white wine by the neck in his right hand, facing her. Both are seen from the thighs up, both faces clearly visible. The lemon tart on its cooling rack sits on the island between them. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "margaret",
+    "henry"
+   ],
+   "note": ""
+  },
+  "H2": {
+   "id": "H2",
+   "chain": 2,
+   "place": "front_porch",
+   "set": "FRONT DOOR SEEN FROM INSIDE THE HALL (fixed): cream wall paneling; a tall dark-wood front door opened inward on the right; a narrow glass side window on the left with a brass lantern glowing outside; through the open doorway the limestone porch, glass candle lanterns on the steps, autumn shrubs and trees against a deep-blue dusk sky.",
+   "light": "dusk: deep-blue sky, warm light from the brass lanterns and the glowing windows, damp stone",
+   "table": "",
+   "people": [
+    "henry",
+    "kevin_coat"
+   ],
+   "composition": "Medium-wide shot from inside the hall, 35 mm, exactly the same camera position and composition as the shot where Henry later opens the door to Claire: HENRY stands inside on the right, in three-quarter profile facing left, one hand on the edge of the open door. KEVIN stands OUTSIDE on the porch on the left half of the frame, on the doormat just beyond the threshold, facing Henry and the camera three-quarter, wearing a long dark charcoal overcoat over his suit, holding a bouquet of white lilies wrapped in cream paper in his LEFT hand, a little awkwardly, like a folder. Both seen from the knees up, both faces clearly visible. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "henry",
+    "kevin_coat"
+   ],
+   "note": "Same composition as the kept clip c2, so the door looks the same both times."
+  },
+  "H3": {
+   "id": "H3",
+   "chain": 2,
+   "place": "grand_hall",
+   "set": "GRAND HALL (fixed layout, described as seen from the middle of the hall facing the staircase wall): pale marble floor with a dark red Persian runner; cream wall paneling; a crystal chandelier. On the LEFT wall: the tall dark-wood front door (closed) with a narrow glass side window showing blue dusk; beside the door a small round walnut table with a tall crystal vase. In the CENTER background: a wide curved staircase with a white banister and dark wooden handrail. On the wall at the foot of the staircase hangs ONE large oil portrait in a gold frame: the family's late mother, an elegant blonde woman about 55 in a navy dress. On the RIGHT wall: a wide open doorway to the dining room with warm candlelight beyond it.",
+   "light": "early evening: warm chandelier and wall-lamp light, deep-blue dusk in the door glass",
+   "table": "",
+   "people": [
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "composition": "Medium-wide side view of the hall, 35 mm, camera at chest height: the closed front door on the far LEFT; beside it the small round walnut table with an EMPTY tall crystal vase half filled with water. KEVIN stands left of center in his midnight-blue suit (no overcoat), facing right in three-quarter view, holding the white lilies in cream paper in his right hand. EMILY stands right of center about one meter from him, facing him in three-quarter view, her hands empty and loosely clasped in front of her. JOSH stands farther back on the right at the foot of the staircase, both hands in his trouser pockets, watching. The mother's gold-framed portrait hangs on the wall above and behind Josh, clearly visible. Henry has already left with the coat. All three faces clearly visible. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "note": ""
+  },
+  "D1": {
+   "id": "D1",
+   "chain": 3,
+   "place": "dining_room",
+   "set": "DINING ROOM (fixed layout): a long dark walnut table with white linen, tall white candles in silver candlesticks and low arrangements of orange and cream autumn flowers. KEVIN sits alone on the fireplace side of the table (a white marble fireplace with a low fire and two gold-framed oil landscapes above it behind him). EMILY and JOSH sit side by side opposite him with their backs to tall white French windows showing a deep-blue dusk lawn and the sea; Emily sits directly opposite Kevin, Josh sits to Emily's right. At the head of the table the late father's tall carved chair stands EMPTY and pushed in, with no place setting. Behind the head of the table: a walnut sideboard with crystal decanters, a wine bottle, a silver gravy boat and covered silver serving bowls, next to the open double doorway to the hall. At the opposite end, behind the foot of the table: a tall walnut china cabinet with white porcelain between two brass wall sconces. No mirrors in the room. Only these three places are set; all other chairs are empty.",
+   "light": "warm candlelight and soft chandelier light, deep-blue dusk in the French windows",
+   "table": "TABLE STATE: before the meal - three clean white plates, polished silver cutlery, crystal glasses with water, white wine being poured, candles lit, no food on the plates yet.",
+   "people": [
+    "kevin",
+    "emily",
+    "josh",
+    "henry",
+    "margaret"
+   ],
+   "composition": "Wide shot, 28 mm, camera at the foot of the table looking along it toward the head of the table: KEVIN seated on the LEFT side (fireplace behind him); EMILY seated on the RIGHT side opposite Kevin and JOSH seated to Emily's right (Josh a little farther from the camera than Emily), the French windows behind them; the father's carved chair empty at the head of the table; behind it the sideboard and the open doorway to the hall. HENRY stands behind Emily's left shoulder pouring white wine into her glass. MARGARET walks in from the sideboard toward the table carrying a whole roast turkey on a silver platter with both hands. Exactly five people, all faces visible. No lilies in this room. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "kevin",
+    "emily",
+    "josh",
+    "henry",
+    "margaret"
+   ],
+   "note": ""
+  },
+  "D6": {
+   "id": "D6",
+   "chain": 3,
+   "place": "dining_room",
+   "set": "DINING ROOM (fixed layout): a long dark walnut table with white linen, tall white candles in silver candlesticks and low arrangements of orange and cream autumn flowers. KEVIN sits alone on the fireplace side of the table (a white marble fireplace with a low fire and two gold-framed oil landscapes above it behind him). EMILY and JOSH sit side by side opposite him with their backs to tall white French windows showing a deep-blue dusk lawn and the sea; Emily sits directly opposite Kevin, Josh sits to Emily's right. At the head of the table the late father's tall carved chair stands EMPTY and pushed in, with no place setting. Behind the head of the table: a walnut sideboard with crystal decanters, a wine bottle, a silver gravy boat and covered silver serving bowls, next to the open double doorway to the hall. At the opposite end, behind the foot of the table: a tall walnut china cabinet with white porcelain between two brass wall sconces. No mirrors in the room. Only these three places are set; all other chairs are empty.",
+   "light": "warm candlelight and soft chandelier light, deep-blue dusk in the French windows",
+   "table": "TABLE STATE: in the middle of the meal - each of the three plates has sliced turkey, mashed potatoes, green beans and gravy, partly eaten; the carved turkey on its silver platter in the middle; bowls of potatoes and green beans; a silver gravy boat; glasses of white wine half full; napkins on laps.",
+   "people": [
+    "kevin",
+    "margaret",
+    "emily",
+    "josh"
+   ],
+   "composition": "Medium shot, 40 mm, a few minutes later, camera standing beside the father's empty chair at the head of the table and looking down the table toward its foot (so the walnut china cabinet and the brass sconces are in the background, NOT the sideboard): KEVIN seated on the RIGHT side of the frame in three-quarter view facing left across the table, his plate with turkey and potatoes in front of him and his black phone lying FACE UP on the linen to the left of his plate, his wine glass to the right of it. MARGARET stands at Kevin's side nearer the camera, leaning in, setting a small separate silver dish of stuffing beside his plate. On the LEFT side of the frame, across the table, JOSH (nearer the camera) and EMILY (farther, directly opposite Kevin) sit in three-quarter view facing right, eating, the French windows with dusk on the left edge. Henry is not in this shot. Four people, all faces visible. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "kevin",
+    "margaret",
+    "emily",
+    "josh"
+   ],
+   "note": ""
+  },
+  "D10": {
+   "id": "D10",
+   "chain": 3,
+   "place": "dining_room",
+   "set": "DINING ROOM (fixed layout): a long dark walnut table with white linen, tall white candles in silver candlesticks and low arrangements of orange and cream autumn flowers. KEVIN sits alone on the fireplace side of the table (a white marble fireplace with a low fire and two gold-framed oil landscapes above it behind him). EMILY and JOSH sit side by side opposite him with their backs to tall white French windows showing a deep-blue dusk lawn and the sea; Emily sits directly opposite Kevin, Josh sits to Emily's right. At the head of the table the late father's tall carved chair stands EMPTY and pushed in, with no place setting. Behind the head of the table: a walnut sideboard with crystal decanters, a wine bottle, a silver gravy boat and covered silver serving bowls, next to the open double doorway to the hall. At the opposite end, behind the foot of the table: a tall walnut china cabinet with white porcelain between two brass wall sconces. No mirrors in the room. Only these three places are set; all other chairs are empty.",
+   "light": "warm candlelight and soft chandelier light, deep-blue dusk in the French windows",
+   "table": "TABLE STATE: in the middle of the meal - each of the three plates has sliced turkey, mashed potatoes, green beans and gravy, partly eaten; the carved turkey on its silver platter in the middle; bowls of potatoes and green beans; a silver gravy boat; glasses of white wine half full; napkins on laps.",
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "composition": "Medium shot, 40 mm, from behind Kevin's LEFT shoulder: Kevin's shoulder in the midnight-blue suit and the back of his dark hair soft in the RIGHT foreground, his black phone lying FACE DOWN by his plate. Across the table, facing the camera three-quarter: EMILY right of center (directly opposite Kevin) and JOSH left of center beside her, their half-eaten plates in front of them, glasses of white wine; the French windows with dusk behind them. At the LEFT edge, in the soft background: the head of the table with the father's empty carved chair, and behind it HENRY standing at the sideboard holding a wine bottle, next to the open doorway to the hall. Margaret is not in the room. Four people. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "note": ""
+  },
+  "C0": {
+   "id": "C0",
+   "chain": 4,
+   "place": "front_porch",
+   "set": "FRONT PORCH OUTSIDE (fixed): pale limestone facade of the mansion, wide limestone steps, a tall dark-wood front door with a narrow glass side window, two brass lanterns glowing warm on either side of the door, glass candle lanterns on the steps, a small round brass doorbell button set in the stone to the right of the door frame, trimmed boxwood and autumn shrubs, deep-blue dusk sky.",
+   "light": "dusk: deep-blue sky, warm light from the brass lanterns and the glowing windows, damp stone",
+   "table": "",
+   "people": [
+    "claire"
+   ],
+   "composition": "Medium shot from the side of the porch, 40 mm, camera at the left end of the top step looking along the facade: CLAIRE stands on the top step on the right third of the frame, in profile facing right toward the door, the old tan paper envelope held against her chest in her left hand. Behind her: the pale limestone facade with a glowing brass lantern, boxwood and the dusk garden. The door itself is only a narrow strip at the right edge of the frame and does NOT fill the background; the round brass doorbell button is visible on the stone at the right edge, at her shoulder height. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "claire"
+   ],
+   "note": ""
+  },
+  "C3": {
+   "id": "C3",
+   "chain": 6,
+   "place": "dining_room",
+   "set": "DINING ROOM (fixed layout): a long dark walnut table with white linen, tall white candles in silver candlesticks and low arrangements of orange and cream autumn flowers. KEVIN sits alone on the fireplace side of the table (a white marble fireplace with a low fire and two gold-framed oil landscapes above it behind him). EMILY and JOSH sit side by side opposite him with their backs to tall white French windows showing a deep-blue dusk lawn and the sea; Emily sits directly opposite Kevin, Josh sits to Emily's right. At the head of the table the late father's tall carved chair stands EMPTY and pushed in, with no place setting. Behind the head of the table: a walnut sideboard with crystal decanters, a wine bottle, a silver gravy boat and covered silver serving bowls, next to the open double doorway to the hall. At the opposite end, behind the foot of the table: a tall walnut china cabinet with white porcelain between two brass wall sconces. No mirrors in the room. Only these three places are set; all other chairs are empty.",
+   "light": "warm candlelight and soft chandelier light, deep-blue dusk in the French windows",
+   "table": "TABLE STATE: late in the meal - plates mostly eaten with leftovers and used cutlery laid across them, crumbs on the linen, the carved turkey mostly gone, glasses with a little white wine left, one napkin crumpled beside a plate.",
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "composition": "Medium shot, 35 mm, from the foot of the table looking toward the head (the empty carved chair and the sideboard in the soft background): EMILY seated on the RIGHT side facing left in three-quarter view, JOSH seated to her right (a little farther from the camera), his glass of white wine in front of him; HENRY stands bent down at Emily's side nearer the camera, his head close to her ear; on the LEFT side, KEVIN seated in profile facing them across the table. The French windows with dusk behind Emily and Josh. Exactly four people, all faces visible. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "note": ""
+  },
+  "C4": {
+   "id": "C4",
+   "chain": 7,
+   "place": "grand_hall",
+   "set": "GRAND HALL (fixed layout, described as seen from the middle of the hall facing the staircase wall): pale marble floor with a dark red Persian runner; cream wall paneling; a crystal chandelier. On the LEFT wall: the tall dark-wood front door (closed) with a narrow glass side window showing blue dusk; beside the door a small round walnut table with a tall crystal vase. In the CENTER background: a wide curved staircase with a white banister and dark wooden handrail. On the wall at the foot of the staircase hangs ONE large oil portrait in a gold frame: the family's late mother, an elegant blonde woman about 55 in a navy dress. On the RIGHT wall: a wide open doorway to the dining room with warm candlelight beyond it.",
+   "light": "early evening: warm chandelier and wall-lamp light, deep-blue dusk in the door glass",
+   "table": "",
+   "people": [
+    "claire",
+    "henry",
+    "emily",
+    "kevin",
+    "josh"
+   ],
+   "composition": "Medium-wide side view of the hall, 35 mm: on the LEFT, CLAIRE stands just inside the closed front door in her buttoned green coat, holding the envelope with both hands, the bag at her hip; HENRY stands beside her on her right, facing the family, hands at his sides; beside the door the round walnut table with the white lilies in the crystal vase. From the RIGHT, coming from the dining room doorway, EMILY (front), KEVIN (just behind her right shoulder) and JOSH (behind them, holding a glass of white wine) have just stopped about two meters from Claire, facing her in three-quarter view. The staircase and the mother's portrait in the soft center background. Exactly five people, every face clearly visible, every person appears once. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "claire",
+    "henry",
+    "emily",
+    "kevin",
+    "josh"
+   ],
+   "note": ""
+  },
+  "C7": {
+   "id": "C7",
+   "chain": 7,
+   "place": "grand_hall",
+   "set": "GRAND HALL (fixed layout, described as seen from the middle of the hall facing the staircase wall): pale marble floor with a dark red Persian runner; cream wall paneling; a crystal chandelier. On the LEFT wall: the tall dark-wood front door (closed) with a narrow glass side window showing blue dusk; beside the door a small round walnut table with a tall crystal vase. In the CENTER background: a wide curved staircase with a white banister and dark wooden handrail. On the wall at the foot of the staircase hangs ONE large oil portrait in a gold frame: the family's late mother, an elegant blonde woman about 55 in a navy dress. On the RIGHT wall: a wide open doorway to the dining room with warm candlelight beyond it.",
+   "light": "early evening: warm chandelier and wall-lamp light, deep-blue dusk in the door glass",
+   "table": "",
+   "people": [
+    "claire",
+    "emily",
+    "kevin",
+    "josh",
+    "henry"
+   ],
+   "composition": "Medium shot, 40 mm. In this shot the camera stands near the dining room doorway and looks the other way, toward the front door: the closed front door and the walnut table with the lilies are in the background center, the foot of the staircase with the mother's portrait at the RIGHT edge. CLAIRE on the left, facing right in three-quarter view, holding the envelope with both hands; EMILY on the right, facing her in three-quarter view; KEVIN just behind Emily's right shoulder, one step forward, face visible; JOSH at the right edge behind them holding his lowered glass of white wine. In the background between them, beside the closed front door, HENRY stands alone, hands at his sides, next to the walnut table with the white lilies in the crystal vase. Exactly five people, every face visible, Henry appears once. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "claire",
+    "emily",
+    "kevin",
+    "josh",
+    "henry"
+   ],
+   "note": ""
+  },
+  "C12f": {
+   "id": "C12f",
+   "chain": 8,
+   "place": "grand_hall",
+   "set": "",
+   "light": "early evening: warm chandelier and wall-lamp light, deep-blue dusk in the door glass",
+   "table": "",
+   "people": [
+    "richard"
+   ],
+   "composition": "Close insert, 85 mm: an old faded color photograph from 1998, slightly bent at one corner, held in a woman's fingers (coral silk sleeve, thin silver bracelet on the right wrist). In the photo: a younger Richard Carver, about 44, in a plaid shirt, outdoors near a harbor, smiling warmly and openly while holding a newborn baby wrapped in a white blanket. The hall soft and out of focus behind. No other people in the shot except inside the photo.",
+   "refs": [
+    "richard"
+   ],
+   "note": "Richard's passport is used as the reference so the face matches."
+  },
+  "C12b": {
+   "id": "C12b",
+   "chain": 8,
+   "place": "grand_hall",
+   "set": "",
+   "light": "early evening: warm chandelier and wall-lamp light, deep-blue dusk in the door glass",
+   "table": "",
+   "people": [],
+   "composition": "Close insert, 85 mm: the BACK of the same old photograph held in the same woman's fingers (coral silk sleeve, thin silver bracelet): faded handwriting in blue ink that cannot be read, and the year 1998 written clearly in the lower right corner. This handwriting and 1998 are the only writing in the image. The hall soft behind. No people.",
+   "refs": [],
+   "note": ""
+  },
+  "C13": {
+   "id": "C13",
+   "chain": 9,
+   "place": "grand_hall",
+   "set": "GRAND HALL (fixed layout, described as seen from the middle of the hall facing the staircase wall): pale marble floor with a dark red Persian runner; cream wall paneling; a crystal chandelier. On the LEFT wall: the tall dark-wood front door (closed) with a narrow glass side window showing blue dusk; beside the door a small round walnut table with a tall crystal vase. In the CENTER background: a wide curved staircase with a white banister and dark wooden handrail. On the wall at the foot of the staircase hangs ONE large oil portrait in a gold frame: the family's late mother, an elegant blonde woman about 55 in a navy dress. On the RIGHT wall: a wide open doorway to the dining room with warm candlelight beyond it.",
+   "light": "early evening: warm chandelier and wall-lamp light, deep-blue dusk in the door glass",
+   "table": "",
+   "people": [
+    "margaret",
+    "emily"
+   ],
+   "composition": "Medium shot, 50 mm, camera standing beside the front door and looking across the hall toward the open dining room doorway: in the RIGHT foreground, soft, EMILY in three-quarter view, head bowed, holding the old photograph low in her right hand with its back (the side with the handwriting and 1998) facing up. Behind Emily, in the middle distance, MARGARET has just come through the dining room doorway carrying a silver tray with the whole lemon tart and three small plates, facing the camera, still smiling. Kevin, Josh, Claire and Henry stand just outside the frame. Only Margaret and Emily are in this shot. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "refs": [
+    "margaret",
+    "emily"
+   ],
+   "note": ""
+  }
+ },
+ "clips": [
+  {
+   "id": "K1a",
+   "chain": 1,
+   "start": "frame:K1",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-2 s: Henry takes two calm steps along the island toward Margaret and sets the wine bottle down on the marble next to the bowl of lemons, letting go of it. Margaret keeps stirring, eyes on the saucepan. 2-6 s: Henry straightens up, clasps his hands behind his back, looks at Margaret and says his line dryly; on the word 'Early' Margaret's spoon stops moving.",
+   "lines": [
+    [
+     "henry",
+     "Mr. Kevin called. He's coming. Early, he said."
+    ]
+   ],
+   "people": [
+    "margaret",
+    "henry"
+   ],
+   "end": "Margaret behind the island left of center holding the wooden spoon still in the saucepan, looking at the pot; Henry at the island right of center, hands behind his back, looking at her; the wine bottle on the island.",
+   "sound": "soft kitchen sounds, a saucepan simmering",
+   "objects": "",
+   "script": "K2"
+  },
+  {
+   "id": "K1b",
+   "chain": 1,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Very slow push in toward Margaret, Henry stays at the right edge of the frame.",
+   "timeline": "0-1 s: Margaret turns her head to Henry in disbelief, the wooden spoon still in her right hand. 1-6 s: she says her line, raising her eyebrows and giving one short laugh on 'Thirty years'; Henry does not move, hands behind his back, perfectly straight face. 6-7 s: Margaret shakes her head with a small smile and lays the spoon across the saucepan.",
+   "lines": [
+    [
+     "margaret",
+     "Early? Kevin? Thirty years, that boy was never early for anything."
+    ]
+   ],
+   "people": [
+    "margaret",
+    "henry"
+   ],
+   "end": "Medium two-shot: Margaret in the center-left facing Henry, smiling, hands free; Henry at the right edge in three-quarter profile, hands behind his back.",
+   "sound": "soft kitchen sounds",
+   "objects": "",
+   "script": "K3"
+  },
+  {
+   "id": "K2a",
+   "chain": 1,
+   "start": "prev",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "The camera slowly arcs a little to the right around the end of the island so Henry's face turns more toward the camera; Margaret stays in frame on the left.",
+   "timeline": "0-3 s: Henry says his line with a perfectly straight face, looking at Margaret. 3-6 s: Margaret bursts out laughing and puts her right hand flat on her chest; Henry allows the corner of his mouth to move a millimeter.",
+   "lines": [
+    [
+     "henry",
+     "Then I'll count the silver twice."
+    ]
+   ],
+   "people": [
+    "margaret",
+    "henry"
+   ],
+   "end": "Two-shot across the island corner: Margaret on the left laughing, hand on her chest; Henry on the right, three-quarter to camera; the lemon tart on its rack between them in the foreground.",
+   "sound": "soft kitchen sounds, Margaret's laugh",
+   "objects": "",
+   "script": "K4"
+  },
+  {
+   "id": "K2b",
+   "chain": 1,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera: keep the same two-shot across the island corner, both faces visible the whole time.",
+   "timeline": "0-2 s: Margaret's laugh fades; she lowers her hand from her chest and looks down at the lemon tart on the cooling rack between them. 2-3 s: she touches the edge of the rack with two fingers of her right hand. 3-8 s: she says her line softly and slowly, not looking at Henry, with a short pause after 'Richard'; her eyes get wet. Henry, in three-quarter view on the right, listens with his mouth closed and his face softening.",
+   "lines": [
+    [
+     "margaret",
+     "First Thanksgiving without Richard... I made his lemon tart anyway."
+    ]
+   ],
+   "people": [
+    "margaret",
+    "henry"
+   ],
+   "end": "The same two-shot: Margaret on the left looking down at the tart, two fingers on the rack; Henry on the right in three-quarter view, his face clearly visible, looking at her.",
+   "sound": "quiet kitchen, the gravy saucepan simmering",
+   "objects": "",
+   "script": "K5"
+  },
+  {
+   "id": "K3",
+   "chain": 1,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Very slow push in toward Henry; Margaret stays in the left part of the frame.",
+   "timeline": "0-1 s: Henry looks at the tart, then at Margaret. 1-6 s: he nods gently and says his line warmly, quietly and unhurriedly. 6-8 s: Margaret turns away toward the dark window behind her, her back to the camera, and wipes her eyes with the back of her right hand; Henry looks aside, pretending not to see.",
+   "lines": [
+    [
+     "henry",
+     "Good. Somebody in this house should still do what he liked."
+    ]
+   ],
+   "people": [
+    "henry",
+    "margaret"
+   ],
+   "end": "Henry in three-quarter view looking aside; Margaret on the left with her back to the camera, facing the window.",
+   "sound": "quiet kitchen, the gravy saucepan simmering",
+   "objects": "",
+   "script": "K6-K7"
+  },
+  {
+   "id": "H2a",
+   "chain": 2,
+   "start": "frame:H2",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Henry gives a slight bow of the head. 1-7 s: Henry says his line slowly and politely, with a small pause after 'Mr. Kevin' and after 'Happy Thanksgiving', and on 'May I take your coat?' he gestures with his open right hand toward Kevin's coat. Kevin listens with his mouth closed, smiles politely and nods once, the lilies in his left hand. 7-8 s: both still.",
+   "lines": [
+    [
+     "henry",
+     "Good evening, Mr. Kevin. Happy Thanksgiving. May I take your coat?"
+    ]
+   ],
+   "people": [
+    "henry",
+    "kevin_coat"
+   ],
+   "end": "Kevin still outside on the doormat with the lilies in his left hand; Henry inside, his right hand lowered again.",
+   "sound": "cool evening air through the open door, distant sea",
+   "objects": "",
+   "script": "H2-H2b"
+  },
+  {
+   "id": "H2b",
+   "chain": 2,
+   "start": "prev",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-2 s: Kevin steps over the threshold into the hall and stops one step from Henry. 2-5 s: looking at Henry with a friendly half-smile, he says his line. Henry answers only with a slight bow, mouth closed. 5-6 s: both still; the lilies stay in Kevin's left hand.",
+   "lines": [
+    [
+     "kevin",
+     "Henry. You haven't aged a day."
+    ]
+   ],
+   "people": [
+    "henry",
+    "kevin_coat"
+   ],
+   "end": "Kevin inside the hall in his charcoal overcoat, lilies in his left hand, facing Henry; Henry beside the open door.",
+   "sound": "footsteps on marble",
+   "objects": "",
+   "script": "H2c"
+  },
+  {
+   "id": "H2c",
+   "chain": 2,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Henry steps behind Kevin and takes the overcoat by the collar. 1-3 s: Kevin slips his right arm out of the sleeve; the lilies stay in his left hand. 3-5 s: Kevin moves the lilies to his free right hand and slips his left arm out. 5-7 s: Henry folds the overcoat over his left forearm. Nobody speaks.",
+   "lines": [],
+   "people": [
+    "henry",
+    "kevin_coat"
+   ],
+   "end": "Kevin inside the hall in his midnight-blue suit (no overcoat), the lilies in his right hand; Henry beside him holding the folded charcoal overcoat over his left forearm; the door still open behind them.",
+   "sound": "a coat rustling",
+   "objects": "overcoat: on Kevin -> over Henry's forearm; lilies: left hand -> right hand",
+   "script": "H2c (coat)"
+  },
+  {
+   "id": "H3a",
+   "chain": 2,
+   "start": "frame:H3",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Very slow push in toward Kevin and Emily.",
+   "timeline": "0-2 s: Kevin holds the lilies out toward Emily, unsure of himself, glancing at the flowers and then at her face. 2-8 s: he says his line with a nervous half-smile, pausing after 'These are...', slightly lifting his shoulders on 'So, lilies'. Emily watches him without moving. In the background Josh stays at the foot of the stairs, hands in his pockets, watching.",
+   "lines": [
+    [
+     "kevin",
+     "These are... I didn't know what you like anymore. So, lilies."
+    ]
+   ],
+   "people": [
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "end": "Kevin holding the lilies out; Emily facing him, hands still clasped; Josh in the background at the stairs under the portrait.",
+   "sound": "quiet hall, a clock ticking",
+   "objects": "",
+   "script": "H3"
+  },
+  {
+   "id": "H3b",
+   "chain": 2,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "The camera slowly drifts right and settles on Emily; Kevin's shoulder stays at the left edge and Josh stays in the background.",
+   "timeline": "0-2 s: Emily takes the lilies with both hands and holds them in front of her. 2-5 s: she looks down at the flowers and says 'I hate lilies. Mom loved them.' flatly. 5-6 s: a short pause; she looks up at Kevin. 6-8 s: she gives a small warm smile and says 'Thank you, Kevin.' Josh in the background does not move.",
+   "lines": [
+    [
+     "emily",
+     "I hate lilies. Mom loved them. ... Thank you, Kevin."
+    ]
+   ],
+   "people": [
+    "emily",
+    "kevin",
+    "josh"
+   ],
+   "end": "Emily holding the lilies in both hands, smiling at Kevin; Kevin at the left edge; Josh in the background at the stairs.",
+   "sound": "quiet hall, paper rustling",
+   "objects": "lilies: Kevin -> Emily",
+   "script": "H4"
+  },
+  {
+   "id": "H4a",
+   "chain": 2,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "The camera slowly pans right past Emily to Josh at the foot of the staircase; Kevin and Emily stay in the left part of the frame.",
+   "timeline": "0-3 s: Emily turns to the round walnut table and puts the lilies, still in their paper, into the empty crystal vase. At the same time Kevin turns toward Josh, nods once formally and says 'Josh.' 3-7 s: Josh answers dryly without taking his hands out of his pockets, one eyebrow slightly raised; Emily, beside the vase, glances at Josh with a warning look.",
+   "lines": [
+    [
+     "kevin",
+     "Josh."
+    ],
+    [
+     "josh",
+     "Kevin. You're early. That's new."
+    ]
+   ],
+   "people": [
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "end": "Wider shot: Kevin on the left facing right, Josh on the right at the foot of the stairs under the portrait, Emily between them a little back, beside the walnut table with the lilies now in the crystal vase.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "H5-H6"
+  },
+  {
+   "id": "H4b",
+   "chain": 2,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Kevin smiles easily and shrugs. 1-7 s: he answers lightly and naturally, with one small open-hand gesture on 'you know'. Josh keeps a flat expression and finally gives a short nod. Emily smiles a little, relieved. 7-8 s: Josh takes his hands out of his pockets.",
+   "lines": [
+    [
+     "kevin",
+     "Left the city at noon. Traffic on ninety-five on Thanksgiving. You know."
+    ]
+   ],
+   "people": [
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "end": "Kevin on the left, Josh on the right under the portrait, Emily between them; everyone calm.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "H7"
+  },
+  {
+   "id": "H5",
+   "chain": 2,
+   "start": "prev",
+   "seconds": 5,
+   "kind": "omni",
+   "camera": "Very slow push in on Kevin's face; the portrait stays visible in the upper right.",
+   "timeline": "0-2 s: Kevin's eyes lift past Josh to the portrait of his mother on the wall. 2-4 s: his easy smile fades for a second; he swallows. 4-5 s: he lowers his eyes and turns his head toward the dining room doorway on the right. Nobody speaks.",
+   "lines": [],
+   "people": [
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "end": "Medium close-up of Kevin looking down, the portrait soft in the upper right of the frame.",
+   "sound": "quiet hall, a clock ticking",
+   "objects": "",
+   "script": "H8"
+  },
+  {
+   "id": "D1",
+   "chain": 3,
+   "start": "frame:D1",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Very slow push in along the table.",
+   "timeline": "0-2 s: Henry finishes pouring white wine into Emily's glass and lifts the bottle; Emily nods to him. 2-4 s: Margaret sets the turkey platter down in the middle of the three places. 4-6 s: Henry and Margaret step back to the sideboard behind the empty chair and stand still. Josh and Kevin sit still. Candle flames flicker. Nobody speaks.",
+   "lines": [],
+   "people": [
+    "kevin",
+    "emily",
+    "josh",
+    "henry",
+    "margaret"
+   ],
+   "end": "The three seated at the table with the whole turkey in the middle and clean empty plates; Henry and Margaret standing still at the sideboard in the background.",
+   "sound": "soft clinking of glass and silver",
+   "objects": "table: before -> turkey on the table",
+   "script": "D1"
+  },
+  {
+   "id": "D2a",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Slow push in toward Emily; Josh beside her and Kevin's shoulder on the left stay in frame.",
+   "timeline": "0-2 s: Emily stands up at her place with her glass of white wine in her right hand. 2-6 s: she looks across at Kevin, then at Josh, and says her line with a warm, slightly emotional smile; Josh smiles up at her; Kevin, seen in three-quarter, listens.",
+   "lines": [
+    [
+     "emily",
+     "Dad hated speeches, so I'll be quick."
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry",
+    "margaret"
+   ],
+   "end": "Emily standing with the glass raised a little; Josh and Kevin seated; Henry and Margaret still at the sideboard in the background.",
+   "sound": "quiet dining room",
+   "objects": "",
+   "script": "D2"
+  },
+  {
+   "id": "D2b",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 5,
+   "kind": "omni",
+   "camera": "Static camera, then a slight tilt down to the glasses over the turkey.",
+   "timeline": "0-2 s: Emily raises her glass higher, glances for a moment at the empty chair at the head of the table, and says her line, her eyes shining. 2-4 s: Kevin and Josh raise their glasses, still seated, and the three glasses clink over the candles; Henry and Margaret at the sideboard lower their heads slightly. 4-5 s: Emily sits down.",
+   "lines": [
+    [
+     "emily",
+     "To Dad. And to Wednesdays."
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry",
+    "margaret"
+   ],
+   "end": "Emily seated again; the three glasses lowered; the turkey still whole.",
+   "sound": "crystal glasses clinking",
+   "objects": "",
+   "script": "D2-D3"
+  },
+  {
+   "id": "D3a",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "The camera slowly moves to a two-shot of Josh and Emily; Kevin stays at the left edge.",
+   "timeline": "0-1 s: Josh stands up and picks up the carving knife and fork from the platter. 1-2 s: he cuts one slice of turkey and lays it on the platter. 2-8 s: grinning at the memory, he says his line at an easy pace, pointing the carving fork briefly at the turkey on 'laser measure'; Emily starts to laugh; Kevin grins.",
+   "lines": [
+    [
+     "josh",
+     "Remember the year he decided to carve it himself? With the shipyard laser measure?"
+    ]
+   ],
+   "people": [
+    "josh",
+    "emily",
+    "kevin",
+    "henry",
+    "margaret"
+   ],
+   "end": "Josh standing with the carving knife and fork; one carved slice on the platter; Emily laughing.",
+   "sound": "a carving knife on the platter, soft laughter",
+   "objects": "table: carving starts, one slice cut",
+   "script": "D4"
+  },
+  {
+   "id": "D3b",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-6 s: Emily laughs and answers while laughing, holding up two fingers on 'two centimeters'. Josh keeps carving, chuckles with his mouth closed, and lays slices on Emily's plate and on his own plate. 6-8 s: Margaret comes from the sideboard and sets a bowl of mashed potatoes and a bowl of green beans on the table. Henry stays at the sideboard.",
+   "lines": [
+    [
+     "emily",
+     "Every slice exactly two centimeters. Took him forty minutes. Everything was cold."
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "margaret",
+    "henry"
+   ],
+   "end": "Turkey slices on Emily's and Josh's plates, Kevin's plate still empty, bowls of potatoes and green beans on the table, Josh sitting down, Margaret walking back toward the sideboard.",
+   "sound": "carving, laughter",
+   "objects": "table: before -> during (food on Emily's and Josh's plates)",
+   "script": "D5"
+  },
+  {
+   "id": "D4a",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "The camera slowly drifts a little to the left so Kevin is larger in the left half of the frame; Emily and Josh stay visible on the right, Henry and the sideboard stay in the background.",
+   "timeline": "0-2 s: Kevin lifts a slice of turkey from the platter onto his empty plate with the serving fork and adds a spoon of mashed potatoes. 2-8 s: he laughs sincerely for the first time tonight, shakes his head and says his line, tapping the table once with his fingers. 5-8 s: in the background Margaret picks up the silver gravy boat from the sideboard and walks to Kevin's side; Emily spoons green beans onto her plate; Josh eats.",
+   "lines": [
+    [
+     "kevin",
+     "And he made us say it was the best turkey of our lives."
+    ]
+   ],
+   "people": [
+    "kevin",
+    "emily",
+    "josh",
+    "margaret",
+    "henry"
+   ],
+   "end": "Kevin laughing at his place in the left half, food on his plate; Margaret arriving at his side holding the gravy boat; Emily and Josh on the right; Henry at the sideboard.",
+   "sound": "laughter, silver on china",
+   "objects": "table: during",
+   "script": "D6"
+  },
+  {
+   "id": "D4b",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Margaret leans in beside Kevin and sets the gravy boat on the table next to his plate. 1-6 s: she straightens up and says her line deadpan and unhurried, looking across the table at Emily. 6-7 s: Kevin bursts out laughing and looks up at her; Emily and Josh laugh on the right; Henry at the sideboard keeps a straight face.",
+   "lines": [
+    [
+     "margaret",
+     "It was terrible. I made a second one in the kitchen."
+    ]
+   ],
+   "people": [
+    "margaret",
+    "kevin",
+    "emily",
+    "josh",
+    "henry"
+   ],
+   "end": "Margaret standing at Kevin's side, hands folded on her apron; Kevin laughing; the gravy boat by his plate; Emily and Josh laughing on the right; Henry at the sideboard.",
+   "sound": "laughter",
+   "objects": "table: during",
+   "script": "D7"
+  },
+  {
+   "id": "D5",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 5,
+   "kind": "omni",
+   "camera": "Slow pull back to a wide shot of the whole table.",
+   "timeline": "0-5 s: everyone laughs: Emily leans against Josh's shoulder, Kevin wipes the corner of his eye with a knuckle, Josh shakes his head; Margaret walks back to the sideboard; Henry at the sideboard allows himself a tiny smile and looks down. Nobody says words.",
+   "lines": [],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "margaret",
+    "henry"
+   ],
+   "end": "Wide: the three at the table with food on their plates; Henry and Margaret at the sideboard.",
+   "sound": "warm laughter",
+   "objects": "table: during",
+   "script": "D8"
+  },
+  {
+   "id": "D6a",
+   "chain": 3,
+   "start": "frame:D6",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Margaret sets the small silver dish of stuffing down beside Kevin's plate. 1-2 s: Kevin looks at it, then up at her, surprised and touched. 2-7 s: he says his line with a boyish smile. Across the table Emily and Josh keep eating and glance at Kevin with mild amusement.",
+   "lines": [
+    [
+     "kevin",
+     "Still no onions in mine? You remember that?"
+    ]
+   ],
+   "people": [
+    "kevin",
+    "margaret",
+    "emily",
+    "josh"
+   ],
+   "end": "Margaret straightening up at Kevin's shoulder, looking down at him; Kevin smiling up at her.",
+   "sound": "silver on china, quiet talk",
+   "objects": "table: during; phone face up",
+   "script": "D9"
+  },
+  {
+   "id": "D6b",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Very slow push in on Margaret and Kevin.",
+   "timeline": "0-5 s: Margaret answers quietly and slowly, looking straight at Kevin and holding his gaze a moment too long. 5-6 s: Kevin's smile freezes for a split second; he looks down at his plate and picks up his fork. 6-8 s: Margaret turns and walks unhurriedly out of the frame past the camera toward the hall. Emily and Josh, across the table, eat and notice nothing.",
+   "lines": [
+    [
+     "margaret",
+     "I remember everything that ever happened in this house, Mr. Kevin."
+    ]
+   ],
+   "people": [
+    "margaret",
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "end": "Kevin with his fork, looking down; Margaret gone; Emily and Josh across the table.",
+   "sound": "quiet dining room, footsteps leaving",
+   "objects": "table: during",
+   "script": "D10"
+  },
+  {
+   "id": "D7a",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "The camera slowly drifts left toward Emily across the table; Kevin stays at the right edge of the frame.",
+   "timeline": "0-2 s: Kevin looks up at Emily across the table. 2-8 s: he asks his question with real interest, tilting his head; Emily puts down her fork and listens, her face brightening; Josh keeps eating.",
+   "lines": [
+    [
+     "kevin",
+     "So how's the foundation? Dad said you wanted to build a children's sailing school."
+    ]
+   ],
+   "people": [
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "end": "Emily across the table on the left, fork down, smiling; Josh beside her; Kevin at the right edge.",
+   "sound": "quiet dining room",
+   "objects": "table: during",
+   "script": "D11"
+  },
+  {
+   "id": "D7b",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Slow push in on Emily.",
+   "timeline": "0-8 s: Emily lights up and answers with passion, her right hand drawing a small horizon in the air on 'the ocean'; Josh beside her smiles at her proudly; Kevin, at the right edge, nods slightly.",
+   "lines": [
+    [
+     "emily",
+     "Next summer. Twelve boats. Kids who've never even seen the ocean from a deck."
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin"
+   ],
+   "end": "Emily smiling, hand back on the table; Josh smiling at her; Kevin at the right edge.",
+   "sound": "quiet dining room",
+   "objects": "table: during",
+   "script": "D12"
+  },
+  {
+   "id": "D8",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "The camera slowly drifts back right and settles on Kevin, with Emily and Josh soft on the left.",
+   "timeline": "0-1 s: Kevin leans back in his chair and spreads one hand casually. 1-6 s: he says his line lightly, as if it were nothing. 6-8 s: he picks up his wine glass, takes one small sip and sets it back down on the linen to the right of his plate. Across the table Emily stares at him, surprised; Josh stops chewing.",
+   "lines": [
+    [
+     "kevin",
+     "Carver Marine could donate the boats. I'll bring it to the board."
+    ]
+   ],
+   "people": [
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "end": "Kevin seated, his glass back on the table to the right of his plate, his fork beside the plate; Emily and Josh across the table; the phone face up on the left of Kevin's plate.",
+   "sound": "quiet dining room",
+   "objects": "table: during; phone face up; Kevin's glass back on the table",
+   "script": "D13"
+  },
+  {
+   "id": "D9",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 5,
+   "kind": "omni",
+   "camera": "The camera slowly tilts down to the table beside Kevin's plate.",
+   "timeline": "0-1 s: Kevin's black phone lies face up on the linen to the left of his plate; his wine glass stands to the right of the plate. 1-2 s: the phone screen lights up with a new message (only a soft glow, nothing readable). 2-4 s: Kevin's LEFT hand, with the gold watch on the wrist, calmly turns the phone face down without him looking at it. 4-5 s: his left hand moves back to the edge of his plate. Nobody speaks.",
+   "lines": [],
+   "people": [
+    "kevin"
+   ],
+   "end": "Close on the table: the phone face down to the left of Kevin's half-eaten plate, his left hand with the gold watch beside the plate, the glass on the right.",
+   "sound": "a soft phone vibration on the table",
+   "objects": "phone: face up -> face down",
+   "script": "D14"
+  },
+  {
+   "id": "D10",
+   "chain": 3,
+   "start": "frame:D10",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-4 s: Emily, touched, looks across the table at Kevin (toward the camera) and asks her question softly. 4-7 s: Josh, beside her, stops chewing, narrows his eyes and looks at Kevin with quiet suspicion; Emily does not notice. Henry stands still at the sideboard in the background.",
+   "lines": [
+    [
+     "emily",
+     "You'd do that?"
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "end": "Emily looking at Kevin, moved; Josh watching Kevin suspiciously; Henry at the sideboard.",
+   "sound": "quiet dining room",
+   "objects": "table: during; phone face down",
+   "script": "D15"
+  },
+  {
+   "id": "D11a",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "A very slight slow push in toward Emily; Kevin's shoulder stays in the foreground and Henry stays visible at the left edge.",
+   "timeline": "0-1 s: Kevin lowers his head a little (seen from behind). 1-7 s: Kevin says his line quietly; his mouth is not visible. Emily listens, her eyes filling with tears; Josh glances down at his plate. 7-8 s: silence.",
+   "lines": [
+    [
+     "kevin",
+     "I miss him too, Em. I just never knew how to say it."
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "end": "Emily close to tears, looking at Kevin; Josh looking down; Henry soft at the sideboard.",
+   "sound": "quiet dining room, candles",
+   "objects": "table: during",
+   "script": "D16"
+  },
+  {
+   "id": "D11b",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-2 s: Emily reaches across the table with her right hand (coral sleeve, silver bracelet) and puts it on Kevin's hand on the linen in the right foreground. 2-7 s: she says her line warmly with a small smile; Kevin's hand turns and squeezes hers back.",
+   "lines": [
+    [
+     "emily",
+     "Then stay for dessert. Margaret made his lemon tart."
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "end": "Emily's hand on Kevin's hand in the middle of the table; Emily smiling; Josh beside her.",
+   "sound": "quiet dining room",
+   "objects": "table: during -> late",
+   "script": "D17"
+  },
+  {
+   "id": "D12",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Emily takes her hand back while Josh raises his glass of white wine with a playful grin. 1-7 s: he says his line at an easy pace, glancing at Emily, then at Kevin. 7-8 s: Emily laughs and clinks her glass against Josh's.",
+   "lines": [
+    [
+     "josh",
+     "To the lemon tart. The only thing in this family nobody fights over."
+    ]
+   ],
+   "people": [
+    "josh",
+    "emily",
+    "kevin",
+    "henry"
+   ],
+   "end": "Josh and Emily with their glasses raised and laughing; plates mostly eaten with cutlery across them; Henry at the sideboard.",
+   "sound": "glasses clinking, laughter",
+   "objects": "table: late",
+   "script": "D18"
+  },
+  {
+   "id": "D13",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 5,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-5 s: all three laugh: Emily covers her mouth with her hand, Josh leans back laughing, Kevin's shoulders shake with laughter in the foreground; Henry at the sideboard on the left smiles faintly, holding the wine bottle. Nobody says words.",
+   "lines": [],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "end": "Everyone laughing; Henry at the sideboard holding the wine bottle.",
+   "sound": "warm laughter",
+   "objects": "table: late",
+   "script": "D19"
+  },
+  {
+   "id": "D20",
+   "chain": 3,
+   "start": "prev",
+   "seconds": 5,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: a doorbell chime sounds from the hall; the laughter dies down; Emily and Josh turn their heads toward the hall doorway on the left. 1-2 s: Henry sets the wine bottle down on the sideboard. 2-3 s: he says his line toward the table with a small bow. 3-5 s: he walks out through the open doorway to the hall and disappears.",
+   "lines": [
+    [
+     "henry",
+     "Excuse me."
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "end": "Emily, Josh and Kevin at the table looking toward the empty doorway; Henry gone.",
+   "sound": "a doorbell chime from the hall, laughter fading",
+   "objects": "table: late",
+   "script": "D20"
+  },
+  {
+   "id": "C0",
+   "chain": 4,
+   "start": "frame:C0",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Very slow push in toward her face.",
+   "timeline": "0-2 s: Claire takes a deep breath and closes her eyes for a moment. 2-6 s: she opens her eyes and whispers her line to herself, barely moving her lips. 6-8 s: she reaches out with her right hand and presses the round brass doorbell button on the stone at the right edge; she keeps her finger on it for half a second.",
+   "lines": [
+    [
+     "claire",
+     "Come on, Claire. Four hours. Don't turn around now."
+    ]
+   ],
+   "people": [
+    "claire"
+   ],
+   "end": "Claire with her hand coming down from the doorbell, the envelope at her chest, looking at the door.",
+   "sound": "quiet evening outside, distant sea, then a doorbell chime inside the house",
+   "objects": "",
+   "script": "C0 (also the teaser)"
+  },
+  {
+   "id": "C2a",
+   "chain": 5,
+   "start": "last:c2",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera (same as c2).",
+   "timeline": "0-1 s: Claire takes a breath, both hands on the envelope. 1-6.5 s: she says her line quickly and nervously, glancing past Henry into the house. Henry listens with his mouth closed, his hand on the door. 6.5-7 s: a short pause.",
+   "lines": [
+    [
+     "claire",
+     "I'm sorry, I know it's a holiday. I need to see Emily Carver."
+    ]
+   ],
+   "people": [
+    "claire",
+    "henry"
+   ],
+   "end": "Claire on the porch looking at Henry, envelope in both hands; Henry inside with his hand on the door.",
+   "sound": "quiet evening outside",
+   "objects": "",
+   "script": "C3"
+  },
+  {
+   "id": "C2b",
+   "chain": 5,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-3 s: Henry asks his question politely and unhurriedly; Claire swallows. 3-4 s: Claire hesitates and looks down at the envelope. 4-8 s: she looks up at Henry and says her line softly, with a pause after 'tell her'. Henry listens without moving his lips.",
+   "lines": [
+    [
+     "henry",
+     "May I ask who is calling, miss?"
+    ],
+    [
+     "claire",
+     "Please just tell her... it's about her father."
+    ]
+   ],
+   "people": [
+    "claire",
+    "henry"
+   ],
+   "end": "Claire on the porch looking at Henry; Henry inside with his hand on the door, studying her face.",
+   "sound": "quiet evening outside",
+   "objects": "",
+   "script": "C4-C5"
+  },
+  {
+   "id": "C2c",
+   "chain": 5,
+   "start": "prev",
+   "seconds": 5,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-2 s: Henry steps back and opens the door wider, with a small gesture of his free hand inviting her in. 2-5 s: Claire steps over the threshold into the hall and stops just inside the door, the envelope in both hands. Nobody speaks.",
+   "lines": [],
+   "people": [
+    "claire",
+    "henry"
+   ],
+   "end": "Claire just inside the hall by the door, envelope in both hands; Henry beside the open door.",
+   "sound": "a step on marble",
+   "objects": "",
+   "script": "C5 (enters)"
+  },
+  {
+   "id": "C3a",
+   "chain": 6,
+   "start": "frame:C3",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-6 s: Henry speaks quietly into Emily's ear; Emily listens and her smile fades; Josh looks up at Henry; Kevin turns his head toward them. 6-7 s: Henry straightens up.",
+   "lines": [
+    [
+     "henry",
+     "Miss Emily. A young lady at the door. She says it's about your father."
+    ]
+   ],
+   "people": [
+    "henry",
+    "emily",
+    "josh",
+    "kevin"
+   ],
+   "end": "Henry standing straight beside Emily; the three at the table looking at each other.",
+   "sound": "quiet dining room",
+   "objects": "table: late",
+   "script": "C6"
+  },
+  {
+   "id": "C3b",
+   "chain": 6,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "The camera tilts up a little as the people stand.",
+   "timeline": "0-2 s: Emily, Josh and Kevin exchange looks. 2-3 s: Emily puts her napkin on the table and stands up. 3-4 s: Josh stands up too and takes his glass of white wine with him. 4-7 s: Kevin stands up quickly on the left, buttons his jacket and says his line, already turning toward the hall doorway at the far end.",
+   "lines": [
+    [
+     "kevin",
+     "I'll come with you."
+    ]
+   ],
+   "people": [
+    "emily",
+    "josh",
+    "kevin",
+    "henry"
+   ],
+   "end": "All four standing; Josh holding his wine glass; everyone turning toward the hall.",
+   "sound": "chairs moving on the carpet",
+   "objects": "Josh takes his wine glass",
+   "script": "C7-C8"
+  },
+  {
+   "id": "C4a",
+   "chain": 7,
+   "start": "frame:C4",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-2 s: everyone stands still; Claire looks at Emily. 2-6 s: Henry turns to Claire and gestures politely toward her coat with his open hand, asking his question.",
+   "lines": [
+    [
+     "henry",
+     "Miss, may I take your coat?"
+    ]
+   ],
+   "people": [
+    "claire",
+    "henry",
+    "emily",
+    "kevin",
+    "josh"
+   ],
+   "end": "Henry's hand toward Claire's coat; the family standing on the right.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C9"
+  },
+  {
+   "id": "C4b",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Claire shakes her head and keeps her coat on, both hands on the envelope. 1-4.5 s: she answers Henry politely, calling him by name. 4.5-6 s: Emily turns her head slightly toward Henry, a tiny frown; Henry lowers his hand.",
+   "lines": [
+    [
+     "claire",
+     "No, thank you, Henry. I won't stay long."
+    ]
+   ],
+   "people": [
+    "claire",
+    "henry",
+    "emily",
+    "kevin",
+    "josh"
+   ],
+   "end": "Claire with her coat on; Henry beside her; Emily looking at Henry.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C10"
+  },
+  {
+   "id": "C5a",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Slow push in toward Emily and Claire; Henry, Kevin and Josh stay at the edges.",
+   "timeline": "0-6 s: Emily takes one step toward Claire and speaks kindly but carefully, studying her face, her hands loosely together. Claire looks back at her.",
+   "lines": [
+    [
+     "emily",
+     "I'm Emily. Do we... know each other?"
+    ]
+   ],
+   "people": [
+    "emily",
+    "claire",
+    "henry",
+    "kevin",
+    "josh"
+   ],
+   "end": "Emily and Claire facing each other about one meter apart; the others at the edges.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C11"
+  },
+  {
+   "id": "C5b",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera, then a very slow push in on Emily's face; Kevin and Josh stay visible behind her.",
+   "timeline": "0-2 s: Claire breathes in and says 'No. Not yet.' 2-4 s: a pause; she holds Emily's gaze. 4-7 s: she says 'Richard Carver was my father.' 7-8 s: Emily's face goes completely still.",
+   "lines": [
+    [
+     "claire",
+     "No. Not yet. ... Richard Carver was my father."
+    ]
+   ],
+   "people": [
+    "claire",
+    "emily",
+    "henry",
+    "kevin",
+    "josh"
+   ],
+   "end": "Emily frozen; Claire facing her; Kevin and Josh behind Emily.",
+   "sound": "quiet hall, a clock ticking",
+   "objects": "",
+   "script": "C12"
+  },
+  {
+   "id": "C6",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 5,
+   "kind": "omni",
+   "camera": "The camera slowly drifts to Emily and Josh behind her.",
+   "timeline": "0-5 s: silence. Emily stares, barely breathing. Behind her Josh slowly lowers his glass of white wine and looks at Emily. Kevin does not move. Nobody speaks.",
+   "lines": [],
+   "people": [
+    "emily",
+    "josh",
+    "kevin"
+   ],
+   "end": "Emily frozen; Josh with the glass lowered at his side; Kevin beside them.",
+   "sound": "silence, a clock ticking",
+   "objects": "",
+   "script": "C13"
+  },
+  {
+   "id": "C7a",
+   "chain": 7,
+   "start": "frame:C7",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Kevin steps half a step forward, between Emily and Claire. 1-8 s: he speaks calmly and coolly, like at a board meeting, one hand slightly raised, palm down; on 'Leave your number with Henry' he nods toward Henry by the door. Claire does not look at him; she keeps looking at Emily.",
+   "lines": [
+    [
+     "kevin",
+     "Miss, it's a family holiday. Leave your number with Henry. Our lawyer will call you."
+    ]
+   ],
+   "people": [
+    "kevin",
+    "claire",
+    "emily",
+    "josh",
+    "henry"
+   ],
+   "end": "Kevin half a step forward; Claire looking past him at Emily.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C14"
+  },
+  {
+   "id": "C7b",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Slow push in toward Claire.",
+   "timeline": "0-8 s: Claire ignores Kevin and answers looking only at Emily, her voice trembling but firm. Kevin's jaw tightens. Emily listens without moving.",
+   "lines": [
+    [
+     "claire",
+     "I didn't come for lawyers. I came to you. Everyone says you're the fair one."
+    ]
+   ],
+   "people": [
+    "claire",
+    "kevin",
+    "emily",
+    "josh",
+    "henry"
+   ],
+   "end": "Claire looking at Emily; Kevin tense beside Emily.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C15"
+  },
+  {
+   "id": "C8",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Very slow push in toward Henry in the background; Claire stays on the left, Emily and Kevin stay on the right, all still in the frame.",
+   "timeline": "0-1 s: Emily narrows her eyes. 1-5 s: she says her line slowly, looking at Claire. 5-7 s: in the background Henry keeps a perfectly still face, but his eyes drop to the floor. Claire and Kevin do not move their lips. There is only ONE Henry.",
+   "lines": [
+    [
+     "emily",
+     "Wait. You called him Henry. Nobody told you his name."
+    ]
+   ],
+   "people": [
+    "emily",
+    "claire",
+    "henry",
+    "kevin",
+    "josh"
+   ],
+   "end": "A little closer than before: Claire on the left, Emily and Kevin on the right, Josh at the right edge, Henry in the background by the door with his eyes down.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C16"
+  },
+  {
+   "id": "C9a",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-1 s: Claire's eyes flick to Kevin for a split second. 1-2 s: she looks back at Emily. 2-7 s: she says her line quietly, with a pause after 'My mom'. Kevin swallows.",
+   "lines": [
+    [
+     "claire",
+     "My mom... told me everything about this house."
+    ]
+   ],
+   "people": [
+    "claire",
+    "kevin",
+    "emily",
+    "josh"
+   ],
+   "end": "Claire facing Emily; Kevin and Emily on the right.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C17"
+  },
+  {
+   "id": "C9b",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 7,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-6 s: Emily answers firmly, lifting her chin; Claire holds her gaze. 6-7 s: Kevin glances at Emily.",
+   "lines": [
+    [
+     "emily",
+     "My father had two children. Kevin and me."
+    ]
+   ],
+   "people": [
+    "emily",
+    "claire",
+    "kevin",
+    "josh"
+   ],
+   "end": "Emily and Claire facing each other.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C18"
+  },
+  {
+   "id": "C10",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 8,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-3 s: Claire opens the envelope and takes out ONE old photograph; the empty envelope stays in her left hand. 3-8 s: she holds the photo out toward Emily with a slightly shaking right hand, its back toward the camera but too small and blurred to read anything, and says her line.",
+   "lines": [
+    [
+     "claire",
+     "Then tell me who this baby is. And look at the back."
+    ]
+   ],
+   "people": [
+    "claire",
+    "emily",
+    "kevin",
+    "josh"
+   ],
+   "end": "Claire holding the photo out; Emily looking at it.",
+   "sound": "quiet hall, paper",
+   "objects": "photo out of the envelope",
+   "script": "C19"
+  },
+  {
+   "id": "C11",
+   "chain": 7,
+   "start": "prev",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Slow push in on Emily's face.",
+   "timeline": "0-2 s: Emily takes the photo from Claire with her right hand (coral sleeve, silver bracelet). 2-6 s: she looks down at it, held low below the frame; her lips part; her eyes fill with tears. The photo's picture side is NOT shown. Nobody speaks.",
+   "lines": [],
+   "people": [
+    "emily",
+    "claire",
+    "kevin"
+   ],
+   "end": "Close-up of Emily looking down at the photo below the frame.",
+   "sound": "silence",
+   "objects": "photo now in Emily's hand",
+   "script": "C20 (reaction)"
+  },
+  {
+   "id": "C12f",
+   "chain": 8,
+   "start": "frame:C12f",
+   "seconds": 5,
+   "kind": "still",
+   "camera": "Slow zoom in on the still image, done in editing (no video model).",
+   "timeline": "The drawn still image of the photo; a slow 5% zoom in over 5 s. Nothing moves or changes.",
+   "lines": [],
+   "people": [],
+   "end": "The same still, slightly closer.",
+   "sound": "silence",
+   "objects": "",
+   "script": "C20"
+  },
+  {
+   "id": "C12b",
+   "chain": 8,
+   "start": "frame:C12b",
+   "seconds": 5,
+   "kind": "still",
+   "camera": "Slow zoom in on the still image, done in editing (no video model).",
+   "timeline": "The drawn still image of the back of the photo with 1998; a slow 5% zoom in over 5 s. Nothing moves or changes.",
+   "lines": [],
+   "people": [],
+   "end": "The same still, slightly closer.",
+   "sound": "silence",
+   "objects": "",
+   "script": "C21"
+  },
+  {
+   "id": "C13a",
+   "chain": 9,
+   "start": "frame:C13",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Static camera.",
+   "timeline": "0-2 s: Margaret walks two unhurried steps into the hall with the tray, smiling. 2-4 s: she sees the photo in Emily's hand and stops dead. 4-6 s: her smile disappears and her face goes pale; she stares at the photo; the tray trembles slightly in her hands. Nobody speaks.",
+   "lines": [],
+   "people": [
+    "margaret",
+    "emily"
+   ],
+   "end": "Margaret standing still in the middle distance, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground.",
+   "sound": "quiet hall",
+   "objects": "",
+   "script": "C22"
+  },
+  {
+   "id": "C13b",
+   "chain": 9,
+   "start": "prev",
+   "seconds": 6,
+   "kind": "omni",
+   "camera": "Slow push in on Margaret's face.",
+   "timeline": "0-2 s: the tray slips from Margaret's hands and falls to the marble floor; the lemon tart breaks on the floor and the small plates clatter. 2-3 s: Margaret does not look down. 3-6 s: staring at the photo, she whispers one word.",
+   "lines": [
+    [
+     "margaret",
+     "Anna..."
+    ]
+   ],
+   "people": [
+    "margaret",
+    "emily"
+   ],
+   "end": "Close on Margaret's pale face, her hands empty; the broken tart on the marble at her feet out of focus.",
+   "sound": "a silver tray clattering on marble, then silence",
+   "objects": "tray falls, tart on the floor",
+   "script": "C23 (hook)"
+  }
+ ],
+ "kept": {
+  "h1b": "Josh at the window: Kevin's car arrives. JOSH: \"He's here. Early.\" (kept from the draft)",
+  "c2": "Henry opens the door to Claire (kept from the draft, no new money)"
+ },
+ "order": [
+  "C0(teaser)",
+  "K1a",
+  "K1b",
+  "K2a",
+  "K2b",
+  "K3",
+  "h1b",
+  "H2a",
+  "H2b",
+  "H2c",
+  "H3a",
+  "H3b",
+  "H4a",
+  "H4b",
+  "H5",
+  "D1",
+  "D2a",
+  "D2b",
+  "D3a",
+  "D3b",
+  "D4a",
+  "D4b",
+  "D5",
+  "D6a",
+  "D6b",
+  "D7a",
+  "D7b",
+  "D8",
+  "D9",
+  "D10",
+  "D11a",
+  "D11b",
+  "D12",
+  "D13",
+  "C0",
+  "D20",
+  "c2",
+  "C2a",
+  "C2b",
+  "C2c",
+  "C3a",
+  "C3b",
+  "C4a",
+  "C4b",
+  "C5a",
+  "C5b",
+  "C6",
+  "C7a",
+  "C7b",
+  "C8",
+  "C9a",
+  "C9b",
+  "C10",
+  "C11",
+  "C12f",
+  "C12b",
+  "C13a",
+  "C13b"
+ ],
+ "chains": {
+  "1": "Кухня",
+  "2": "Приезд Кевина",
+  "3": "Ужин",
+  "4": "Клэр на крыльце",
+  "5": "Генри и Клэр у двери",
+  "6": "Генри зовёт Эмили",
+  "7": "Холл с Клэр",
+  "8": "Фото",
+  "9": "Маргарет роняет поднос"
+ }
+}
