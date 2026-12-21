@@ -893,7 +893,7 @@
    "start": "prev",
    "seconds": 8,
    "kind": "omni",
-   "camera": "The camera slowly drifts left toward Emily across the table; Kevin stays at the right edge of the frame.",
+   "camera": "Static camera, the same framing as the start image the whole time. JOSH (bearded man in a brown jacket) stays in his seat on the left nearest the camera and stays Josh; EMILY (blonde woman in a coral blouse) stays in her seat farther away beside him; there is only ONE Emily and ONE Josh at all times.",
    "timeline": "0-1 s: Margaret, at the right edge of the frame, finishes walking out of the frame to the right and does not come back. 0-2 s: Kevin looks up at Emily across the table. 2-8 s: he asks his question with real interest, tilting his head; Emily puts down her fork and listens, her face brightening; Josh keeps eating.",
    "lines": [
     [
@@ -1358,7 +1358,7 @@
    "start": "prev",
    "seconds": 6,
    "kind": "omni",
-   "camera": "Slow push in toward Emily and Claire; Henry, Kevin and Josh stay at the edges.",
+   "camera": "Static camera, the same framing as the start image. All five people stay in the frame the whole time: JOSH stays standing exactly where he is in the background holding his glass and never leaves or disappears; Kevin and Henry also stay where they are.",
    "timeline": "0-6 s: Emily takes one step toward Claire and speaks kindly but carefully, studying her face, her hands loosely together. Claire looks back at her.",
    "lines": [
     [
