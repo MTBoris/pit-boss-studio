@@ -919,11 +919,13 @@
    "start": "prev",
    "seconds": 5,
    "kind": "omni",
-   "camera": "The camera slowly tilts down to the table beside Kevin's plate.",
+   "camera": "The camera slowly tilts down to the table beside Kevin's plate; Emily and Josh across the table naturally leave the top of the frame as the camera tilts down.",
    "timeline": "0-1 s: Kevin's black phone lies face up on the linen to the left of his plate; his wine glass stands to the right of the plate. 1-2 s: the phone screen lights up with a new message (only a soft glow, nothing readable). 2-4 s: Kevin's LEFT hand, with the gold watch on the wrist, calmly turns the phone face down without him looking at it. 4-5 s: his left hand moves back to the edge of his plate. Nobody speaks.",
    "lines": [],
    "people": [
-    "kevin"
+    "kevin",
+    "emily",
+    "josh"
    ],
    "end": "Close on the table: the phone face down to the left of Kevin's half-eaten plate, his left hand with the gold watch beside the plate, the glass on the right.",
    "sound": "a soft phone vibration on the table",
@@ -1325,7 +1327,7 @@
    "start": "prev",
    "seconds": 5,
    "kind": "omni",
-   "camera": "The camera slowly drifts to Emily and Josh behind her.",
+   "camera": "The camera slowly drifts right to Emily, with Kevin and Josh behind her; Claire and Henry naturally leave the frame on the left as the camera drifts.",
    "timeline": "0-5 s: silence. Emily stares, barely breathing. Behind her Josh slowly lowers his glass of white wine and looks at Emily. Kevin does not move. Nobody speaks.",
    "lines": [],
    "people": [
@@ -1370,7 +1372,7 @@
    "start": "prev",
    "seconds": 8,
    "kind": "omni",
-   "camera": "Slow push in toward Claire.",
+   "camera": "A very slight slow push in toward Claire; all five people, including Henry in the background by the door, stay in the frame.",
    "timeline": "0-8 s: Claire ignores Kevin and answers looking only at Emily, her voice trembling but firm. Kevin's jaw tightens. Emily listens without moving.",
    "lines": [
     [
@@ -1385,7 +1387,7 @@
     "josh",
     "henry"
    ],
-   "end": "Claire looking at Emily; Kevin tense beside Emily.",
+   "end": "Claire on the left looking at Emily; Emily and Kevin on the right, Kevin tense; Josh at the right edge; Henry in the background by the door; all five in the frame.",
    "sound": "quiet hall",
    "objects": "",
    "script": "C15"
@@ -1434,9 +1436,10 @@
     "claire",
     "kevin",
     "emily",
-    "josh"
+    "josh",
+    "henry"
    ],
-   "end": "Claire facing Emily; Kevin and Emily on the right.",
+   "end": "Claire on the left facing Emily; Emily and Kevin on the right; Josh at the right edge; Henry in the background by the door, eyes down.",
    "sound": "quiet hall",
    "objects": "",
    "script": "C17"
@@ -1459,9 +1462,10 @@
     "emily",
     "claire",
     "kevin",
-    "josh"
+    "josh",
+    "henry"
    ],
-   "end": "Emily and Claire facing each other.",
+   "end": "Emily and Claire facing each other; Kevin and Josh on the right; Henry in the background by the door.",
    "sound": "quiet hall",
    "objects": "",
    "script": "C18"
@@ -1484,9 +1488,10 @@
     "claire",
     "emily",
     "kevin",
-    "josh"
+    "josh",
+    "henry"
    ],
-   "end": "Claire holding the photo out; Emily looking at it.",
+   "end": "Claire holding the photo out; Emily looking at it; Kevin and Josh on the right; Henry in the background by the door.",
    "sound": "quiet hall, paper",
    "objects": "photo out of the envelope",
    "script": "C19"
@@ -1497,13 +1502,15 @@
    "start": "prev",
    "seconds": 6,
    "kind": "omni",
-   "camera": "Slow push in on Emily's face.",
-   "timeline": "0-2 s: Emily takes the photo from Claire with her right hand (coral sleeve, silver bracelet). 2-6 s: she looks down at it, held low below the frame; her lips part; her eyes fill with tears. The photo's picture side is NOT shown. Nobody speaks.",
+   "camera": "Slow push in on Emily's face; Claire, Kevin, Josh and Henry naturally leave the frame as the camera moves in.",
+   "timeline": "0-2 s: Emily takes the photo from Claire with her right hand (coral sleeve, silver bracelet). 2-6 s: she looks down at it, held low below the frame; her breath catches; her eyes fill with tears. The photo's picture side is NOT shown. Nobody speaks.",
    "lines": [],
    "people": [
     "emily",
     "claire",
-    "kevin"
+    "kevin",
+    "josh",
+    "henry"
    ],
    "end": "Close-up of Emily looking down at the photo below the frame.",
    "sound": "silence",
@@ -1547,13 +1554,13 @@
    "seconds": 6,
    "kind": "omni",
    "camera": "Static camera.",
-   "timeline": "0-2 s: Margaret walks two unhurried steps into the hall with the tray, smiling. 2-4 s: she sees the photo in Emily's hand and stops dead. 4-6 s: her smile disappears and her face goes pale; she stares at the photo; the tray trembles slightly in her hands. Nobody speaks.",
+   "timeline": "0-2 s: in the foreground Emily slowly turns the photo over in her hand so the picture side faces up again (the picture stays small and soft); at the same time Margaret walks two unhurried steps into the hall with the tray, smiling. 2-4 s: over Emily's shoulder Margaret sees the picture on the photo and stops dead. 4-6 s: her smile disappears and her face goes pale; she stares at the photo; the tray trembles slightly in her hands. Nobody speaks.",
    "lines": [],
    "people": [
     "margaret",
     "emily"
    ],
-   "end": "Margaret standing still in the middle distance, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground.",
+   "end": "Margaret standing still in the middle distance, seen from the knees up, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground holding the photo picture side up.",
    "sound": "quiet hall",
    "objects": "",
    "script": "C22"
@@ -1564,8 +1571,8 @@
    "start": "prev",
    "seconds": 6,
    "kind": "omni",
-   "camera": "Slow push in on Margaret's face.",
-   "timeline": "0-2 s: the tray slips from Margaret's hands and falls to the marble floor; the lemon tart breaks on the floor and the small plates clatter. 2-3 s: Margaret does not look down. 3-6 s: staring at the photo, she whispers one word.",
+   "camera": "Static for the first 3 s (Margaret from the knees up, so the tray is seen hitting the floor), then a slow push in to a close-up of her face; the floor leaves the frame.",
+   "timeline": "0-2 s: the tray slips from Margaret's hands and falls to the marble floor; the lemon tart breaks on the floor and the small plates clatter. 2-3 s: Margaret does not look down; she keeps staring at the photo. 3-6 s: the camera moves in on her face and she whispers one word.",
    "lines": [
     [
      "margaret",
@@ -1576,9 +1583,9 @@
     "margaret",
     "emily"
    ],
-   "end": "Close on Margaret's pale face, her hands empty; the broken tart on the marble at her feet out of focus.",
+   "end": "Close-up of Margaret's pale face, staring at the photo; the floor and the broken tart are below the frame.",
    "sound": "a silver tray clattering on marble, then silence",
-   "objects": "tray falls, tart on the floor",
+   "objects": "tray falls, tart on the floor (seen only while falling)",
    "script": "C23 (hook)"
   }
  ],

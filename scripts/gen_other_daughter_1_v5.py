@@ -212,9 +212,9 @@ clip("D8", 3, "prev", 8, "The camera slowly drifts back right and settles on Kev
  [("kevin", "Carver Marine could donate the boats. I'll bring it to the board.")], ["kevin", "emily", "josh"],
  "Kevin seated, his glass back on the table to the right of his plate, his fork beside the plate; Emily and Josh across the table; the phone face up on the left of Kevin's plate.",
  "quiet dining room", objects="table: during; phone face up; Kevin's glass back on the table", script="D13")
-clip("D9", 3, "prev", 5, "The camera slowly tilts down to the table beside Kevin's plate.",
+clip("D9", 3, "prev", 5, "The camera slowly tilts down to the table beside Kevin's plate; Emily and Josh across the table naturally leave the top of the frame as the camera tilts down.",
  "0-1 s: Kevin's black phone lies face up on the linen to the left of his plate; his wine glass stands to the right of the plate. 1-2 s: the phone screen lights up with a new message (only a soft glow, nothing readable). 2-4 s: Kevin's LEFT hand, with the gold watch on the wrist, calmly turns the phone face down without him looking at it. 4-5 s: his left hand moves back to the edge of his plate. Nobody speaks.",
- [], ["kevin"],
+ [], ["kevin", "emily", "josh"],
  "Close on the table: the phone face down to the left of Kevin's half-eaten plate, his left hand with the gold watch beside the plate, the glass on the right.",
  "a soft phone vibration on the table", objects="phone: face up -> face down", script="D14")
 frame("D10", 3, "dining_room", "dining", "dining", ["emily", "josh", "kevin", "henry"],
@@ -314,7 +314,7 @@ clip("C5b", 7, "prev", 8, "Static camera, then a very slow push in on Emily's fa
  [("claire", "No. Not yet. ... Richard Carver was my father.")], ["claire", "emily", "henry", "kevin", "josh"],
  "Emily frozen; Claire facing her; Kevin and Josh behind Emily.",
  "quiet hall, a clock ticking", script="C12")
-clip("C6", 7, "prev", 5, "The camera slowly drifts to Emily and Josh behind her.",
+clip("C6", 7, "prev", 5, "The camera slowly drifts right to Emily, with Kevin and Josh behind her; Claire and Henry naturally leave the frame on the left as the camera drifts.",
  "0-5 s: silence. Emily stares, barely breathing. Behind her Josh slowly lowers his glass of white wine and looks at Emily. Kevin does not move. Nobody speaks.",
  [], ["emily", "josh", "kevin"],
  "Emily frozen; Josh with the glass lowered at his side; Kevin beside them.",
@@ -327,10 +327,10 @@ clip("C7a", 7, "frame:C7", 8, "Static camera.",
  [("kevin", "Miss, it's a family holiday. Leave your number with Henry. Our lawyer will call you.")], ["kevin", "claire", "emily", "josh", "henry"],
  "Kevin half a step forward; Claire looking past him at Emily.",
  "quiet hall", script="C14")
-clip("C7b", 7, "prev", 8, "Slow push in toward Claire.",
+clip("C7b", 7, "prev", 8, "A very slight slow push in toward Claire; all five people, including Henry in the background by the door, stay in the frame.",
  "0-8 s: Claire ignores Kevin and answers looking only at Emily, her voice trembling but firm. Kevin's jaw tightens. Emily listens without moving.",
  [("claire", "I didn't come for lawyers. I came to you. Everyone says you're the fair one.")], ["claire", "kevin", "emily", "josh", "henry"],
- "Claire looking at Emily; Kevin tense beside Emily.",
+ "Claire on the left looking at Emily; Emily and Kevin on the right, Kevin tense; Josh at the right edge; Henry in the background by the door; all five in the frame.",
  "quiet hall", script="C15")
 clip("C8", 7, "prev", 7, "Very slow push in toward Henry in the background; Claire stays on the left, Emily and Kevin stay on the right, all still in the frame.",
  "0-1 s: Emily narrows her eyes. 1-5 s: she says her line slowly, looking at Claire. 5-7 s: in the background Henry keeps a perfectly still face, but his eyes drop to the floor. Claire and Kevin do not move their lips. There is only ONE Henry.",
@@ -339,22 +339,22 @@ clip("C8", 7, "prev", 7, "Very slow push in toward Henry in the background; Clai
  "quiet hall", script="C16")
 clip("C9a", 7, "prev", 7, "Static camera.",
  "0-1 s: Claire's eyes flick to Kevin for a split second. 1-2 s: she looks back at Emily. 2-7 s: she says her line quietly, with a pause after 'My mom'. Kevin swallows.",
- [("claire", "My mom... told me everything about this house.")], ["claire", "kevin", "emily", "josh"],
- "Claire facing Emily; Kevin and Emily on the right.",
+ [("claire", "My mom... told me everything about this house.")], ["claire", "kevin", "emily", "josh", "henry"],
+ "Claire on the left facing Emily; Emily and Kevin on the right; Josh at the right edge; Henry in the background by the door, eyes down.",
  "quiet hall", script="C17")
 clip("C9b", 7, "prev", 7, "Static camera.",
  "0-6 s: Emily answers firmly, lifting her chin; Claire holds her gaze. 6-7 s: Kevin glances at Emily.",
- [("emily", "My father had two children. Kevin and me.")], ["emily", "claire", "kevin", "josh"],
- "Emily and Claire facing each other.",
+ [("emily", "My father had two children. Kevin and me.")], ["emily", "claire", "kevin", "josh", "henry"],
+ "Emily and Claire facing each other; Kevin and Josh on the right; Henry in the background by the door.",
  "quiet hall", script="C18")
 clip("C10", 7, "prev", 8, "Static camera.",
  "0-3 s: Claire opens the envelope and takes out ONE old photograph; the empty envelope stays in her left hand. 3-8 s: she holds the photo out toward Emily with a slightly shaking right hand, its back toward the camera but too small and blurred to read anything, and says her line.",
- [("claire", "Then tell me who this baby is. And look at the back.")], ["claire", "emily", "kevin", "josh"],
- "Claire holding the photo out; Emily looking at it.",
+ [("claire", "Then tell me who this baby is. And look at the back.")], ["claire", "emily", "kevin", "josh", "henry"],
+ "Claire holding the photo out; Emily looking at it; Kevin and Josh on the right; Henry in the background by the door.",
  "quiet hall, paper", objects="photo out of the envelope", script="C19")
-clip("C11", 7, "prev", 6, "Slow push in on Emily's face.",
- "0-2 s: Emily takes the photo from Claire with her right hand (coral sleeve, silver bracelet). 2-6 s: she looks down at it, held low below the frame; her lips part; her eyes fill with tears. The photo's picture side is NOT shown. Nobody speaks.",
- [], ["emily", "claire", "kevin"],
+clip("C11", 7, "prev", 6, "Slow push in on Emily's face; Claire, Kevin, Josh and Henry naturally leave the frame as the camera moves in.",
+ "0-2 s: Emily takes the photo from Claire with her right hand (coral sleeve, silver bracelet). 2-6 s: she looks down at it, held low below the frame; her breath catches; her eyes fill with tears. The photo's picture side is NOT shown. Nobody speaks.",
+ [], ["emily", "claire", "kevin", "josh", "henry"],
  "Close-up of Emily looking down at the photo below the frame.",
  "silence", objects="photo now in Emily's hand", script="C20 (reaction)")
 
@@ -374,15 +374,15 @@ clip("C12b", 8, "frame:C12b", 5, "Slow zoom in on the still image, done in editi
 frame("C13", 9, "grand_hall", "hall", "hall", ["margaret", "emily"],
  "Medium shot, 50 mm, camera standing beside the front door and looking across the hall toward the open dining room doorway: in the RIGHT foreground, soft, EMILY in three-quarter view, head bowed, holding the old photograph low in her right hand with its back (the side with the handwriting and 1998) facing up. Behind Emily, in the middle distance, MARGARET has just come through the dining room doorway carrying a silver tray with the whole lemon tart and three small plates, facing the camera, still smiling. Kevin, Josh, Claire and Henry stand just outside the frame. Only Margaret and Emily are in this shot. " + NOBODY)
 clip("C13a", 9, "frame:C13", 6, "Static camera.",
- "0-2 s: Margaret walks two unhurried steps into the hall with the tray, smiling. 2-4 s: she sees the photo in Emily's hand and stops dead. 4-6 s: her smile disappears and her face goes pale; she stares at the photo; the tray trembles slightly in her hands. Nobody speaks.",
+ "0-2 s: in the foreground Emily slowly turns the photo over in her hand so the picture side faces up again (the picture stays small and soft); at the same time Margaret walks two unhurried steps into the hall with the tray, smiling. 2-4 s: over Emily's shoulder Margaret sees the picture on the photo and stops dead. 4-6 s: her smile disappears and her face goes pale; she stares at the photo; the tray trembles slightly in her hands. Nobody speaks.",
  [], ["margaret", "emily"],
- "Margaret standing still in the middle distance, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground.",
+ "Margaret standing still in the middle distance, seen from the knees up, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground holding the photo picture side up.",
  "quiet hall", script="C22")
-clip("C13b", 9, "prev", 6, "Slow push in on Margaret's face.",
- "0-2 s: the tray slips from Margaret's hands and falls to the marble floor; the lemon tart breaks on the floor and the small plates clatter. 2-3 s: Margaret does not look down. 3-6 s: staring at the photo, she whispers one word.",
+clip("C13b", 9, "prev", 6, "Static for the first 3 s (Margaret from the knees up, so the tray is seen hitting the floor), then a slow push in to a close-up of her face; the floor leaves the frame.",
+ "0-2 s: the tray slips from Margaret's hands and falls to the marble floor; the lemon tart breaks on the floor and the small plates clatter. 2-3 s: Margaret does not look down; she keeps staring at the photo. 3-6 s: the camera moves in on her face and she whispers one word.",
  [("margaret", "Anna...")], ["margaret", "emily"],
- "Close on Margaret's pale face, her hands empty; the broken tart on the marble at her feet out of focus.",
- "a silver tray clattering on marble, then silence", objects="tray falls, tart on the floor", script="C23 (hook)")
+ "Close-up of Margaret's pale face, staring at the photo; the floor and the broken tart are below the frame.",
+ "a silver tray clattering on marble, then silence", objects="tray falls, tart on the floor (seen only while falling)", script="C23 (hook)")
 KEPT = {"h1b": "Josh at the window: Kevin's car arrives. JOSH: \"He's here. Early.\" (kept from the draft)",
         "c2": "Henry opens the door to Claire (kept from the draft, no new money)"}
 ORDER = ["C0(teaser)", "K1a", "K1b", "K2a", "K2b", "K3", "h1b", "H2a", "H2b", "H2c", "H3a", "H3b", "H4a", "H4b", "H5",
