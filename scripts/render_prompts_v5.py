@@ -59,6 +59,8 @@ def clip_prompt(c, prev):
         t.append("VOICES: " + "; ".join(V[w] for w in sp) + ".")
     else:
         t.append("Nobody speaks any words. Characters perform only their specified nonverbal actions; laughter and breathing are allowed where the action says so. No dialogue or lip synchronization.")
+    if c.get("objects"):
+        t.append("OBJECTS: " + c["objects"] + ".")
     t.append("END: " + c["end"])
     t.append("Keep the faces, ages, heights, body proportions, hair, clothes, jewelry, room, furniture sizes and light exactly as in the start image. Nobody new enters, no person appears twice, no extra reflections. Objects stay where they are unless the action says so. One continuous shot, no cuts, realistic natural movement.")
     t.append(f"SOUND: natural sound only ({c['sound']}), no music, no narration. No subtitles, captions, logos or any on-screen text.")

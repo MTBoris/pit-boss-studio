@@ -4,6 +4,7 @@ on:
     inputs:
       phase: {description: "info (free), frames, clips or voice", default: "info"}
       seed: {description: "Try generation_config.seed with this value (empty = no seed)", default: ""}
+      redo: {description: "Shoot these clips again, keeping the old take as -takeN (e.g. K1a,K1b)", default: ""}
 permissions: {contents: write}
 concurrency: {group: paid-gemini, cancel-in-progress: false}
 jobs:
@@ -30,7 +31,7 @@ jobs:
           ls -la $OUT
       - run: python scripts/budget.py status
       - name: Run phase
-        env: {KEEP_CMD: "gh release upload ${{ env.TAG }} {f} --clobber", SEED: "${{ inputs.seed }}"}
+        env: {KEEP_CMD: "gh release upload ${{ env.TAG }} {f} --clobber", SEED: "${{ inputs.seed }}", REDO: "${{ inputs.redo }}"}
         run: python scripts/od1_test.py $OUT ${{ inputs.phase }}
       - name: Keep everything
         if: always()

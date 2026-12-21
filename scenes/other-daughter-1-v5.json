@@ -302,7 +302,7 @@
    "seconds": 6,
    "kind": "omni",
    "camera": "Static camera.",
-   "timeline": "0-2 s: Henry takes two calm steps along the island toward Margaret and sets the wine bottle down on the marble next to the bowl of lemons, letting go of it. Margaret keeps stirring, eyes on the saucepan. 2-6 s: Henry straightens up, clasps his hands behind his back, looks at Margaret and says his line dryly; on the word 'Early' Margaret's spoon stops moving.",
+   "timeline": "0-2 s: Henry takes two calm steps along the island toward Margaret and sets the one wine bottle he is holding down on the marble next to the bowl of lemons, letting go of it; from now on his hands are empty. Margaret keeps stirring, eyes on the saucepan. 2-6 s: Henry straightens up, clasps his empty hands behind his back, looks at Margaret and says his line dryly; on 'Early' Margaret's spoon stops moving.",
    "lines": [
     [
      "henry",
@@ -313,9 +313,9 @@
     "margaret",
     "henry"
    ],
-   "end": "Margaret behind the island left of center holding the wooden spoon still in the saucepan, looking at the pot; Henry at the island right of center, hands behind his back, looking at her; the wine bottle on the island.",
+   "end": "Margaret behind the island left of center holding the wooden spoon still in the saucepan, looking at the pot; Henry at the island right of center, empty hands behind his back, looking at her; exactly ONE wine bottle standing on the island next to the bowl of lemons.",
    "sound": "soft kitchen sounds, a saucepan simmering",
-   "objects": "",
+   "objects": "exactly one wine bottle in the whole kitchen: Henry's hand -> the island; no second bottle ever appears",
    "script": "K2"
   },
   {

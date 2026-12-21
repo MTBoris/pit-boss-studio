@@ -66,6 +66,11 @@ def clips(out):
     seed = os.environ.get("SEED")
     for cid in CLIPS:
         c = byid[cid]; mp4 = os.path.join(out, R.FN(cid))
+        if cid in os.environ.get("REDO", "").split(",") and os.path.exists(mp4):  # keep the paid take under another name, then shoot again
+            n = 1
+            while os.path.exists(mp4.replace(".mp4", f"-take{n}.mp4")):
+                n += 1
+            os.rename(mp4, mp4.replace(".mp4", f"-take{n}.mp4"))
         if os.path.exists(mp4):
             last_frame(mp4, os.path.join(out, R.LAST(cid))); continue
         if cid == "C2b":
