@@ -5,6 +5,7 @@ on:
       phase: {description: "frames, clips or voice", default: "frames"}
       ids: {description: "Comma-separated ids (frames: K1,H2,...; clips: one per chain, e.g. K1a,H2a)", required: true}
       redo: {description: "Shoot these clips again, keeping the old take as -takeN", default: ""}
+      skip: {description: "Clips left out for now (the next clip continues from the one before them)", default: "H2c,H4a,H4b,H5,D5,D13,C6"}
 permissions: {contents: write}
 concurrency: {group: paid-gemini, cancel-in-progress: false}
 jobs:
@@ -33,7 +34,7 @@ jobs:
           ls -la $OUT
       - run: python scripts/budget.py status
       - name: Run phase
-        env: {KEEP_CMD: "gh release upload ${{ env.TAG }} {f} --clobber", REDO: "${{ inputs.redo }}"}
+        env: {KEEP_CMD: "gh release upload ${{ env.TAG }} {f} --clobber", REDO: "${{ inputs.redo }}", SKIP: "${{ inputs.skip }}"}
         run: python scripts/od1_shoot.py $OUT ${{ inputs.phase }} "${{ inputs.ids }}"
       - name: Keep everything
         if: always()

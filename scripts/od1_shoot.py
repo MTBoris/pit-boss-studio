@@ -29,7 +29,18 @@ for _n in ("record", "check"):  # the ledger is one file per run: serialize writ
     setattr(budget, _n, _locked(getattr(budget, _n)))
 BYID = {c["id"]: c for c in R.C}
 ROOM_REF = {"D1": "C3", "D10": "C3"}  # drawn again with the approved C3 frame as the room reference
-PREV = {R.C[i]["id"]: R.C[i - 1] for i in range(1, len(R.C)) if R.C[i]["start"] == "prev"}
+SKIP = set(x for x in os.environ.get("SKIP", "").split(",") if x)  # clips left out for now: the next clip continues from the one before them
+
+
+def _prev(i):
+    j = i - 1
+    while R.C[j]["id"] in SKIP:
+        j -= 1
+    assert R.C[j]["chain"] == R.C[i]["chain"], R.C[i]["id"]
+    return R.C[j]
+
+
+PREV = {R.C[i]["id"]: _prev(i) for i in range(1, len(R.C)) if R.C[i]["start"] == "prev"}
 
 
 def sh(*a):

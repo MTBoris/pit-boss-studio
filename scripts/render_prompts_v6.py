@@ -9,7 +9,7 @@ NAME = {"emily": "Emily", "kevin": "Kevin", "kevin_coat": "Kevin", "josh": "Josh
 OMNI, IMG = 0.07, 0.0504
 VERTEX = {"720p": 5792 * 17.5e-6, "1080p": 8688 * 17.5e-6, "4K": 17376 * 17.5e-6}
 SHORT = {
- "emily": "39, long golden blonde hair, coral silk blouse, silver bracelet on her right wrist",
+ "emily": "39, long golden blonde hair, coral silk blouse, CREAM tailored trousers (never black or dark), silver bracelet on her right wrist",
  "kevin": "44, dark brown hair gray at the temples, small scar under his lower lip, midnight-blue suit, gold watch on his left wrist",
  "kevin_coat": "44, dark brown hair gray at the temples, small scar under his lower lip, long charcoal overcoat over a midnight-blue suit",
  "josh": "42, short beard, brown wool jacket over a navy sweater",
