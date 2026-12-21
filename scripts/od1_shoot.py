@@ -48,6 +48,13 @@ def keep(path):
 def frames(out, ids):
     import gemini_image, images
     st = gemini_image.style(); cast = json.load(open(os.path.join(budget.CHARS, "cast.json")))
+    for fid in os.environ.get("REDO", "").split(","):
+        png = os.path.join(out, R.FR(fid)) if fid else ""
+        if fid in ids and os.path.exists(png):  # keep the paid drawing under another name, then draw again
+            n = 1
+            while os.path.exists(png.replace(".png", f"-take{n}.png")):
+                n += 1
+            os.rename(png, png.replace(".png", f"-take{n}.png")); keep(png.replace(".png", f"-take{n}.png"))
     todo = [f for f in ids if not os.path.exists(os.path.join(out, R.FR(f)))]
     budget.check(len(todo) * budget.image_price(st["image_model"], st["image_size"], "standard"), "OD1 v6 frames")
     for fid in todo:

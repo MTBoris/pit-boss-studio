@@ -98,54 +98,54 @@ clip("K3", 1, "prev", 8, "Very slow push in toward Henry; Margaret stays in the 
  "quiet kitchen, the gravy saucepan simmering", script="K6-K7")
 # ======================= CHAIN 2: KEVIN ARRIVES (frames H2, H3) =======================
 frame("H2", 2, "front_porch", "porch_in", "porch", ["henry", "kevin_coat"],
- "Medium-wide shot from inside the hall, 35 mm, exactly the same camera position and composition as the shot where Henry later opens the door to Claire: HENRY stands inside on the right, in three-quarter profile facing left, one hand on the edge of the open door. KEVIN stands OUTSIDE on the porch on the left half of the frame, on the doormat just beyond the threshold, facing Henry and the camera three-quarter, wearing a long dark charcoal overcoat over his suit, holding a bouquet of white lilies wrapped in cream paper in his LEFT hand, a little awkwardly, like a folder. Both seen from the knees up, both faces clearly visible. " + NOBODY,
+ "Medium-wide shot from inside the hall, 35 mm, exactly the same camera position and composition as the shot where Henry later opens the door to Claire: HENRY stands inside on the right, in three-quarter profile facing left, one hand on the edge of the open door. KEVIN stands OUTSIDE on the porch on the left half of the frame, on the doormat just beyond the threshold, facing Henry and the camera three-quarter, wearing a long dark charcoal overcoat over his suit, holding a bouquet of white lilies wrapped in cream paper in front of his chest with both hands, a little awkwardly. Both seen from the knees up, both faces clearly visible. " + NOBODY,
  note="Same composition as the kept clip c2, so the door looks the same both times.")
 clip("H2a", 2, "frame:H2", 8, "Static camera.",
- "0-1 s: Henry gives a slight bow of the head. 1-7 s: Henry says his line slowly and politely, with a small pause after 'Mr. Kevin' and after 'Happy Thanksgiving', and on 'May I take your coat?' he gestures with his open right hand toward Kevin's coat. Kevin listens with his mouth closed, smiles politely and nods once, the lilies in his left hand. 7-8 s: both still.",
+ "0-1 s: Henry gives a slight bow of the head. 1-7 s: Henry says his line slowly and politely, with a small pause after 'Mr. Kevin' and after 'Happy Thanksgiving', and on 'May I take your coat?' he gestures with his free hand toward Kevin's coat. Kevin listens with his mouth closed, smiles politely and nods once, holding the lilies with both hands. 7-8 s: both still.",
  [("henry", "Good evening, Mr. Kevin. Happy Thanksgiving. May I take your coat?")], ["henry", "kevin_coat"],
- "Kevin still outside on the doormat with the lilies in his left hand; Henry inside, his right hand lowered again.",
+ "Kevin still outside on the doormat holding the lilies with both hands; Henry inside, his free hand lowered again.",
  "cool evening air through the open door, distant sea", script="H2-H2b")
 clip("H2b", 2, "prev", 6, "Static camera.",
- "0-2 s: Kevin steps over the threshold into the hall and stops one step from Henry. 2-5 s: looking at Henry with a friendly half-smile, he says his line. Henry answers only with a slight bow, mouth closed. 5-6 s: both still; the lilies stay in Kevin's left hand.",
+ "0-2 s: Kevin steps over the threshold into the hall and stops one step from Henry. 2-5 s: looking at Henry with a friendly half-smile, he says his line. Henry answers only with a slight bow, mouth closed. 5-6 s: both still; Kevin still holds the lilies with both hands.",
  [("kevin", "Henry. You haven't aged a day.")], ["henry", "kevin_coat"],
- "Kevin inside the hall in his charcoal overcoat, lilies in his left hand, facing Henry; Henry beside the open door.",
+ "Kevin inside the hall in his charcoal overcoat, holding the lilies with both hands, facing Henry; Henry beside the open door.",
  "footsteps on marble", script="H2c")
 clip("H2c", 2, "prev", 7, "Static camera.",
- "0-1 s: Henry steps behind Kevin and takes the overcoat by the collar. 1-3 s: Kevin slips his right arm out of the sleeve; the lilies stay in his left hand. 3-5 s: Kevin moves the lilies to his free right hand and slips his left arm out. 5-7 s: Henry folds the overcoat over his left forearm. Nobody speaks.",
+ "0-1 s: Henry steps behind Kevin and takes the overcoat by the collar. 1-3 s: Kevin takes the lilies into his left hand only and slips his right arm out of the sleeve. 3-5 s: Kevin moves the lilies to his free right hand and slips his left arm out. 5-7 s: Henry folds the overcoat over his left forearm. Nobody speaks.",
  [], ["henry", "kevin_coat"],
  "Kevin inside the hall in his midnight-blue suit (no overcoat), the lilies in his right hand; Henry beside him holding the folded charcoal overcoat over his left forearm; the door still open behind them.",
  "a coat rustling", objects="overcoat: on Kevin -> over Henry's forearm; lilies: left hand -> right hand", script="H2c (coat)")
 frame("H3", 2, "grand_hall", "hall", "hall", ["kevin", "emily", "josh"],
- "Medium-wide side view of the hall, 35 mm, camera at chest height: the closed front door on the far LEFT; beside it the small round walnut table with an EMPTY tall crystal vase half filled with water. KEVIN stands left of center in his midnight-blue suit (no overcoat), facing right in three-quarter view, holding the white lilies in cream paper in his right hand. EMILY stands right of center about one meter from him, facing him in three-quarter view, her hands empty and loosely clasped in front of her. JOSH stands farther back on the right at the foot of the staircase, both hands in his trouser pockets, watching. The mother's gold-framed portrait hangs on the wall above and behind Josh, clearly visible. Henry has already left with the coat. All three faces clearly visible. " + NOBODY)
+ "Medium-wide side view of the hall, 35 mm, camera at chest height: the closed front door on the far LEFT; beside it the small round walnut table with an EMPTY tall crystal vase half filled with water. KEVIN stands left of center in his midnight-blue suit (no overcoat), facing right in three-quarter view, holding the white lilies in cream paper in his right hand. EMILY stands right of center about one meter from him, facing him in three-quarter view, her hands empty and loosely clasped in front of her. JOSH stands farther back on the right, near the open doorway to the dining room, both hands in his trouser pockets, watching. The mother's gold-framed portrait hangs in the center background, clearly visible. Henry has already left with the coat. All three faces clearly visible. " + NOBODY)
 clip("H3a", 2, "frame:H3", 8, "Very slow push in toward Kevin and Emily.",
- "0-2 s: Kevin holds the lilies out toward Emily, unsure of himself, glancing at the flowers and then at her face. 2-8 s: he says his line with a nervous half-smile, pausing after 'These are...', slightly lifting his shoulders on 'So, lilies'. Emily watches him without moving. In the background Josh stays at the foot of the stairs, hands in his pockets, watching.",
+ "0-2 s: Kevin holds the lilies out toward Emily, unsure of himself, glancing at the flowers and then at her face. 2-8 s: he says his line with a nervous half-smile, pausing after 'These are...', slightly lifting his shoulders on 'So, lilies'. Emily watches him without moving. In the background Josh stays on the right near the dining room doorway, hands in his pockets, watching.",
  [("kevin", "These are... I didn't know what you like anymore. So, lilies.")], ["kevin", "emily", "josh"],
- "Kevin holding the lilies out; Emily facing him, hands still clasped; Josh in the background at the stairs under the portrait.",
+ "Kevin holding the lilies out; Emily facing him, hands still clasped; Josh in the background on the right near the dining room doorway.",
  "quiet hall, a clock ticking", script="H3")
 clip("H3b", 2, "prev", 8, "The camera slowly drifts right and settles on Emily; Kevin's shoulder stays at the left edge and Josh stays in the background.",
  "0-2 s: Emily takes the lilies with both hands and holds them in front of her. 2-5 s: she looks down at the flowers and says 'I hate lilies. Mom loved them.' flatly. 5-6 s: a short pause; she looks up at Kevin. 6-8 s: she gives a small warm smile and says 'Thank you, Kevin.' Josh in the background does not move.",
  [("emily", "I hate lilies. Mom loved them. ... Thank you, Kevin.")], ["emily", "kevin", "josh"],
- "Emily holding the lilies in both hands, smiling at Kevin; Kevin at the left edge; Josh in the background at the stairs.",
+ "Emily holding the lilies in both hands, smiling at Kevin; Kevin at the left edge; Josh in the background on the right near the dining room doorway.",
  "quiet hall, paper rustling", objects="lilies: Kevin -> Emily", script="H4")
-clip("H4a", 2, "prev", 7, "The camera slowly pans right past Emily to Josh at the foot of the staircase; Kevin and Emily stay in the left part of the frame.",
+clip("H4a", 2, "prev", 7, "The camera slowly pans right past Emily to Josh near the dining room doorway; Kevin and Emily stay in the left part of the frame.",
  "0-3 s: Emily turns to the round walnut table and puts the lilies, still in their paper, into the empty crystal vase. At the same time Kevin turns toward Josh, nods once formally and says only the one word 'Josh.', then stays silent. 3-7 s: only after a short pause, Josh answers dryly without taking his hands out of his pockets, one eyebrow slightly raised; Emily, beside the vase, glances at Josh with a warning look.",
  [("kevin", "Josh."), ("josh", "Kevin. You're early. That's new.")], ["kevin", "emily", "josh"],
- "Wider shot: Kevin on the left facing right, Josh on the right at the foot of the stairs under the portrait, Emily between them a little back, beside the walnut table with the lilies now in the crystal vase.",
+ "Wider shot: Kevin on the left facing right, Josh on the right near the dining room doorway, Emily between them a little back, beside the walnut table with the lilies now in the crystal vase.",
  "quiet hall", script="H5-H6")
 clip("H4b", 2, "prev", 8, "Static camera.",
  "0-1 s: Kevin smiles easily and shrugs. 1-7 s: he answers lightly and naturally, with one small open-hand gesture on 'you know'. Josh keeps a flat expression and finally gives a short nod. Emily smiles a little, relieved. 7-8 s: Josh takes his hands out of his pockets.",
  [("kevin", "Left the city at noon. Traffic on ninety-five on Thanksgiving. You know.")], ["kevin", "emily", "josh"],
- "Kevin on the left, Josh on the right under the portrait, Emily between them; everyone calm.",
+ "Kevin on the left, Josh on the right near the dining room doorway, Emily between them; everyone calm.",
  "quiet hall", script="H7")
-clip("H5", 2, "prev", 5, "Very slow push in on Kevin's face; the portrait stays visible in the upper right.",
- "0-2 s: Kevin's eyes lift past Josh to the portrait of his mother on the wall. 2-4 s: his easy smile fades for a second; he swallows. 4-5 s: he lowers his eyes and turns his head toward the dining room doorway on the right. Nobody speaks.",
+clip("H5", 2, "prev", 5, "Very slow push in on Kevin's face; the portrait stays visible in the background.",
+ "0-2 s: Kevin's eyes lift to the portrait of his mother on the wall in the background. 2-4 s: his easy smile fades for a second; he swallows. 4-5 s: he lowers his eyes and turns his head toward the dining room doorway on the right. Nobody speaks.",
  [], ["kevin", "emily", "josh"],
  "Medium close-up of Kevin looking down, the portrait soft in the upper right of the frame.",
  "quiet hall, a clock ticking", script="H8")
 
 # ======================= CHAIN 3: DINNER (frames D1, D6, D10) =======================
 frame("D1", 3, "dining_room", "dining", "dining", ["kevin", "emily", "josh", "henry", "margaret"],
- "Wide shot, 28 mm, camera at the foot of the table looking along it toward the head of the table: KEVIN seated on the LEFT side (fireplace behind him); EMILY seated on the RIGHT side opposite Kevin and JOSH seated to Emily's right (Josh a little farther from the camera than Emily), the French windows behind them; the father's carved chair empty at the head of the table; behind it the sideboard and the open doorway to the hall. HENRY stands behind Emily's left shoulder pouring white wine into her glass. MARGARET walks in from the sideboard toward the table carrying a whole roast turkey on a silver platter with both hands. Exactly five people, all faces visible. No lilies in this room. " + NOBODY,
+ "Wide shot, 28 mm, camera at the foot of the table looking along it toward the head of the table: KEVIN seated on the LEFT side (fireplace behind him); on the RIGHT side of the table two people sit: EMILY in the seat NEARER the camera (directly opposite Kevin) and JOSH in the next seat FARTHER from the camera, closer to the head of the table, so Emily appears larger and Josh smaller and deeper in the room; the French windows behind them; the father's carved chair empty at the head of the table; behind it the sideboard and the open doorway to the hall. HENRY stands behind Emily's left shoulder pouring white wine into her glass. MARGARET walks in from the sideboard toward the table carrying a whole roast turkey on a silver platter with both hands. Exactly five people, all faces visible. No lilies in this room. " + NOBODY,
  table="before")
 clip("D1", 3, "frame:D1", 6, "Very slow push in along the table.",
  "0-2 s: Henry finishes pouring white wine into Emily's glass and lifts the bottle; Emily nods to him. 2-4 s: Margaret sets the turkey platter down in the middle of the three places. 4-6 s: Henry and Margaret step back to the sideboard behind the empty chair; Henry sets the wine bottle down on the sideboard and lets go of it; both stand still with empty hands. Josh and Kevin sit still. Candle flames flicker. Nobody speaks.",
@@ -222,7 +222,7 @@ clip("D9", 3, "prev", 5, "The camera slowly tilts down to the table beside Kevin
  "Close on the table: the phone face down to the left of Kevin's half-eaten plate, his left hand with the gold watch beside the plate, the glass on the right.",
  "a soft phone vibration on the table", objects="phone: face up -> face down", script="D14")
 frame("D10", 3, "dining_room", "dining", "dining", ["emily", "josh", "kevin", "henry"],
- "Medium shot, 40 mm, from behind Kevin's LEFT shoulder: Kevin's shoulder in the midnight-blue suit and the back of his dark hair soft in the RIGHT foreground, his black phone lying FACE DOWN by his plate. Across the table, facing the camera three-quarter: EMILY right of center (directly opposite Kevin) and JOSH left of center beside her, their half-eaten plates in front of them, glasses of white wine; the French windows with dusk behind them. At the LEFT edge, in the soft background: the head of the table with the father's empty carved chair, and behind it HENRY standing at the sideboard holding a wine bottle, next to the open doorway to the hall. Margaret is not in the room. Four people. " + NOBODY,
+ "Medium shot, 40 mm, from behind Kevin's LEFT shoulder: Kevin's shoulder in the midnight-blue suit and the back of his dark hair soft in the RIGHT foreground, his black phone lying FACE DOWN by his plate. Across the table, facing the camera three-quarter: EMILY right of center (directly opposite Kevin) and JOSH left of center beside her, their half-eaten plates in front of them, glasses of white wine; only the tall French windows with dusk behind them (the fireplace is behind the camera and is NOT visible in this shot). At the LEFT edge, in the soft background: the head of the table with the father's empty carved chair, and behind it HENRY standing at the sideboard holding a wine bottle, next to the open doorway to the hall. Margaret is not in the room. Four people. " + NOBODY,
  table="during")
 clip("D10", 3, "frame:D10", 7, "Static camera.",
  "0-4 s: Emily, touched, looks across the table at Kevin (toward the camera) and asks her question softly. 4-7 s: Josh, beside her, stops chewing, narrows his eyes and looks at Kevin with quiet suspicion; Emily does not notice. Henry stands still at the sideboard in the background.",
@@ -259,7 +259,7 @@ clip("D20", 3, "prev", 5, "Static camera.",
 frame("C0", 4, "front_porch", "porch_out", "porch", ["claire"],
  "Medium shot from the side of the porch, 40 mm, camera at the left end of the top step looking along the facade: CLAIRE stands on the top step on the right third of the frame, in profile facing right toward the door, the old tan paper envelope held against her chest in her left hand. Behind her: the pale limestone facade with a glowing brass lantern, boxwood and the dusk garden. The door itself is only a narrow strip at the right edge of the frame and does NOT fill the background; the round brass doorbell button is visible on the stone at the right edge, at her shoulder height. " + NOBODY)
 clip("C0", 4, "frame:C0", 8, "Very slow push in toward her face.",
- "0-2 s: Claire takes a deep breath and closes her eyes for a moment. 2-6 s: she opens her eyes and whispers her line to herself, barely moving her lips. 6-8 s: she reaches out with her right hand and presses the round brass doorbell button on the stone at the right edge; she keeps her finger on it for half a second.",
+ "0-2 s: Claire takes a deep breath and closes her eyes for a moment. 2-6 s: she opens her eyes and whispers her line to herself, barely moving her lips. 6-8 s: she holds the envelope in her left hand only, reaches out with her right hand and presses the round brass doorbell button on the stone at the right edge; she keeps her finger on it for half a second.",
  [("claire", "Come on, Claire. Four hours. Don't turn around now.")], ["claire"],
  "Claire with her hand coming down from the doorbell, the envelope at her chest, looking at the door.",
  "quiet evening outside, distant sea, then a doorbell chime inside the house", script="C0 (also the teaser)")
@@ -364,19 +364,19 @@ clip("C11", 7, "prev", 6, "Slow push in on Emily's face; Claire, Kevin, Josh and
 
 # ======================= CHAIN 8: THE PHOTO (frame C12f) =======================
 frame("C12f", 8, "grand_hall", "", "hall", ["richard"],
- "Close insert, 85 mm: an old faded color photograph from 1998, slightly bent at one corner, held in a woman's fingers (coral silk sleeve, thin silver bracelet on the right wrist). In the photo: a younger Richard Carver, about 44, in a plaid shirt, outdoors near a harbor, smiling warmly and openly while holding a newborn baby wrapped in a white blanket. The hall soft and out of focus behind. No other people in the shot except inside the photo.",
+ "Close insert, 85 mm: an old faded color photograph from 1998 in HORIZONTAL landscape format (6 x 4 inches, wider than tall, white border), slightly bent at the upper right corner, held by its left edge in a woman's fingers (coral silk sleeve, thin silver bracelet on the right wrist). In the photo: a younger Richard Carver, about 44, in a plaid shirt, outdoors near a harbor, smiling warmly and openly while holding a newborn baby wrapped in a white blanket. The hall soft and out of focus behind. No other people in the shot except inside the photo.",
  refs=["richard"], note="Richard's passport is used as the reference so the face matches.")
 clip("C12f", 8, "frame:C12f", 5, "Slow zoom in on the still image, done in editing (no video model).",
  "The drawn still image of the photo; a slow 5% zoom in over 5 s. Nothing moves or changes.",
  [], [], "The same still, slightly closer.", "silence", script="C20", kind="still")
 frame("C12b", 8, "grand_hall", "", "hall", [],
- "Close insert, 85 mm: the BACK of the same old photograph (same size, same slightly bent corner) held in the same woman's fingers (coral silk sleeve, thin silver bracelet): faded handwriting in blue ink that cannot be read, and the year 1998 written clearly in the lower right corner. This handwriting and 1998 are the only writing in the image. The hall soft behind. No people.")
+ "Close insert, 85 mm: the BACK of the same old photograph (HORIZONTAL landscape format 6 x 4 inches, same size, same slightly bent corner) held in the same woman's fingers (coral silk sleeve, thin silver bracelet): faded handwriting in blue ink that cannot be read, and the year 1998 written clearly in the lower right corner. This handwriting and 1998 are the only writing in the image. The hall soft behind. No people.")
 clip("C12b", 8, "frame:C12b", 5, "Slow zoom in on the still image, done in editing (no video model).",
  "The drawn still image of the back of the photo with 1998; a slow 5% zoom in over 5 s. Nothing moves or changes.",
  [], [], "The same still, slightly closer.", "silence", script="C21", kind="still")
 # ======================= CHAIN 9: MARGARET (frame C13) =======================
 frame("C13", 9, "grand_hall", "hall", "hall", ["margaret", "emily"],
- "Medium shot, 50 mm, camera standing beside the front door and looking across the hall toward the open dining room doorway: in the RIGHT foreground, soft, EMILY in three-quarter view, head bowed, holding the old photograph low in her right hand with its back (the side with the handwriting and 1998) facing up. Behind Emily, in the middle distance, MARGARET has just come through the dining room doorway carrying a silver tray with the whole lemon tart and three small plates, facing the camera, still smiling; she is seen FULL LENGTH from head to feet, with the pale marble floor in front of her clearly visible. Kevin, Josh, Claire and Henry stand just outside the frame. Only Margaret and Emily are in this shot. " + NOBODY)
+ "Medium shot, 50 mm, camera standing beside the front door and looking across the hall toward the open dining room doorway: in the RIGHT foreground, soft, EMILY in three-quarter view, head bowed, holding the old photograph low in her right hand with its back (the side with the handwriting and 1998) facing up. Behind Emily, in the middle distance, MARGARET has just come through the dining room doorway carrying a silver tray with the whole lemon tart and three small plates, facing the camera, still smiling; she is seen FULL LENGTH from head to feet, with the pale marble floor in front of her clearly visible. On the left, beside the front door, the round walnut table with the white lilies in the crystal vase (the only vase there). Kevin, Josh, Claire and Henry stand just outside the frame. Only Margaret and Emily are in this shot. " + NOBODY)
 clip("C13a", 9, "frame:C13", 6, "Static camera.",
  "0-2 s: in the foreground Emily slowly turns the photo over in her hand so the picture side faces up again (the picture stays small and soft); at the same time Margaret walks two unhurried steps into the hall with the tray, smiling. 2-4 s: over Emily's shoulder Margaret sees the picture on the photo and stops dead. 4-6 s: her smile disappears and her face goes pale; she stares at the photo; the tray trembles slightly in her hands. Nobody speaks.",
  [], ["margaret", "emily"],
@@ -395,9 +395,9 @@ HANDS = {
  "K2a": "Margaret: both hands empty (the spoon lies across the saucepan). Henry: both hands empty, behind his back.",
  "K2b": "Margaret: right hand flat on her chest, left hand empty. Henry: both hands empty, behind his back.",
  "K3": "Margaret: two fingers of her right hand touching the cooling rack. Henry: both hands empty, behind his back.",
- "H2a": "Kevin: the lilies in his LEFT hand, right hand empty. Henry: his left hand on the edge of the open door, right hand free.",
- "H2b": "Kevin: the lilies in his LEFT hand, right hand empty. Henry: both hands empty, at his sides.",
- "H2c": "Kevin: the lilies in his LEFT hand, right hand empty. Henry: both hands empty.",
+ "H2a": "Kevin: the lilies held in front of his chest with both hands. Henry: one hand on the door handle, the other hand free at his side.",
+ "H2b": "Kevin: the lilies held with both hands. Henry: one hand on the door handle or at his side, the other hand free.",
+ "H2c": "Kevin: the lilies held with both hands. Henry: both hands empty.",
  "H3a": "Kevin: the lilies in his RIGHT hand. Emily: both hands empty, loosely clasped. Josh: both hands in his trouser pockets.",
  "H3b": "Kevin: the lilies held out in his RIGHT hand. Emily: both hands empty. Josh: both hands in his pockets.",
  "H4a": "Emily: the lilies in both hands. Kevin: both hands empty. Josh: both hands in his pockets.",
@@ -423,7 +423,7 @@ HANDS = {
  "D12": "Emily: her right hand on Kevin's left hand in the middle of the table. Josh: hand next to his glass. Henry: the wine bottle in his right hand.",
  "D13": "Emily and Josh: their glasses raised in their right hands. Henry: the wine bottle in his right hand.",
  "D20": "Henry: the wine bottle in his right hand. Emily, Josh, Kevin: hands empty; all glasses on the table.",
- "C0": "Claire: the envelope in her left hand against her chest, right hand empty.",
+ "C0": "Claire: the envelope held in front of her chest as in the start image.",
  "C2a": "Claire: the envelope in both hands. Henry: one hand on the door exactly as in the start image.",
  "C2b": "Claire: the envelope in both hands. Henry: one hand on the door exactly as in the start image.",
  "C2c": "Claire: the envelope in both hands. Henry: one hand on the door.",
