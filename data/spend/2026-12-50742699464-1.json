@@ -1,0 +1,72 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-21T06:26:19+00:00",
+    "usd": 0.42,
+    "what": "OD1 v6 D2a OD1-D2a.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-21T06:26:19+00:00",
+    "usd": 0.56,
+    "what": "OD1 v6 D7b OD1-D7b.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-21T06:26:19+00:00",
+    "usd": 0.56,
+    "what": "OD1 v6 C5b OD1-C5b.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-21T06:26:19+00:00",
+    "usd": 0.49,
+    "what": "OD1 v6 C9a OD1-C9a.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-21T06:26:19+00:00",
+    "usd": 0.42,
+    "what": "OD1 v6 C13b OD1-C13b.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-21T06:26:19+00:00",
+    "usd": 0.56,
+    "what": "OD1 v6 D12 OD1-D12.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-21T06:26:41+00:00",
+    "usd": 0.0026,
+    "what": "OD1 v6 D2a length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:26:43+00:00",
+    "usd": 0.0026,
+    "what": "OD1 v6 C13b length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:26:43+00:00",
+    "usd": 0.003,
+    "what": "OD1 v6 D12 length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:26:45+00:00",
+    "usd": -0.56,
+    "what": "refund OD1 v6 C5b (HTTP 400, not billed)"
+   },
+   {
+    "t": "2026-12-21T06:26:45+00:00",
+    "usd": 0.003,
+    "what": "OD1 v6 D7b length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:26:45+00:00",
+    "usd": 0.0028,
+    "what": "OD1 v6 C9a length correction (7.0s actual)"
+   }
+  ]
+ }
+}
