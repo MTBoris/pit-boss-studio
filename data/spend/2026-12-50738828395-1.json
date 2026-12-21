@@ -1,0 +1,105 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-21T06:01:12+00:00",
+    "usd": 0.42,
+    "what": "OD1 v6 H2b OD1-H2b.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-21T06:01:12+00:00",
+    "usd": 0.49,
+    "what": "OD1 v6 C3b OD1-C3b.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-21T06:01:12+00:00",
+    "usd": 0.56,
+    "what": "OD1 v6 H3b OD1-H3b.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-21T06:01:12+00:00",
+    "usd": 0.56,
+    "what": "OD1 v6 C7a OD1-C7a.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-21T06:01:12+00:00",
+    "usd": 0.42,
+    "what": "OD1 v6 C4b OD1-C4b.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-21T06:01:12+00:00",
+    "usd": 0.42,
+    "what": "OD1 v6 K2a OD1-K2a.mp4",
+    "seconds": 6
+   },
+   {
+    "t": "2026-12-21T06:01:12+00:00",
+    "usd": 0.56,
+    "what": "OD1 v6 D6b OD1-D6b.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-21T06:01:13+00:00",
+    "usd": 0.49,
+    "what": "OD1 v6 C2a OD1-C2a.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-21T06:01:37+00:00",
+    "usd": 0.0026,
+    "what": "OD1 v6 K2a length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:01:38+00:00",
+    "usd": 0.0026,
+    "what": "OD1 v6 H2b length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:01:39+00:00",
+    "usd": 0.003,
+    "what": "OD1 v6 C7a length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:01:39+00:00",
+    "usd": 0.0026,
+    "what": "OD1 v6 C4b length correction (6.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:01:40+00:00",
+    "usd": 0.49,
+    "what": "OD1 v6 D10 OD1-D10.mp4",
+    "seconds": 7
+   },
+   {
+    "t": "2026-12-21T06:01:41+00:00",
+    "usd": 0.0028,
+    "what": "OD1 v6 C2a length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:01:43+00:00",
+    "usd": 0.0028,
+    "what": "OD1 v6 C3b length correction (7.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:01:44+00:00",
+    "usd": 0.003,
+    "what": "OD1 v6 H3b length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:01:44+00:00",
+    "usd": 0.003,
+    "what": "OD1 v6 D6b length correction (8.0s actual)"
+   },
+   {
+    "t": "2026-12-21T06:02:09+00:00",
+    "usd": 0.0028,
+    "what": "OD1 v6 D10 length correction (7.0s actual)"
+   }
+  ]
+ }
+}
