@@ -1,0 +1,39 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "t": "2026-12-21T06:42:15+00:00",
+    "usd": 0.35,
+    "what": "OD1 v6 D9 OD1-D9.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-21T06:42:16+00:00",
+    "usd": 0.56,
+    "what": "OD1 v6 C10 OD1-C10.mp4",
+    "seconds": 8
+   },
+   {
+    "t": "2026-12-21T06:42:16+00:00",
+    "usd": 0.35,
+    "what": "OD1 v6 D2b OD1-D2b.mp4",
+    "seconds": 5
+   },
+   {
+    "t": "2026-12-21T06:42:16+00:00",
+    "usd": -0.35,
+    "what": "refund OD1 v6 D2b (HTTP 429, not billed)"
+   },
+   {
+    "t": "2026-12-21T06:42:16+00:00",
+    "usd": -0.35,
+    "what": "refund OD1 v6 D9 (HTTP 429, not billed)"
+   },
+   {
+    "t": "2026-12-21T06:42:16+00:00",
+    "usd": -0.56,
+    "what": "refund OD1 v6 C10 (HTTP 429, not billed)"
+   }
+  ]
+ }
+}
