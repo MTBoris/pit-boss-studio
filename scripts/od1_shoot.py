@@ -112,8 +112,10 @@ def clips(out, ids):
                 n += 1
             os.rename(mp4, mp4.replace(".mp4", f"-take{n}.mp4")); keep(mp4.replace(".mp4", f"-take{n}.mp4"))
     todo = [c for c in ids if not os.path.exists(os.path.join(out, R.FN(c)))]
-    chains = [BYID[c]["chain"] for c in todo]
-    assert len(chains) == len(set(chains)), "one clip per chain per run: the next clip needs the checked last frame"
+    for c in todo:  # a continuation needs the previous clip already shot and checked, never one from this same run
+        if BYID[c]["start"] == "prev":
+            p = PREV[c]["id"]
+            assert p not in todo and os.path.exists(os.path.join(out, R.FN(p))), f"{c}: shoot and check {p} first"
     rate = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"]["720p_per_second"]
     budget.check(sum(BYID[c]["seconds"] for c in todo) * rate, "OD1 v6 batch " + ",".join(todo))
     with ThreadPoolExecutor(max_workers=8) as ex:
