@@ -329,7 +329,7 @@ frame("C7", 7, "grand_hall", "hall", "hall", ["claire", "emily", "kevin", "josh"
 clip("C7a", 7, "frame:C7", 8, "Static camera.",
  "0-1 s: Kevin, who stays on the RIGHT side of Emily, takes one small step forward so he stands level with Emily's right shoulder; he does NOT cross in front of Emily and does NOT walk to the center of the hall, so Henry by the front door in the background stays fully visible between Claire and Emily the whole time. 1-8 s: he speaks calmly and coolly, like at a board meeting, one hand slightly raised, palm down; on 'Leave your number with Henry' he nods toward Henry by the door. Claire does not look at him; she keeps looking at Emily.",
  [("kevin", "Miss, it's a family holiday. Leave your number with Henry. Our lawyer will call you.")], ["kevin", "claire", "emily", "josh", "henry"],
- "Kevin half a step forward; Claire looking past him at Emily.",
+ "Kevin level with Emily's right shoulder; Claire looking at Emily; Henry fully visible in the background by the front door.",
  "quiet hall", script="C14")
 clip("C7b", 7, "prev", 8, "A very slight slow push in toward Claire; all five people, including Henry in the background by the door, stay in the frame.",
  "0-8 s: Claire ignores Kevin and answers looking only at Emily, her voice trembling but firm. Kevin's jaw tightens. Emily listens without moving.",
