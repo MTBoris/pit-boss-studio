@@ -69,7 +69,10 @@ def frames(out, ids):
 
 def start_of(out, c):
     if c["start"] == "prev":
-        return os.path.join(out, R.LAST(PREV[c["id"]]["id"])), PREV[c["id"]]
+        p = PREV[c["id"]]["id"]; png = os.path.join(out, R.LAST(p))
+        if not os.path.exists(png) and os.path.exists(os.path.join(out, R.FN(p))):
+            last_frame(os.path.join(out, R.FN(p)), png)
+        return png, PREV[c["id"]]
     if c["start"].startswith("last:"):
         src = c["start"][5:]; png = os.path.join(out, f"OD1-{src}-last.png")
         if not os.path.exists(png):

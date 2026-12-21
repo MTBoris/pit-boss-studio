@@ -28,7 +28,7 @@ jobs:
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Part 1 v6 files" --notes "Paid frames and clips of part 1 v6 (keep for the full film)." --prerelease
           gh release download "$TAG" -D $OUT --pattern "OD1-*" 2>/dev/null || echo "nothing stored yet"
           [ -f $OUT/OD1-frame-K1.png ] || gh release download store-scene-other-daughter-1-v5 -D $OUT --pattern "OD1-frame-K1.png"
-          for f in OD1-C2b.mp4 OD1-C2b-last.png OD1-C2b-voiced.mp4; do [ -f $OUT/$f ] || gh release download store-scene-other-daughter-1-v5 -D $OUT --pattern "$f"; done
+          for f in OD1-C2b.mp4 OD1-C2b-voiced.mp4; do [ -f $OUT/$f ] || gh release download store-scene-other-daughter-1-v5 -D $OUT --pattern "$f"; done
           [ -f $OUT/c2.mp4 ] || gh release download store-scene-other-daughter-1 -D $OUT --pattern "c2.mp4"
           ls -la $OUT
       - run: python scripts/budget.py status
