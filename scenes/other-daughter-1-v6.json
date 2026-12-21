@@ -1435,7 +1435,7 @@
    "seconds": 8,
    "kind": "omni",
    "camera": "Static camera.",
-   "timeline": "0-1 s: Kevin steps half a step forward, between Emily and Claire. 1-8 s: he speaks calmly and coolly, like at a board meeting, one hand slightly raised, palm down; on 'Leave your number with Henry' he nods toward Henry by the door. Claire does not look at him; she keeps looking at Emily.",
+   "timeline": "0-1 s: Kevin, who stays on the RIGHT side of Emily, takes one small step forward so he stands level with Emily's right shoulder; he does NOT cross in front of Emily and does NOT walk to the center of the hall, so Henry by the front door in the background stays fully visible between Claire and Emily the whole time. 1-8 s: he speaks calmly and coolly, like at a board meeting, one hand slightly raised, palm down; on 'Leave your number with Henry' he nods toward Henry by the door. Claire does not look at him; she keeps looking at Emily.",
    "lines": [
     [
      "kevin",
