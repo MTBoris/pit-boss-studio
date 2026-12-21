@@ -124,7 +124,7 @@ clip("H3b", 2, "prev", 8, "The camera slowly drifts right and settles on Emily; 
  "Emily holding the lilies in both hands, smiling at Kevin; Kevin at the left edge; Josh in the background at the stairs.",
  "quiet hall, paper rustling", objects="lilies: Kevin -> Emily", script="H4")
 clip("H4a", 2, "prev", 7, "The camera slowly pans right past Emily to Josh at the foot of the staircase; Kevin and Emily stay in the left part of the frame.",
- "0-3 s: Emily turns to the round walnut table and puts the lilies, still in their paper, into the empty crystal vase. At the same time Kevin turns toward Josh, nods once formally and says 'Josh.' 3-7 s: Josh answers dryly without taking his hands out of his pockets, one eyebrow slightly raised; Emily, beside the vase, glances at Josh with a warning look.",
+ "0-3 s: Emily turns to the round walnut table and puts the lilies, still in their paper, into the empty crystal vase. At the same time Kevin turns toward Josh, nods once formally and says only the one word 'Josh.', then stays silent. 3-7 s: only after a short pause, Josh answers dryly without taking his hands out of his pockets, one eyebrow slightly raised; Emily, beside the vase, glances at Josh with a warning look.",
  [("kevin", "Josh."), ("josh", "Kevin. You're early. That's new.")], ["kevin", "emily", "josh"],
  "Wider shot: Kevin on the left facing right, Josh on the right at the foot of the stairs under the portrait, Emily between them a little back, beside the walnut table with the lilies now in the crystal vase.",
  "quiet hall", script="H5-H6")
@@ -267,7 +267,7 @@ clip("C2a", 5, "last:c2", 7, "Static camera (same as c2).",
  "Claire on the porch looking at Henry, envelope in both hands; Henry inside with his hand on the door.",
  "quiet evening outside", script="C3")
 clip("C2b", 5, "prev", 8, "Static camera.",
- "0-3 s: Henry asks his question politely and unhurriedly; Claire swallows. 3-4 s: Claire hesitates and looks down at the envelope. 4-8 s: she looks up at Henry and says her line softly, with a pause after 'tell her'. Henry listens without moving his lips.",
+ "0-3 s: Henry asks his question politely and unhurriedly; Claire listens silently and swallows. 3-4 s: silence; Henry has finished and stays silent; Claire hesitates and looks down at the envelope. 4-8 s: she looks up at Henry and says her line softly, with a pause after 'tell her'. Henry stays silent and only listens.",
  [("henry", "May I ask who is calling, miss?"), ("claire", "Please just tell her... it's about her father.")], ["claire", "henry"],
  "Claire on the porch looking at Henry; Henry inside with his hand on the door, studying her face.",
  "quiet evening outside", script="C4-C5")
@@ -372,14 +372,14 @@ clip("C12b", 8, "frame:C12b", 5, "Slow zoom in on the still image, done in editi
  [], [], "The same still, slightly closer.", "silence", script="C21", kind="still")
 # ======================= CHAIN 9: MARGARET (frame C13) =======================
 frame("C13", 9, "grand_hall", "hall", "hall", ["margaret", "emily"],
- "Medium shot, 50 mm, camera standing beside the front door and looking across the hall toward the open dining room doorway: in the RIGHT foreground, soft, EMILY in three-quarter view, head bowed, holding the old photograph low in her right hand with its back (the side with the handwriting and 1998) facing up. Behind Emily, in the middle distance, MARGARET has just come through the dining room doorway carrying a silver tray with the whole lemon tart and three small plates, facing the camera, still smiling. Kevin, Josh, Claire and Henry stand just outside the frame. Only Margaret and Emily are in this shot. " + NOBODY)
+ "Medium shot, 50 mm, camera standing beside the front door and looking across the hall toward the open dining room doorway: in the RIGHT foreground, soft, EMILY in three-quarter view, head bowed, holding the old photograph low in her right hand with its back (the side with the handwriting and 1998) facing up. Behind Emily, in the middle distance, MARGARET has just come through the dining room doorway carrying a silver tray with the whole lemon tart and three small plates, facing the camera, still smiling; she is seen FULL LENGTH from head to feet, with the pale marble floor in front of her clearly visible. Kevin, Josh, Claire and Henry stand just outside the frame. Only Margaret and Emily are in this shot. " + NOBODY)
 clip("C13a", 9, "frame:C13", 6, "Static camera.",
  "0-2 s: in the foreground Emily slowly turns the photo over in her hand so the picture side faces up again (the picture stays small and soft); at the same time Margaret walks two unhurried steps into the hall with the tray, smiling. 2-4 s: over Emily's shoulder Margaret sees the picture on the photo and stops dead. 4-6 s: her smile disappears and her face goes pale; she stares at the photo; the tray trembles slightly in her hands. Nobody speaks.",
  [], ["margaret", "emily"],
- "Margaret standing still in the middle distance, seen from the knees up, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground holding the photo picture side up.",
+ "Margaret standing still in the middle distance, seen full length from head to feet with the marble floor in front of her, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground holding the photo picture side up.",
  "quiet hall", script="C22")
-clip("C13b", 9, "prev", 6, "Static for the first 3 s (Margaret from the knees up, so the tray is seen hitting the floor), then a slow push in to a close-up of her face; the floor leaves the frame.",
- "0-2 s: the tray slips from Margaret's hands and falls to the marble floor; the lemon tart breaks on the floor and the small plates clatter. 2-3 s: Margaret does not look down; she keeps staring at the photo. 3-6 s: the camera moves in on her face and she whispers one word.",
+clip("C13b", 9, "prev", 6, "Static for the first 3 s with Margaret seen full length from head to feet and the marble floor in front of her in the frame, so the tray is clearly seen falling and hitting the floor; then a slow push in to a close-up of her face, and the floor leaves the frame.",
+ "0-2 s: the tray slips from Margaret's hands and falls all the way down to the marble floor in front of her feet; the lemon tart breaks on the floor and the small plates clatter, all clearly visible in the frame. 2-3 s: Margaret does not look down; she keeps staring at the photo. 3-6 s: the camera moves in on her face and she whispers one word.",
  [("margaret", "Anna...")], ["margaret", "emily"],
  "Close-up of Margaret's pale face, staring at the photo; the floor and the broken tart are below the frame.",
  "a silver tray clattering on marble, then silence", objects="tray falls, tart on the floor (seen only while falling)", script="C23 (hook)")

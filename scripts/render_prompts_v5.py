@@ -45,10 +45,13 @@ def clip_prompt(c, prev):
         t.append("PEOPLE (exactly as in the start image, each appears once, same face, height and build): " + "; ".join(f"{NAME[w]} ({SHORT[w]})" for w in c["people"]) + ".")
     t.append("CAMERA: " + c["camera"])
     # no quotation marks in the prompt (Google: quotes make the model draw text); cue words become plain words
-    t.append("ACTION: " + re.sub(r"(?<![A-Za-z])'([^']+?)'(?![A-Za-z])", r"the words \1", c["timeline"]))
+    act = re.sub(r"(?<![A-Za-z])'([^']+?)'(?![A-Za-z])", r"the words \1", c["timeline"])
+    act = re.sub(r"(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?) s:", r"[\1-\2s]", act)  # timecodes in the form Google's Omni guide uses
+    t.append("ACTION: " + act)
     if c["lines"]:
         t.append("DIALOGUE in English, in this order, at a natural unhurried pace with natural pauses: "
                  + " ".join(f"{k + 1}) {NAME[w]} says: {l}" for k, (w, l) in enumerate(c["lines"]))
+                 + (" The lines are spoken one after another, never at the same time: each character speaks only his or her own line, waits silently while the other speaks, and never repeats or mouths the other character's words." if len({w for w, _ in c["lines"]}) > 1 else "")
                  + " Only the designated speaker delivers dialogue. Other characters remain silent and perform their specified natural nonverbal actions and emotional reactions. No unintended dialogue or lip synchronization.")
         sp = []
         for w, _ in c["lines"]:

@@ -30,7 +30,7 @@ def find_video(obj):
     return None
 
 
-def make_clip(frame, out, prompt, seconds, resolution="720p", tag="omni"):
+def make_clip(frame, out, prompt, seconds, resolution="720p", tag="omni", extra=None):
     """Start frame + prompt -> mp4 with native sound. Reserves rate x seconds; refunds a 4xx refusal; corrects by real length."""
     rate = budget.cfg()["prices_usd"]["gemini-omni-1.2-flash"]["720p_per_second"]
     if resolution != "720p":
@@ -40,6 +40,8 @@ def make_clip(frame, out, prompt, seconds, resolution="720p", tag="omni"):
     mime = "image/png" if frame.lower().endswith(".png") else "image/jpeg"
     body = {"model": MODEL, "input": [{"type": "image", "mime_type": mime, "data": img}, {"type": "text", "text": prompt}],
             "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": resolution, "duration": f"{seconds}s"}}
+    if extra:  # e.g. {"generation_config": {"seed": 7}} (test of an undocumented field: a 4xx is refunded below)
+        body.update(extra)
     req = urllib.request.Request(f"{API}/interactions", data=json.dumps(body).encode(), method="POST",
                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
     try:

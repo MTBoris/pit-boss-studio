@@ -1,0 +1,42 @@
+name: Part 1 v5 limited test (paid, max $5; Boris's yes 2026-12-21)
+on:
+  workflow_dispatch:
+    inputs:
+      phase: {description: "info (free), frames, clips or voice", default: "info"}
+      seed: {description: "Try generation_config.seed with this value (empty = no seed)", default: ""}
+permissions: {contents: write}
+concurrency: {group: paid-gemini, cancel-in-progress: false}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      LOOK: photo
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      TAG: store-scene-other-daughter-1-v5
+      OUT: work/od1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install --quiet pillow
+      - name: Stored files (paid files are never lost)
+        run: |
+          mkdir -p $OUT
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Part 1 v5 files" --notes "Paid frames and clips of part 1 v5." --prerelease
+          gh release download "$TAG" -D $OUT --pattern "*" 2>/dev/null || echo "nothing stored yet"
+          [ -f $OUT/c2.mp4 ] || gh release download store-scene-other-daughter-1 -D $OUT --pattern "c2.mp4"
+          ls -la $OUT
+      - run: python scripts/budget.py status
+      - name: Run phase
+        env: {KEEP_CMD: "gh release upload ${{ env.TAG }} {f} --clobber", SEED: "${{ inputs.seed }}"}
+        run: python scripts/od1_test.py $OUT ${{ inputs.phase }}
+      - name: Keep everything
+        if: always()
+        run: |
+          for f in $OUT/OD1-*; do [ -f "$f" ] && gh release upload "$TAG" "$f" --clobber; done || true
+      - if: always()
+        run: bash scripts/git_save.sh "OD1 test ${{ inputs.phase }}" data/spend
+      - run: python scripts/budget.py status
+        if: always()

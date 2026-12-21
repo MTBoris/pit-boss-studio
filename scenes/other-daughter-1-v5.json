@@ -286,7 +286,7 @@
     "margaret",
     "emily"
    ],
-   "composition": "Medium shot, 50 mm, camera standing beside the front door and looking across the hall toward the open dining room doorway: in the RIGHT foreground, soft, EMILY in three-quarter view, head bowed, holding the old photograph low in her right hand with its back (the side with the handwriting and 1998) facing up. Behind Emily, in the middle distance, MARGARET has just come through the dining room doorway carrying a silver tray with the whole lemon tart and three small plates, facing the camera, still smiling. Kevin, Josh, Claire and Henry stand just outside the frame. Only Margaret and Emily are in this shot. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
+   "composition": "Medium shot, 50 mm, camera standing beside the front door and looking across the hall toward the open dining room doorway: in the RIGHT foreground, soft, EMILY in three-quarter view, head bowed, holding the old photograph low in her right hand with its back (the side with the handwriting and 1998) facing up. Behind Emily, in the middle distance, MARGARET has just come through the dining room doorway carrying a silver tray with the whole lemon tart and three small plates, facing the camera, still smiling; she is seen FULL LENGTH from head to feet, with the pale marble floor in front of her clearly visible. Kevin, Josh, Claire and Henry stand just outside the frame. Only Margaret and Emily are in this shot. Only the people named above are in the frame: no cooks, no guests, no other staff, no extra people in the background or in doorways, no reflections of extra people; every person appears exactly once.",
    "refs": [
     "margaret",
     "emily"
@@ -529,7 +529,7 @@
    "seconds": 7,
    "kind": "omni",
    "camera": "The camera slowly pans right past Emily to Josh at the foot of the staircase; Kevin and Emily stay in the left part of the frame.",
-   "timeline": "0-3 s: Emily turns to the round walnut table and puts the lilies, still in their paper, into the empty crystal vase. At the same time Kevin turns toward Josh, nods once formally and says 'Josh.' 3-7 s: Josh answers dryly without taking his hands out of his pockets, one eyebrow slightly raised; Emily, beside the vase, glances at Josh with a warning look.",
+   "timeline": "0-3 s: Emily turns to the round walnut table and puts the lilies, still in their paper, into the empty crystal vase. At the same time Kevin turns toward Josh, nods once formally and says only the one word 'Josh.', then stays silent. 3-7 s: only after a short pause, Josh answers dryly without taking his hands out of his pockets, one eyebrow slightly raised; Emily, beside the vase, glances at Josh with a warning look.",
    "lines": [
     [
      "kevin",
@@ -1129,7 +1129,7 @@
    "seconds": 8,
    "kind": "omni",
    "camera": "Static camera.",
-   "timeline": "0-3 s: Henry asks his question politely and unhurriedly; Claire swallows. 3-4 s: Claire hesitates and looks down at the envelope. 4-8 s: she looks up at Henry and says her line softly, with a pause after 'tell her'. Henry listens without moving his lips.",
+   "timeline": "0-3 s: Henry asks his question politely and unhurriedly; Claire listens silently and swallows. 3-4 s: silence; Henry has finished and stays silent; Claire hesitates and looks down at the envelope. 4-8 s: she looks up at Henry and says her line softly, with a pause after 'tell her'. Henry stays silent and only listens.",
    "lines": [
     [
      "henry",
@@ -1560,7 +1560,7 @@
     "margaret",
     "emily"
    ],
-   "end": "Margaret standing still in the middle distance, seen from the knees up, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground holding the photo picture side up.",
+   "end": "Margaret standing still in the middle distance, seen full length from head to feet with the marble floor in front of her, pale, holding the tray with the lemon tart, staring at the photo; Emily soft in the right foreground holding the photo picture side up.",
    "sound": "quiet hall",
    "objects": "",
    "script": "C22"
@@ -1571,8 +1571,8 @@
    "start": "prev",
    "seconds": 6,
    "kind": "omni",
-   "camera": "Static for the first 3 s (Margaret from the knees up, so the tray is seen hitting the floor), then a slow push in to a close-up of her face; the floor leaves the frame.",
-   "timeline": "0-2 s: the tray slips from Margaret's hands and falls to the marble floor; the lemon tart breaks on the floor and the small plates clatter. 2-3 s: Margaret does not look down; she keeps staring at the photo. 3-6 s: the camera moves in on her face and she whispers one word.",
+   "camera": "Static for the first 3 s with Margaret seen full length from head to feet and the marble floor in front of her in the frame, so the tray is clearly seen falling and hitting the floor; then a slow push in to a close-up of her face, and the floor leaves the frame.",
+   "timeline": "0-2 s: the tray slips from Margaret's hands and falls all the way down to the marble floor in front of her feet; the lemon tart breaks on the floor and the small plates clatter, all clearly visible in the frame. 2-3 s: Margaret does not look down; she keeps staring at the photo. 3-6 s: the camera moves in on her face and she whispers one word.",
    "lines": [
     [
      "margaret",
