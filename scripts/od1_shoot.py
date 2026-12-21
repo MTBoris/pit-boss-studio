@@ -28,6 +28,7 @@ def _locked(f):
 for _n in ("record", "check"):  # the ledger is one file per run: serialize writes from the threads
     setattr(budget, _n, _locked(getattr(budget, _n)))
 BYID = {c["id"]: c for c in R.C}
+ROOM_REF = {"D1": "C3", "D10": "C3"}  # drawn again with the approved C3 frame as the room reference
 PREV = {R.C[i]["id"]: R.C[i - 1] for i in range(1, len(R.C)) if R.C[i]["start"] == "prev"}
 
 
@@ -65,7 +66,13 @@ def frames(out, ids):
         if fid == "C12f":  # Richard in a 1998 photo: the passport is the 72-year-old, so take only his features from it
             spec["wardrobe"] = {"richard": "a red-and-navy plaid flannel shirt"}
         refs, names = images.refs_for(spec, cast)
+        room = ROOM_REF.get(fid)
+        if room and os.path.exists(os.path.join(out, R.FR(room))):  # the same room as an approved frame, instead of the generic place image
+            refs = [r for r in refs if "/places/" not in r] + [os.path.join(out, R.FR(room))]
         prompt = images.prompt_for(spec, cast, st, names)
+        if room:
+            prompt += ("\nROOM: the last reference image is an earlier frame of this same dining room: match its table, white tablecloth, "
+                       "chairs, fireplace, windows, sideboard, walls and light exactly; only the camera angle, the people and the food differ as described.")
         if fid == "C12f":
             prompt = prompt.replace("same face, hair and age", "same facial features, but 28 years YOUNGER: about 44 years old, thick dark hair, no gray, no deep wrinkles")
         open(os.path.join(out, f"OD1-frame-{fid}-prompt.txt"), "w").write(prompt)
