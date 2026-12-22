@@ -1,0 +1,18 @@
+name: Part 1 v6 sound audit (free, no paid calls)
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: "${{ github.token }}", TAG: store-scene-other-daughter-1-v6}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install --quiet faster-whisper
+      - run: |
+          mkdir -p work/od1
+          gh release download "$TAG" -D work/od1 --pattern "OD1-*.mp4"
+      - run: python scripts/od1_audit_audio.py work/od1 work/audit/od1-audio.json
+      - uses: actions/upload-artifact@v4
+        with: {name: od1-audio, path: work/audit/od1-audio.json}
