@@ -1,6 +1,7 @@
 """Free check of part 1 v6 sound: transcribe each clip's original Omni track and the ElevenLabs track
 with word times (faster-whisper on the runner, no paid calls). Output: work/audit/od1-audio.json."""
 import json, os, subprocess, sys
+import numpy as np
 from faster_whisper import WhisperModel
 
 src = sys.argv[1]; dst = sys.argv[2]
@@ -13,9 +14,9 @@ for c in scene["clips"]:
         p = os.path.join(src, fn)
         if not os.path.exists(p):
             continue
-        wav = f"/tmp/{cid}-{kind}.wav"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", p, "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
-        segs, _ = m.transcribe(wav, word_timestamps=True, vad_filter=False, beam_size=5)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                             check=True, capture_output=True).stdout
+        segs, _ = m.transcribe(np.frombuffer(raw, np.float32), word_timestamps=True, vad_filter=False, beam_size=5)
         row[kind] = [{"a": round(w.start, 2), "b": round(w.end, 2), "w": w.word.strip(), "p": round(w.probability, 2)}
                      for s in segs for w in (s.words or [])]
     if len(row) > 1:
